@@ -33,6 +33,12 @@ website:
         menu:
           - href: macro/exchange-rates.qmd
             text: Exchange Rates and CIP
+          - href: macro/monetary-policy.qmd
+            text: Monetary Policy and Exchange Rates
+          - href: macro/international-accounts.qmd
+            text: International Accounts, Saving, and External Wealth
+          - href: macro/intertemporal-trade.qmd
+            text: Intertemporal Trade and Investment
 format:
   html:
     theme:

@@ -1,0 +1,259 @@
+---
+title: "International Accounts, Saving, and External Wealth"
+description: "Connect national income, international transactions, saving, and the value of foreign assets."
+---
+
+A country can spend more than its income by obtaining financing from abroad. To understand what changes, keep three questions separate: What was produced? What income was earned? What assets and liabilities are now owned?
+
+## 1. Spending, production, and income
+
+Domestic spending is **gross national expenditure**:
+
+$$
+GNE=C+I+G.
+$$
+
+$C$ is consumption, $I$ is investment in new physical capital and inventories, and $G$ is government purchases. Buying an existing bond is a financial transaction, not $I$. Government transfers are not themselves government purchases.
+
+Exports add domestic production purchased by foreigners. Imports subtract foreign production included in domestic spending. Their difference is the **trade balance**, $TB=EX-IM$.
+
+| Measure | Formula | Plain meaning |
+|---|---|---|
+| Gross national expenditure | $GNE=C+I+G$ | Domestic spending |
+| Gross domestic product | $Q=GNE+TB$ | Production within the country |
+| Gross national income | $GNI=Q+NFIA$ | Income earned by residents |
+| Gross national disposable income | $Y=GNI+NUT$ | Income available to residents for spending and saving |
+
+**Net factor income from abroad**, $NFIA$, is income received from abroad minus income paid to foreign residents, such as interest and dividends. **Net unilateral transfers**, $NUT$, are current transfers received from abroad minus those sent abroad, such as gifts and remittances.
+
+We use **$Q$ for GDP** and **$Y$ for national disposable income** throughout these notes.
+
+```{=html}
+<div class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 875 270" role="img" aria-label="An illustrative economy starts with spending of 100. Adding a trade balance of minus 8 gives GDP 92; adding net factor income of 3 gives GNI 95; adding net current transfers of 1 gives disposable income 96." style="font-family:system-ui,sans-serif;background:#fff"><title>Spending, production, and national income</title><desc>An illustrative economy starts with spending of 100. Adding a trade balance of minus 8 gives GDP 92; adding net factor income of 3 gives GNI 95; adding net current transfers of 1 gives disposable income 96.</desc><text x="430.00" y="29.00" font-size="20" fill="#213447" text-anchor="middle" font-weight="600">From domestic spending to disposable income</text><rect x="15.00" y="83.00" width="180.00" height="116.00" rx="3" fill="#edf3f9" opacity="1"/><text x="105.00" y="112.00" font-size="19" fill="#2563a6" text-anchor="middle" font-weight="600">GNE</text><text x="105.00" y="139.00" font-size="14" fill="#213447" text-anchor="middle" font-weight="normal">Spending</text><text x="105.00" y="179.00" font-size="27" fill="#2563a6" text-anchor="middle" font-weight="600">100</text><line x1="199.00" y1="143.00" x2="230.00" y2="143.00" stroke="#75818d" stroke-width="2"/><path d="M222.00,137.00 L230.00,143.00 L222.00,149.00" fill="none" stroke="#75818d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="215.00" y="67.00" font-size="14" fill="#213447" text-anchor="middle" font-weight="normal">TB = -8</text><rect x="235.00" y="83.00" width="180.00" height="116.00" rx="3" fill="#edf3f9" opacity="1"/><text x="325.00" y="112.00" font-size="19" fill="#2563a6" text-anchor="middle" font-weight="600">GDP</text><text x="325.00" y="139.00" font-size="14" fill="#213447" text-anchor="middle" font-weight="normal">Production, Q</text><text x="325.00" y="179.00" font-size="27" fill="#2563a6" text-anchor="middle" font-weight="600">92</text><line x1="419.00" y1="143.00" x2="450.00" y2="143.00" stroke="#75818d" stroke-width="2"/><path d="M442.00,137.00 L450.00,143.00 L442.00,149.00" fill="none" stroke="#75818d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="435.00" y="67.00" font-size="14" fill="#213447" text-anchor="middle" font-weight="normal">NFIA = +3</text><rect x="455.00" y="83.00" width="180.00" height="116.00" rx="3" fill="#edf3f9" opacity="1"/><text x="545.00" y="112.00" font-size="19" fill="#2563a6" text-anchor="middle" font-weight="600">GNI</text><text x="545.00" y="139.00" font-size="14" fill="#213447" text-anchor="middle" font-weight="normal">Residents&#x27; income</text><text x="545.00" y="179.00" font-size="27" fill="#2563a6" text-anchor="middle" font-weight="600">95</text><line x1="639.00" y1="143.00" x2="670.00" y2="143.00" stroke="#75818d" stroke-width="2"/><path d="M662.00,137.00 L670.00,143.00 L662.00,149.00" fill="none" stroke="#75818d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="655.00" y="67.00" font-size="14" fill="#213447" text-anchor="middle" font-weight="normal">NUT = +1</text><rect x="675.00" y="83.00" width="180.00" height="116.00" rx="3" fill="#edf3f9" opacity="1"/><text x="765.00" y="112.00" font-size="19" fill="#2563a6" text-anchor="middle" font-weight="600">GNDI</text><text x="765.00" y="139.00" font-size="14" fill="#213447" text-anchor="middle" font-weight="normal">Disposable income, Y</text><text x="765.00" y="179.00" font-size="27" fill="#2563a6" text-anchor="middle" font-weight="600">96</text><text x="435.00" y="239.00" font-size="17" fill="#213447" text-anchor="middle" font-weight="normal">Current account = income - spending = 96 - 100 = -4</text></svg></div>
+```
+
+::: {.figure-caption}
+Illustrative amounts in the same units. The current account includes net income and transfers as well as trade.
+:::
+
+The **current account** adds the trade balance, net factor income, and net current transfers:
+
+$$
+CA=TB+NFIA+NUT=Y-(C+I+G).
+$$
+
+In the figure, income is 96 and spending is 100, so $CA=-4$. The trade deficit is larger, at 8, because income and transfers from abroad offset part of it.
+
+**A current account deficit means spending exceeds national disposable income.** It does not necessarily mean consumption alone exceeds income.
+
+## 2. How international transactions are financed
+
+The **financial account** records transactions in financial assets and liabilities. We use the following sign convention:
+
+$$
+FA=EX_A-IM_A.
+$$
+
+$EX_A$ records net increases in domestic liabilities to foreigners, and $IM_A$ records net purchases of foreign assets by residents. Thus **positive $FA$ means net financial inflows**. Other statistical sources may use the opposite sign, so always check the definition.
+
+Ignoring the capital account and measurement differences,
+
+$$
+CA+FA=0.
+$$
+
+A current account deficit can be financed by issuing liabilities to foreigners or by selling existing foreign assets. It need not consist entirely of new debt.
+
+| Main transaction, from the home country's perspective | Entry |
+|---|---|
+| A resident buys foreign goods or services | Negative CA entry |
+| A resident receives interest on a foreign bond | Positive CA entry |
+| A resident buys a foreign bond | Negative FA entry |
+| A foreign resident buys a newly issued home bond | Positive FA entry |
+
+Purchasing an asset and receiving income from it belong in different accounts. A rise in its market price is a valuation change, not an asset purchase or an income receipt.
+
+### Every transaction has an offsetting entry
+
+Suppose a resident imports equipment worth 60 and gives the foreign seller a debt claim worth 60. The import contributes $-60$ to CA; the new liability contributes $+60$ to FA. The entries balance.
+
+The entries describe two sides of the same transaction. They do not represent two separate gains or losses. Across the world, current account balances sum to zero apart from measurement differences.
+
+## 3. Saving and the current account
+
+National saving is income not used for private consumption or government purchases:
+
+$$
+S=Y-C-G.
+$$
+
+Combining this definition with the income identity gives
+
+$$
+\boxed{CA=S-I}.
+$$
+
+| Relationship | Meaning |
+|---|---|
+| $S>I$ | Saving exceeds domestic investment; the difference finances net lending abroad |
+| $S<I$ | Domestic investment exceeds saving; the gap requires net financing from abroad |
+
+Split saving into private and government saving:
+
+$$
+S_p=Y-T-C,\qquad S_g=T-G,\qquad CA=S_p+S_g-I.
+$$
+
+Here $T$ is taxes net of domestic government transfers. Private saving includes households and firms. Government saving is negative when purchases exceed net tax revenue.
+
+**Taxes move resources between sectors.** With $Y$, $C$, and $G$ unchanged, a tax change shifts the split between private and government saving without changing national saving. What households do with their changed disposable income matters.
+
+### An identity does not determine behavior
+
+The change in the current account must satisfy
+
+$$
+\Delta CA=\Delta S_p+\Delta S_g-\Delta I.
+$$
+
+If government saving falls, the effect on CA depends on private saving and investment too. A government deficit can coexist with a current account surplus when private saving is sufficiently high relative to investment.
+
+**Ricardian equivalence** describes a benchmark in which households anticipate the future taxes needed to finance current government borrowing. With government purchases unchanged, they adjust saving to offset the government's change in saving. This requires strong assumptions about foresight, borrowing access, and how taxes are paid. It is a behavioral assumption, not an accounting rule.
+
+## 4. External wealth: flows change a stock
+
+External wealth, also called the **net international investment position (NIIP)**, is
+
+$$
+W=A-L.
+$$
+
+$A$ is residents' holdings of foreign assets. $L$ is foreigners' holdings of domestic assets. Both include equity as well as debt. Negative $W$ means liabilities exceed external assets; it does not mean every liability is a loan.
+
+CA is a **flow over a period**. $W$ is a **stock at a point in time**. In our simplified accounts,
+
+$$
+W_{end}=W_{start}+CA+V,
+$$
+
+where $V$ is the net valuation gain on existing assets and liabilities. Because $FA=-CA$, the financial-flow contribution to wealth is $-FA$. Actual statistics may also include other adjustments.
+
+```{=html}
+<div class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 870 350" role="img" aria-label="Starting external wealth is minus 30. A current account deficit of 6 lowers it to minus 36. A net valuation gain of 10 raises ending wealth to minus 26." style="font-family:system-ui,sans-serif;background:#fff"><title>A current account deficit with an improvement in wealth</title><desc>Starting external wealth is minus 30. A current account deficit of 6 lowers it to minus 36. A net valuation gain of 10 raises ending wealth to minus 26.</desc><text x="435.00" y="29.00" font-size="20" fill="#213447" text-anchor="middle" font-weight="600">Flows and valuation both change external wealth</text><line x1="65.00" y1="70.00" x2="820.00" y2="70.00" stroke="#e0e6eb" stroke-width="1"/><text x="54.00" y="75.00" font-size="14" fill="#75818d" text-anchor="end" font-weight="normal">0</text><line x1="65.00" y1="110.00" x2="820.00" y2="110.00" stroke="#e0e6eb" stroke-width="1"/><text x="54.00" y="115.00" font-size="14" fill="#75818d" text-anchor="end" font-weight="normal">-10</text><line x1="65.00" y1="150.00" x2="820.00" y2="150.00" stroke="#e0e6eb" stroke-width="1"/><text x="54.00" y="155.00" font-size="14" fill="#75818d" text-anchor="end" font-weight="normal">-20</text><line x1="65.00" y1="190.00" x2="820.00" y2="190.00" stroke="#e0e6eb" stroke-width="1"/><text x="54.00" y="195.00" font-size="14" fill="#75818d" text-anchor="end" font-weight="normal">-30</text><line x1="65.00" y1="230.00" x2="820.00" y2="230.00" stroke="#e0e6eb" stroke-width="1"/><text x="54.00" y="235.00" font-size="14" fill="#75818d" text-anchor="end" font-weight="normal">-40</text><rect x="115.00" y="70.00" width="110.00" height="120.00" rx="3" fill="#2563a6" opacity="1"/><text x="170.00" y="136.00" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="600">-30</text><rect x="295.00" y="190.00" width="110.00" height="24.00" rx="3" fill="#c75b25" opacity="1"/><text x="350.00" y="208.00" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="600">-6</text><rect x="475.00" y="174.00" width="110.00" height="40.00" rx="3" fill="#187b60" opacity="1"/><text x="530.00" y="200.00" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="600">+10</text><rect x="655.00" y="70.00" width="110.00" height="104.00" rx="3" fill="#2563a6" opacity="1"/><text x="710.00" y="128.00" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="600">-26</text><line x1="225.00" y1="190.00" x2="295.00" y2="190.00" stroke="#75818d" stroke-width="1" stroke-dasharray="4 4"/><line x1="405.00" y1="214.00" x2="475.00" y2="214.00" stroke="#75818d" stroke-width="1" stroke-dasharray="4 4"/><line x1="585.00" y1="174.00" x2="655.00" y2="174.00" stroke="#75818d" stroke-width="1" stroke-dasharray="4 4"/><text x="170.00" y="277.00" font-size="15" fill="#213447" text-anchor="middle" font-weight="normal">Starting</text><text x="170.00" y="298.00" font-size="15" fill="#213447" text-anchor="middle" font-weight="normal">wealth</text><text x="350.00" y="277.00" font-size="15" fill="#213447" text-anchor="middle" font-weight="normal">Current account</text><text x="350.00" y="298.00" font-size="15" fill="#213447" text-anchor="middle" font-weight="normal">deficit</text><text x="530.00" y="277.00" font-size="15" fill="#213447" text-anchor="middle" font-weight="normal">Net valuation</text><text x="530.00" y="298.00" font-size="15" fill="#213447" text-anchor="middle" font-weight="normal">gain</text><text x="710.00" y="277.00" font-size="15" fill="#213447" text-anchor="middle" font-weight="normal">Ending</text><text x="710.00" y="298.00" font-size="15" fill="#213447" text-anchor="middle" font-weight="normal">wealth</text><text x="435.00" y="332.00" font-size="16" fill="#213447" text-anchor="middle" font-weight="normal">Illustrative amounts: -30 - 6 + 10 = -26</text></svg></div>
+```
+
+::: {.figure-caption}
+A valuation gain can outweigh a current account deficit. These are hypothetical amounts, not a historical decomposition.
+:::
+
+Repeated current account deficits make a negative contribution to wealth over time. Annual wealth changes also depend on valuation gains and losses, so wealth need not move in the same direction every year.
+
+## 5. Exchange rates and valuation
+
+Suppose some assets and liabilities are denominated in euros. Expressing everything in dollars gives
+
+$$
+W=A_{\$}+EA_{\text{€}}-L_{\$}-EL_{\text{€}}.
+$$
+
+Holding asset quantities and local-currency prices fixed,
+
+$$
+\Delta W=(A_{\text{€}}-L_{\text{€}})\Delta E.
+$$
+
+A dollar depreciation raises the dollar value of both euro assets and euro liabilities. The net effect depends on which is larger.
+
+| Currency exposure | Effect of dollar depreciation, other things equal |
+|---|---|
+| More euro assets than euro liabilities | Valuation gain |
+| More euro liabilities than euro assets | Valuation loss |
+| Equal euro assets and liabilities | These currency effects offset |
+
+Asset prices matter too. A rise in the value of domestic equity owned by foreigners raises measured external liabilities and can reduce $W$.
+
+### Read the units on a wealth chart
+
+A chart of $W/Q$ measures NIIP relative to GDP. The ratio changes when either wealth or GDP changes. If negative wealth stays fixed while GDP grows, the ratio moves closer to zero. That is different from an increase in wealth measured in dollars.
+
+The next note uses these accounting relationships to explain why a country may choose to borrow or lend.
+
+## Practice
+
+### 1. Build the income accounts
+
+Suppose $C=50$, $I=15$, $G=20$, $EX=18$, $IM=23$, $NFIA=3$, and $NUT=2$.
+
+a. Find GNE, GDP, GNI, and national disposable income.
+b. Find TB and CA. Can the current account be balanced when the trade balance is negative?
+c. Is domestic spending greater than national disposable income?
+
+::: {.callout-tip collapse="true" title="Check your reasoning"}
+a. $GNE=85$; $Q=85+18-23=80$; $GNI=83$; $Y=85$.
+b. $TB=-5$ and $CA=-5+3+2=0$. Net income and transfers can offset a trade deficit.
+c. They are equal at 85.
+:::
+
+### 2. Goods, income, assets, or valuation?
+
+a. Classify the main entry when a resident receives a foreign dividend, buys a foreign share, or pays for a hotel abroad. Give the account and sign.
+b. A foreign share already owned by a resident rises in price. Is that a CA receipt or an FA purchase?
+c. A resident imports a computer worth 40 by issuing a debt claim to its foreign seller. Give both entries.
+
+::: {.callout-tip collapse="true" title="Check your reasoning"}
+a. Dividend: positive CA. Foreign share purchase: negative FA. Foreign hotel: negative CA. These are the main entries; each transaction also has an offsetting entry.
+b. Neither. It is a valuation gain on an existing asset.
+c. Import: $CA=-40$. Increase in liabilities to the foreign seller: $FA=+40$.
+:::
+
+### 3. Follow saving into the current account
+
+Private saving is 24, government saving is $-4$, and domestic investment is 26.
+
+a. Find national saving and CA. Is the country a net lender or obtaining net financing from abroad?
+b. Government saving then rises by 4 while private saving falls by 1. Investment is unchanged. How much does CA change?
+c. Does a government budget surplus guarantee a current account surplus?
+
+::: {.callout-tip collapse="true" title="Check your reasoning"}
+a. $S=20$ and $CA=20-26=-6$. The country obtains net financing from abroad.
+b. $\Delta CA=-1+4=+3$. CA rises to $-3$; it remains in deficit.
+c. No. Private saving and investment also matter.
+:::
+
+### 4. Separate an identity from an assumption
+
+Government purchases and investment are unchanged. Government saving rises, while private saving falls by exactly the same amount.
+
+a. What happens to national saving and CA?
+b. Which part of this statement describes behavior rather than an accounting requirement?
+c. Does simply announcing a change in taxes guarantee that households will make this offset?
+
+::: {.callout-tip collapse="true" title="Check your reasoning"}
+a. National saving and CA are unchanged.
+b. The exact private-saving offset is behavioral. The identity requires that the changes add up; it does not force that offset.
+c. No. Household responses depend on expectations and constraints. Ricardian equivalence is one benchmark under specific assumptions.
+:::
+
+### 5. Track wealth and currency exposure
+
+a. A country has external assets of 90 and liabilities of 120. During the year, CA is $-4$ and its net valuation gain is 9. Find initial and final wealth.
+b. In a separate example, a country holds €50 of assets and owes €80 of liabilities. The dollar price of a euro rises from 1.00 to 1.20. Other values are fixed. Find the valuation effect on dollar wealth.
+c. Why do the answers show that a current account deficit and a currency depreciation are insufficient by themselves to predict the change in wealth?
+
+::: {.callout-tip collapse="true" title="Check your reasoning"}
+a. Initial $W=90-120=-30$; final $W=-30-4+9=-25$.
+b. $\Delta W=(50-80)(1.20-1.00)=-6$. Euro liabilities rise in dollar value by more than euro assets.
+c. Valuation changes can offset CA flows. Currency effects depend on the currency composition of both assets and liabilities.
+:::
+
+### 6. Read a stock and a ratio
+
+a. External wealth is $-24$ in both years, while GDP rises from 120 to 160. Find NIIP/GDP in each year. Did dollar wealth increase?
+b. Can repeated CA deficits create a downward contribution to wealth while wealth still improves in an individual year?
+c. Is a foreign bond a stock or a flow? What about interest received during a year?
+
+::: {.callout-tip collapse="true" title="Check your reasoning"}
+a. The ratio changes from $-20\%$ to $-15\%$. Dollar wealth is unchanged; the denominator grew.
+b. Yes. A sufficiently large net valuation gain can outweigh that year's CA deficit.
+c. The bond holding is a stock. Interest received during a year is an income flow.
+:::

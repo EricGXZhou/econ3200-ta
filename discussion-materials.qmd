@@ -2,15 +2,20 @@
 title: "Discussion Materials"
 ---
 
-## November 18, 2026 {.week-title}
+## December 2, 2026 {.week-title}
 
 ::: {.week-card .current-week}
+
+[International Finance](materials/Dec2_International Finance.pdf){target="_blank" .material-link}
+
+:::
+
+## November 18, 2026 {.week-title}
 
 [PPP, CIP, and UIP](materials/Nov18-Arbitrage.pdf){target="_blank" .material-link}
 
 [Long-run Exchange rate](materials/Nov18-LR.pdf){target="_blank" .material-link}
 
-:::
 
 ## October 21, 2026 {.week-title}
 

@@ -3,3 +3,8 @@ title: "International Macroeconomics"
 ---
 
 Topics and learning materials for Part III of ECON 3200.
+
+- [Exchange Rates and Foreign Exchange Markets](exchange-rates.qmd)
+- [Monetary Policy and Exchange Rates](monetary-policy.qmd)
+- [International Accounts, Saving, and External Wealth](international-accounts.qmd)
+- [Intertemporal Trade and Investment](intertemporal-trade.qmd)

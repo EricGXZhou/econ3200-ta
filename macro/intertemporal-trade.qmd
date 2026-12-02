@@ -1,0 +1,251 @@
+---
+title: "Intertemporal Trade and Investment"
+description: "How borrowing and lending move spending across time and help finance productive investment."
+---
+
+International borrowing and lending let a country exchange spending power today for spending power in the future. This can help people handle uneven incomes and finance useful investment. The future costs still have to fit the country's resources.
+
+## 1. Trade across time
+
+Start with two periods: today, 0, and tomorrow, 1. GDP is $Q_0$ today and $Q_1$ tomorrow. For now, there is no investment, government spending, or initial external wealth. The country can borrow or lend at a real interest rate $r^*$ and settles its debts by the end of period 1.
+
+Without borrowing or lending, consumption must equal production in each period. With access to finance, spending can move between periods.
+
+For example, suppose $Q_0=120$, $Q_1=80$, and $r^*=10\%$. Lending 20 today provides 22 tomorrow:
+
+| | Today | Tomorrow |
+|---|---:|---:|
+| GDP | 120 | 80 |
+| Consumption | 100 | 102 |
+| Trade balance, $TB=Q-C$ | $+20$ | $-22$ |
+
+The future 22 includes the original 20 plus 2 in interest. Lending shifts consumption toward the future; borrowing shifts it toward today.
+
+## 2. The intertemporal budget line
+
+An extra unit consumed today through borrowing requires giving up $1+r^*$ units tomorrow. The two-period budget constraint is
+
+$$
+C_0+\frac{C_1}{1+r^*}=Q_0+\frac{Q_1}{1+r^*}.
+$$
+
+Both sides measure resources in today's units. The line has slope $-(1+r^*)$, passes through the **endowment point** $(Q_0,Q_1)$, and shows consumption combinations that use all lifetime resources. With freely disposable goods, combinations below the line are affordable too.
+
+```{=html}
+<div class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 565" role="img" aria-label="A budget line of slope minus 1.1 passes through endowment consumption 120 today and 80 tomorrow. Lending 20 permits consumption 100 today and 102 tomorrow. Illustrative preference curves show this feasible choice can be preferred." style="font-family:system-ui,sans-serif;background:#fff"><title>A two-period budget line and a preferred lending choice</title><desc>A budget line of slope minus 1.1 passes through endowment consumption 120 today and 80 tomorrow. Lending 20 permits consumption 100 today and 102 tomorrow. Illustrative preference curves show this feasible choice can be preferred.</desc><text x="90.00" y="30.00" font-size="18" fill="#213447" text-anchor="start" font-weight="600">Tomorrow&#x27;s consumption, C1</text><line x1="90.00" y1="64.00" x2="90.00" y2="450.00" stroke="#213447" stroke-width="1.6"/><line x1="90.00" y1="450.00" x2="765.00" y2="450.00" stroke="#213447" stroke-width="1.6"/><text x="755.00" y="498.00" font-size="18" fill="#213447" text-anchor="end" font-weight="normal">Today&#x27;s consumption, C0</text><path d="M222.95,125.56 L226.50,133.98 L230.05,141.98 L233.59,149.59 L237.14,156.83 L240.68,163.73 L244.23,170.31 L247.77,176.59 L251.32,182.60 L254.86,188.35 L258.41,193.86 L261.95,199.14 L265.50,204.21 L269.05,209.08 L272.59,213.75 L276.14,218.25 L279.68,222.59 L283.23,226.76 L286.77,230.78 L290.32,234.66 L293.86,238.41 L297.41,242.02 L300.95,245.52 L304.50,248.90 L308.05,252.17 L311.59,255.33 L315.14,258.40 L318.68,261.37 L322.23,264.25 L325.77,267.04 L329.32,269.75 L332.86,272.38 L336.41,274.94 L339.95,277.42 L343.50,279.84 L347.05,282.18 L350.59,284.47 L354.14,286.69 L357.68,288.85 L361.23,290.96 L364.77,293.01 L368.32,295.01 L371.86,296.96 L375.41,298.86 L378.95,300.72 L382.50,302.53 L386.05,304.29 L389.59,306.02 L393.14,307.70 L396.68,309.34 L400.23,310.95 L403.77,312.52 L407.32,314.06 L410.86,315.56 L414.41,317.03 L417.95,318.47 L421.50,319.88 L425.05,321.25 L428.59,322.60 L432.14,323.92 L435.68,325.21 L439.23,326.48 L442.77,327.72 L446.32,328.94 L449.86,330.13 L453.41,331.30 L456.95,332.45 L460.50,333.57 L464.05,334.68 L467.59,335.76 L471.14,336.82 L474.68,337.86 L478.23,338.89 L481.77,339.89 L485.32,340.88 L488.86,341.85 L492.41,342.80 L495.95,343.74 L499.50,344.66 L503.05,345.57 L506.59,346.45 L510.14,347.33 L513.68,348.19 L517.23,349.03 L520.77,349.86 L524.32,350.68 L527.86,351.48 L531.41,352.28 L534.95,353.05 L538.50,353.82 L542.05,354.58 L545.59,355.32 L549.14,356.05 L552.68,356.77 L556.23,357.48 L559.77,358.18 L563.32,358.86 L566.86,359.54 L570.41,360.21 L573.95,360.87 L577.50,361.52 L581.05,362.15 L584.59,362.78 L588.14,363.40 L591.68,364.02 L595.23,364.62 L598.77,365.21 L602.32,365.80 L605.86,366.38 L609.41,366.95 L612.95,367.51 L616.50,368.07 L620.05,368.62 L623.59,369.16 L627.14,369.69 L630.68,370.22 L634.23,370.74 L637.77,371.25 L641.32,371.76 L644.86,372.26 L648.41,372.75 L651.95,373.24 L655.50,373.72 L659.05,374.20 L662.59,374.66 L666.14,375.13 L669.68,375.59 L673.23,376.04 L676.77,376.49 L680.32,376.93 L683.86,377.36 L687.41,377.79 L690.95,378.22 L694.50,378.64 L698.05,379.06" fill="none" stroke="#75818d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/><path d="M222.95,105.28 L226.50,114.23 L230.05,122.73 L233.59,130.81 L237.14,138.50 L240.68,145.83 L244.23,152.83 L247.77,159.50 L251.32,165.89 L254.86,172.00 L258.41,177.85 L261.95,183.46 L265.50,188.85 L269.05,194.02 L272.59,198.99 L276.14,203.77 L279.68,208.37 L283.23,212.81 L286.77,217.08 L290.32,221.20 L293.86,225.18 L297.41,229.02 L300.95,232.74 L304.50,236.33 L308.05,239.80 L311.59,243.17 L315.14,246.42 L318.68,249.58 L322.23,252.64 L325.77,255.61 L329.32,258.49 L332.86,261.28 L336.41,264.00 L339.95,266.64 L343.50,269.20 L347.05,271.70 L350.59,274.12 L354.14,276.48 L357.68,278.78 L361.23,281.02 L364.77,283.20 L368.32,285.32 L371.86,287.40 L375.41,289.42 L378.95,291.39 L382.50,293.31 L386.05,295.18 L389.59,297.02 L393.14,298.81 L396.68,300.55 L400.23,302.26 L403.77,303.93 L407.32,305.56 L410.86,307.16 L414.41,308.72 L417.95,310.25 L421.50,311.74 L425.05,313.21 L428.59,314.64 L432.14,316.04 L435.68,317.41 L439.23,318.76 L442.77,320.08 L446.32,321.37 L449.86,322.64 L453.41,323.88 L456.95,325.10 L460.50,326.30 L464.05,327.47 L467.59,328.62 L471.14,329.75 L474.68,330.86 L478.23,331.94 L481.77,333.01 L485.32,334.06 L488.86,335.09 L492.41,336.10 L495.95,337.10 L499.50,338.08 L503.05,339.04 L506.59,339.98 L510.14,340.91 L513.68,341.82 L517.23,342.72 L520.77,343.60 L524.32,344.47 L527.86,345.33 L531.41,346.17 L534.95,347.00 L538.50,347.81 L542.05,348.61 L545.59,349.40 L549.14,350.18 L552.68,350.94 L556.23,351.70 L559.77,352.44 L563.32,353.17 L566.86,353.89 L570.41,354.60 L573.95,355.30 L577.50,355.98 L581.05,356.66 L584.59,357.33 L588.14,357.99 L591.68,358.64 L595.23,359.28 L598.77,359.92 L602.32,360.54 L605.86,361.15 L609.41,361.76 L612.95,362.36 L616.50,362.95 L620.05,363.53 L623.59,364.11 L627.14,364.67 L630.68,365.23 L634.23,365.78 L637.77,366.33 L641.32,366.87 L644.86,367.40 L648.41,367.92 L651.95,368.44 L655.50,368.95 L659.05,369.46 L662.59,369.96 L666.14,370.45 L669.68,370.94 L673.23,371.42 L676.77,371.89 L680.32,372.36 L683.86,372.82 L687.41,373.28 L690.95,373.73 L694.50,374.18 L698.05,374.62" fill="none" stroke="#187b60" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M90.00,127.58 L659.42,450.00" fill="none" stroke="#213447" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><line x1="444.55" y1="328.33" x2="444.55" y2="450.00" stroke="#2563a6" stroke-width="1" stroke-dasharray="4 4"/><line x1="90.00" y1="328.33" x2="444.55" y2="328.33" stroke="#2563a6" stroke-width="1" stroke-dasharray="4 4"/><circle cx="444.55" cy="328.33" r="6" fill="#2563a6"/><circle cx="385.45" cy="294.88" r="6" fill="#187b60"/><line x1="393.45" y1="287.88" x2="445.00" y2="244.00" stroke="#187b60" stroke-width="1.2"/><text x="450.00" y="240.00" font-size="16" fill="#187b60" text-anchor="start" font-weight="normal">Lending choice (100, 102)</text><line x1="451.55" y1="335.33" x2="527.00" y2="407.00" stroke="#2563a6" stroke-width="1.2"/><text x="535.00" y="425.00" font-size="16" fill="#2563a6" text-anchor="start" font-weight="normal">Endowment (120, 80)</text><text x="444.55" y="475.00" font-size="15" fill="#2563a6" text-anchor="middle" font-weight="normal">120</text><text x="77.00" y="333.33" font-size="15" fill="#2563a6" text-anchor="end" font-weight="normal">80</text><text x="78.00" y="132.58" font-size="15" fill="#213447" text-anchor="end" font-weight="normal">212</text><text x="659.42" y="475.00" font-size="15" fill="#213447" text-anchor="middle" font-weight="normal">192.7</text><text x="540.00" y="78.00" font-size="16" fill="#213447" text-anchor="start" font-weight="normal">Budget-line slope = -1.10</text><text x="540.00" y="103.00" font-size="15" fill="#75818d" text-anchor="start" font-weight="normal">Interest rate = 10%</text><line x1="95.00" y1="536.00" x2="129.00" y2="536.00" stroke="#75818d" stroke-width="2" stroke-dasharray="5 5"/><text x="138.00" y="541.00" font-size="14" fill="#75818d" text-anchor="start" font-weight="normal">Preference curve through endowment</text><line x1="465.00" y1="536.00" x2="499.00" y2="536.00" stroke="#187b60" stroke-width="2"/><text x="508.00" y="541.00" font-size="14" fill="#187b60" text-anchor="start" font-weight="normal">A higher preference curve</text></svg></div>
+```
+
+::: {.figure-caption}
+The budget line shows what is affordable; preference curves show what is desirable. The marked lending choice is one preferred feasible point for the illustrated preferences.
+:::
+
+| Position relative to the endowment point | Today's trade balance | Meaning |
+|---|---|---|
+| $C_0<Q_0$ | Positive | Lend today; receive more tomorrow |
+| $C_0>Q_0$ | Negative | Borrow today; repay tomorrow |
+
+### Where do the gains come from?
+
+The original consumption choice remains available. Finance adds more choices along the budget line. A country that prefers a new combination can choose it; a country that prefers the original point can stay there. With voluntary choice and no financing frictions, its best available choice is therefore at least as good as before.
+
+The figure's curved lines illustrate preferences for a more balanced consumption pattern. A higher curve means a preferred combination. The marked lending choice is preferred to the endowment for these illustrated preferences; it is not a claim that lending is always best.
+
+Strict gains require a new feasible choice that is preferred to the old one. Equal consumption in every period is a useful example of **consumption smoothing**, not a universal prediction. Borrowing cannot make both periods' consumption exceed their endowment levels when output and lifetime resources are fixed.
+
+## 3. Repayment, interest, and the current account
+
+With no initial external wealth, the first period's trade balance becomes its end-of-period external wealth: $W_0=TB_0$. In period 1, it earns or pays interest on that position:
+
+$$
+NFIA_1=r^*W_0,\qquad CA_1=TB_1+r^*W_0.
+$$
+
+For the lending example, the future trade deficit is 22, but interest income is 2. The future current account is therefore $-20$, which reduces external wealth from $+20$ to zero. **Repayment of principal and payment of interest have different roles in the accounts.**
+
+The budget constraint can also be written
+
+$$
+TB_0+\frac{TB_1}{1+r^*}=0.
+$$
+
+In this two-period model, the present value of trade surpluses offsets the present value of trade deficits. The zero on the right relies on zero initial external wealth and full settlement at the end.
+
+## 4. Present value: compare amounts at the same date
+
+At a 10% interest rate, 10 today can become 11 next year. Thus 11 next year is worth 10 today. In general,
+
+$$
+PV(x_t)=\frac{x_t}{(1+r^*)^t}.
+$$
+
+More distant receipts have a smaller present value. A higher discount rate also reduces the value today of a given future receipt.
+
+### A payment that continues every year
+
+Suppose a project pays a constant amount $x$ each year, starting in year 1 and continuing forever. With a constant positive interest rate,
+
+$$
+PV=\frac{x}{1+r^*}+\frac{x}{(1+r^*)^2}+\cdots=\frac{x}{r^*}.
+$$
+
+This is a **perpetuity**. If the first payment arrives today instead, add today's payment: $PV=x+x/r^*$.
+
+Timing also matters for consumption smoothing. If constant consumption $C$ starts **today** and continues forever,
+
+$$
+PV(C)=C+\frac{C}{r^*},
+\qquad C=\frac{r^*}{1+r^*}PV(C).
+$$
+
+Multiplying present value by $r^*$ gives the annual payment only when payments start in year 1.
+
+## 5. Borrowing to invest
+
+Borrowing can finance machines, infrastructure, or other productive capital. That changes future production as well as the timing of consumption.
+
+### Keep the project's timing clear
+
+```{=html}
+<div class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 375" role="img" aria-label="The first project costs I in year zero and returns principal plus a one-period net return in year one. The second costs I today and yields extra output MPK times I every year starting in year one." style="font-family:system-ui,sans-serif;background:#fff"><title>One-period and permanent-flow investment models</title><desc>The first project costs I in year zero and returns principal plus a one-period net return in year one. The second costs I today and yields extra output MPK times I every year starting in year one.</desc><text x="30.00" y="29.00" font-size="20" fill="#213447" text-anchor="start" font-weight="600">One future payoff; project ends</text><line x1="80.00" y1="85.00" x2="805.00" y2="85.00" stroke="#75818d" stroke-width="2"/><circle cx="120.00" cy="85.00" r="5" fill="#2563a6"/><text x="120.00" y="66.00" font-size="16" fill="#213447" text-anchor="middle" font-weight="normal">Year 0</text><circle cx="510.00" cy="85.00" r="5" fill="#2563a6"/><text x="510.00" y="66.00" font-size="16" fill="#213447" text-anchor="middle" font-weight="normal">Year 1</text><text x="120.00" y="124.00" font-size="23" fill="#c75b25" text-anchor="middle" font-weight="600">-I</text><text x="510.00" y="124.00" font-size="23" fill="#187b60" text-anchor="middle" font-weight="600">(1 + ρ) I</text><text x="510.00" y="150.00" font-size="15" fill="#213447" text-anchor="middle" font-weight="normal">Principal recovered plus net return</text><text x="30.00" y="209.00" font-size="20" fill="#213447" text-anchor="start" font-weight="600">A continuing annual output flow</text><line x1="80.00" y1="263.00" x2="840.00" y2="263.00" stroke="#75818d" stroke-width="2"/><circle cx="120.00" cy="263.00" r="5" fill="#2563a6"/><text x="120.00" y="244.00" font-size="16" fill="#213447" text-anchor="middle" font-weight="normal">Year 0</text><text x="120.00" y="305.00" font-size="22" fill="#c75b25" text-anchor="middle" font-weight="600">-I</text><circle cx="330.00" cy="263.00" r="5" fill="#2563a6"/><text x="330.00" y="244.00" font-size="16" fill="#213447" text-anchor="middle" font-weight="normal">Year 1</text><text x="330.00" y="305.00" font-size="22" fill="#187b60" text-anchor="middle" font-weight="600">MPK × I</text><circle cx="540.00" cy="263.00" r="5" fill="#2563a6"/><text x="540.00" y="244.00" font-size="16" fill="#213447" text-anchor="middle" font-weight="normal">Year 2</text><text x="540.00" y="305.00" font-size="22" fill="#187b60" text-anchor="middle" font-weight="600">MPK × I</text><circle cx="750.00" cy="263.00" r="5" fill="#2563a6"/><text x="750.00" y="244.00" font-size="16" fill="#213447" text-anchor="middle" font-weight="normal">Year 3</text><text x="750.00" y="305.00" font-size="22" fill="#187b60" text-anchor="middle" font-weight="600">MPK × I</text><text x="855.00" y="269.00" font-size="24" fill="#213447" text-anchor="start" font-weight="normal">...</text><text x="450.00" y="350.00" font-size="16" fill="#213447" text-anchor="middle" font-weight="normal">The annual output flow and the debt repayment schedule are separate.</text></svg></div>
+```
+
+::: {.figure-caption}
+Match the payoff definition to the model. A continuing annual output flow is different from a single gross payoff that returns principal.
+:::
+
+| Project model | Future output received | Financing cost to compare |
+|---|---|---|
+| Two-period project with full recovery of principal | One gross payoff, such as $(1+\rho)I_0$, in period 1 | Principal plus interest in period 1 |
+| Capital that yields a permanent annual output flow, with no depreciation | $MPK\times I_0$ each year from year 1 | Present value of the stream versus today's investment cost |
+
+Here $\rho$ is a one-period net return. $MPK$, the **marginal product of capital**, is the extra annual output per unit of capital in the second model. An annual output flow does not automatically include repayment of the investment principal.
+
+In the permanent-flow model,
+
+$$
+NPV=\frac{MPK\times I_0}{r^*}-I_0.
+$$
+
+The project's **net present value (NPV)** is positive when $MPK>r^*$. This comparison assumes certain output, a constant borrowing rate, and no depreciation or extra costs. A risky project's expected return and financing conditions need closer attention.
+
+Positive NPV means the project expands lifetime consumption possibilities. The country can choose how to spread the gain over time. With zero initial external wealth, no transfers or valuation effects, and a borrowing plan that satisfies the long-run budget constraint,
+
+$$
+PV(C)=PV(Q)-PV(I)-PV(G).
+$$
+
+### A useful project may still be hard to finance
+
+Lenders care about repayment risk and enforceable claims. Borrowing limits or a risk premium can prevent a country from financing every productive project at the world interest rate. Investment profitability and access to funding are separate questions.
+
+Borrowing must also cover the whole spending plan. With no government purchases, no initial foreign assets, and no initial interest income,
+
+$$
+B_0=C_0+I_0-Q_0.
+$$
+
+Here $B_0$ is net foreign borrowing in year 0. It equals investment only if current consumption equals current output. Raising consumption today as well as investing requires additional financing.
+
+## 6. Follow the accounts over time
+
+With no transfers, capital gains, or other adjustments, a simple accounting sequence is
+
+$$
+\begin{aligned}
+TB_t&=Q_t-C_t-I_t-G_t,\\
+NFIA_t&=r^*W_{t-1},\\
+CA_t&=TB_t+NFIA_t,\\
+FA_t&=-CA_t,\\
+W_t&=W_{t-1}+CA_t.
+\end{aligned}
+$$
+
+Use the **position inherited from the previous period** to calculate interest. Higher GDP raises national income only after allowing for income paid to foreign asset holders.
+
+In a two-period model, debt is fully settled at the end. In an infinite-horizon model, debt can remain constant while the borrower pays interest each year. A trade surplus that just covers net interest payments leaves CA and the change in wealth at zero. The debt still exists.
+
+Such a plan can satisfy the long-run budget constraint: discounted outstanding debt tends to zero while output finances the interest. A plan that continually borrows just to cover all interest, without future resources to service the debt, does not satisfy that condition in this model.
+
+## Practice
+
+### 1. Move consumption across time
+
+An economy has $Q_0=60$, $Q_1=84$, and $r^*=20\%$. There is no investment, government spending, or initial external wealth. Debt is settled in period 1.
+
+a. If it chooses $C_0=70$, what is the borrowing amount and required repayment?
+b. Find $C_1$. Is $(70,84)$ affordable?
+c. What does the budget line's slope mean?
+
+::: {.callout-tip collapse="true" title="Check your reasoning"}
+a. It borrows 10 and repays 12.
+b. $C_1=84-12=72$. The combination $(70,84)$ exceeds lifetime resources.
+c. The slope is $-1.2$: one extra unit today costs 1.2 units tomorrow.
+:::
+
+### 2. Choices and well-being
+
+a. After borrowing and lending become available, can the country still choose its original endowment point?
+b. Is every new affordable consumption combination better than the original one?
+c. Must there be a strict gain if the country already prefers its endowment to all other affordable choices? Does consumption smoothing always require $C_0=C_1$?
+
+::: {.callout-tip collapse="true" title="Check your reasoning"}
+a. Yes. It can choose zero borrowing and zero lending.
+b. No. Preferences determine which combinations are better. The benefit is the ability to choose among more possibilities.
+c. There need not be a strict gain in that case. Equal consumption is one possible smoothing rule; optimal timing also depends on preferences and the interest rate.
+:::
+
+### 3. Value a stream of output
+
+A project costs 30 today and adds 4 to annual output forever, starting next year. The constant interest rate is 10%. Assume no depreciation or risk.
+
+a. Find the present value of the extra output and the project's NPV.
+b. If the same stream also included a payment of 4 today, what would its present value be?
+c. Is the annual output flow the same as a one-time payoff that includes repayment of principal?
+
+::: {.callout-tip collapse="true" title="Check your reasoning"}
+a. $PV=4/0.10=40$; $NPV=40-30=10$.
+b. $4+40=44$.
+c. No. The 4 is an annual output flow. A one-time gross payoff uses a different timing and principal-recovery assumption.
+:::
+
+### 4. Spread resources over time
+
+A country has resources with a present value of 220 at a constant 10% interest rate. Assume it chooses constant consumption forever.
+
+a. What annual consumption is affordable if consumption starts today?
+b. What if the first consumption occurs next year instead?
+c. Why must the first consumption date be stated?
+
+::: {.callout-tip collapse="true" title="Check your reasoning"}
+a. $C=220(0.10/1.10)=20$.
+b. $C=220(0.10)=22$.
+c. Consumption today also uses resources. The two streams contain different numbers of payments before discounting.
+:::
+
+### 5. Interest is not principal
+
+At the start of a year, external wealth is $-40$. The interest rate is 5%, TB is $+3$, and transfers and valuation effects are zero.
+
+a. Find NFIA, CA, FA, and end-of-year external wealth.
+b. What TB would leave external wealth unchanged?
+c. If CA is zero, does that mean the country has no foreign liabilities?
+
+::: {.callout-tip collapse="true" title="Check your reasoning"}
+a. $NFIA=0.05(-40)=-2$; $CA=3-2=+1$; $FA=-1$; end-of-year $W=-39$.
+b. $TB=+2$ covers the net interest payment, giving $CA=0$ and unchanged $W=-40$.
+c. No. CA is a flow; it can be zero while an existing negative wealth position remains.
+:::
+
+### 6. Finance the whole plan
+
+Today GDP is 80, planned investment is 12, and planned consumption is 83. There is no government spending or initial external wealth.
+
+a. How much net foreign borrowing is needed? Why does it differ from investment?
+b. Would a positive-NPV project guarantee access to this funding?
+c. A project raises future GDP. What else must be considered before claiming that residents can consume all of that extra output?
+
+::: {.callout-tip collapse="true" title="Check your reasoning"}
+a. $B_0=83+12-80=15$. Borrowing finances the 12 of investment and the 3 of consumption above current output.
+b. No. Lenders may impose borrowing limits or charge for repayment risk.
+c. Interest and any principal repayment, other spending commitments, and the timing of the borrowing plan. Additional output expands possibilities, but financing costs use some of those resources.
+:::

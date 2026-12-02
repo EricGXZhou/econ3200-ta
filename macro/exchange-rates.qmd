@@ -4,8 +4,6 @@ title: "Exchange Rates and Foreign Exchange Markets"
 
 How do exchange rates affect international transactions, and what links exchange rates to interest rates and prices?
 
-This note accompanies Lectures 16–17 and the relevant material in Feenstra–Taylor Chapters 13–14. The goal is to understand the equations and their economic intuition, not simply memorize them.
-
 ## 1. Exchange Rate Quotations and Cross Rates
 
 An **exchange rate** is the price of one currency in terms of another. In ECON 3200, we quote it as the **domestic currency price of one unit of foreign currency**. For the United States and Eurozone,

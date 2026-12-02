@@ -1,0 +1,217 @@
+---
+title: "Monetary Policy and Exchange Rates"
+description: "How money, interest rates, and expectations determine exchange rates."
+---
+
+How can a change in the money supply move an exchange rate within minutes? Interest rates connect the money market to the foreign exchange market. Expectations connect today to the future.
+
+## 1. The interest rate connects two markets
+
+People need money for transactions. Holding more money also means giving up interest that could have been earned on other assets. Money demand therefore rises with real GDP, $Q$, and falls with the interest rate:
+
+$$
+\frac{M}{P}=L(i_H)Q.
+$$
+
+Here $M/P$ is the purchasing power of the money supply. In the short run, prices are sticky. A rise in $M$, with $P$ and $Q$ fixed, increases real money balances and lowers $i_H$.
+
+In the foreign exchange market, investors compare returns measured in the **same currency**. A euro deposit earns euro interest, but its dollar return also depends on the exchange rate.
+
+**Uncovered interest parity (UIP)** says that comparable dollar and euro deposits have the same expected dollar return in this model:
+
+$$
+\underbrace{i_H}_{\text{domestic return, DR}}
+\approx
+\underbrace{i_F+\frac{E^e-E}{E}}_{\text{foreign return in dollars, FR}}.
+$$
+
+The second term is the expected percentage rise in the dollar price of a euro. A higher euro price in the future raises the expected dollar return on a euro deposit.
+
+Throughout this note, numerical calculations use this **approximate UIP equation**, with interest rates written as decimals.
+
+::: {.callout-note collapse="true" title="Where does the approximation come from?"}
+Starting with one dollar, buying euros, earning euro interest, and converting back at the expected future rate gives an expected payoff of $(1+i_F)E^e/E$. Under the model's equal-expected-return assumption,
+
+$$
+1+i_H=(1+i_F)\frac{E^e}{E}.
+$$
+
+Dropping the product of the interest rate and expected currency change gives the approximate equation above. UIP assumes away a currency risk premium; it does not guarantee the future exchange rate.
+:::
+
+### Read and draw the FX diagram
+
+Put $E$ on the horizontal axis and expected returns on the vertical axis.
+
+- **DR is horizontal:** the dollar interest rate does not depend on today's $E$.
+- **FR slopes down:** with $E^e$ fixed, buying euros at a higher price today lowers their expected dollar return.
+- **The intersection gives today's equilibrium $E$.**
+
+```{=html}
+<div class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 910 380" role="img" aria-label="A temporary monetary expansion shifts real money supply right, lowers the interest rate, shifts domestic return down, and raises the dollar price of a euro. The foreign-return curve is unchanged." style="font-family:system-ui,sans-serif;background:#fff"><title>Money supply, interest rates, and the exchange rate</title><desc>A temporary monetary expansion shifts real money supply right, lowers the interest rate, shifts domestic return down, and raises the dollar price of a euro. The foreign-return curve is unchanged.</desc><text x="227.50" y="29.00" font-size="20" fill="#213447" text-anchor="middle" font-weight="600">Money market</text><line x1="75.00" y1="68.00" x2="75.00" y2="275.00" stroke="#213447" stroke-width="1.4"/><line x1="75.00" y1="275.00" x2="380.00" y2="275.00" stroke="#213447" stroke-width="1.4"/><text x="677.50" y="29.00" font-size="20" fill="#213447" text-anchor="middle" font-weight="600">Foreign exchange market</text><line x1="525.00" y1="68.00" x2="525.00" y2="275.00" stroke="#213447" stroke-width="1.4"/><line x1="525.00" y1="275.00" x2="830.00" y2="275.00" stroke="#213447" stroke-width="1.4"/><text x="75.00" y="57.00" font-size="16" fill="#213447" text-anchor="start" font-weight="normal">Interest rate</text><text x="525.00" y="57.00" font-size="16" fill="#213447" text-anchor="start" font-weight="normal">Expected return</text><text x="225.00" y="326.00" font-size="16" fill="#213447" text-anchor="middle" font-weight="normal">Real money balances, M/P</text><text x="678.00" y="326.00" font-size="16" fill="#213447" text-anchor="middle" font-weight="normal">Dollar price of a euro, E</text><path d="M91.94,104.00 L95.33,105.90 L98.72,107.80 L102.11,109.70 L105.50,111.60 L108.89,113.50 L112.28,115.40 L115.67,117.30 L119.06,119.20 L122.44,121.10 L125.83,123.00 L129.22,124.90 L132.61,126.80 L136.00,128.70 L139.39,130.60 L142.78,132.50 L146.17,134.40 L149.56,136.30 L152.94,138.20 L156.33,140.10 L159.72,142.00 L163.11,143.90 L166.50,145.80 L169.89,147.70 L173.28,149.60 L176.67,151.50 L180.06,153.40 L183.44,155.30 L186.83,157.20 L190.22,159.10 L193.61,161.00 L197.00,162.90 L200.39,164.80 L203.78,166.70 L207.17,168.60 L210.56,170.50 L213.94,172.40 L217.33,174.30 L220.72,176.20 L224.11,178.10 L227.50,180.00 L230.89,181.90 L234.28,183.80 L237.67,185.70 L241.06,187.60 L244.44,189.50 L247.83,191.40 L251.22,193.30 L254.61,195.20 L258.00,197.10 L261.39,199.00 L264.78,200.90 L268.17,202.80 L271.56,204.70 L274.94,206.60 L278.33,208.50 L281.72,210.40 L285.11,212.30 L288.50,214.20 L291.89,216.10 L295.28,218.00 L298.67,219.90 L302.06,221.80 L305.44,223.70 L308.83,225.60 L312.22,227.50 L315.61,229.40 L319.00,231.30 L322.39,233.20 L325.78,235.10 L329.17,237.00 L332.56,238.90 L335.94,240.80 L339.33,242.70 L342.72,244.60 L346.11,246.50 L349.50,248.40 L352.89,250.30 L356.28,252.20 L359.67,254.10 L363.06,256.00" fill="none" stroke="#75818d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><text x="357.06" y="248.00" font-size="15" fill="#75818d" text-anchor="end" font-weight="normal">MD</text><line x1="193.61" y1="73.00" x2="193.61" y2="275.00" stroke="#2563a6" stroke-width="2.5"/><line x1="75.00" y1="161.00" x2="193.61" y2="161.00" stroke="#2563a6" stroke-width="1.1" stroke-dasharray="4 4"/><circle cx="193.61" cy="161.00" r="5" fill="#2563a6"/><text x="193.61" y="300.00" font-size="16" fill="#2563a6" text-anchor="middle" font-weight="normal">M₀/P</text><text x="64.00" y="166.00" font-size="16" fill="#2563a6" text-anchor="end" font-weight="normal">i₀</text><line x1="295.28" y1="73.00" x2="295.28" y2="275.00" stroke="#c75b25" stroke-width="2.5" stroke-dasharray="7 4"/><line x1="75.00" y1="218.00" x2="295.28" y2="218.00" stroke="#c75b25" stroke-width="1.1" stroke-dasharray="4 4"/><circle cx="295.28" cy="218.00" r="5" fill="#c75b25"/><text x="295.28" y="300.00" font-size="16" fill="#c75b25" text-anchor="middle" font-weight="normal">M₁/P</text><text x="64.00" y="223.00" font-size="16" fill="#c75b25" text-anchor="end" font-weight="normal">i₁</text><path d="M541.05,77.26 L542.98,79.07 L544.91,80.88 L546.83,82.69 L548.76,84.49 L550.68,86.29 L552.61,88.09 L554.54,89.88 L556.46,91.67 L558.39,93.46 L560.32,95.24 L562.24,97.02 L564.17,98.80 L566.09,100.57 L568.02,102.34 L569.95,104.11 L571.87,105.88 L573.80,107.64 L575.73,109.40 L577.65,111.15 L579.58,112.91 L581.51,114.66 L583.43,116.40 L585.36,118.15 L587.28,119.89 L589.21,121.62 L591.14,123.36 L593.06,125.09 L594.99,126.82 L596.92,128.54 L598.84,130.27 L600.77,131.99 L602.69,133.70 L604.62,135.42 L606.55,137.13 L608.47,138.83 L610.40,140.54 L612.33,142.24 L614.25,143.94 L616.18,145.63 L618.11,147.33 L620.03,149.02 L621.96,150.70 L623.88,152.39 L625.81,154.07 L627.74,155.75 L629.66,157.42 L631.59,159.10 L633.52,160.77 L635.44,162.43 L637.37,164.10 L639.29,165.76 L641.22,167.42 L643.15,169.08 L645.07,170.73 L647.00,172.38 L648.93,174.03 L650.85,175.67 L652.78,177.31 L654.71,178.95 L656.63,180.59 L658.56,182.22 L660.48,183.85 L662.41,185.48 L664.34,187.11 L666.26,188.73 L668.19,190.35 L670.12,191.97 L672.04,193.58 L673.97,195.19 L675.89,196.80 L677.82,198.41 L679.75,200.01 L681.67,201.61 L683.60,203.21 L685.53,204.81 L687.45,206.40 L689.38,207.99 L691.31,209.58 L693.23,211.16 L695.16,212.74 L697.08,214.32 L699.01,215.90 L700.94,217.48 L702.86,219.05 L704.79,220.62 L706.72,222.18 L708.64,223.75 L710.57,225.31 L712.49,226.87 L714.42,228.43 L716.35,229.98 L718.27,231.53 L720.20,233.08 L722.13,234.63 L724.05,236.17 L725.98,237.71 L727.91,239.25 L729.83,240.79 L731.76,242.32 L733.68,243.85 L735.61,245.38 L737.54,246.91 L739.46,248.43 L741.39,249.95 L743.32,251.47 L745.24,252.99 L747.17,254.50 L749.09,256.01 L751.02,257.52 L752.95,259.03 L754.87,260.53 L756.80,262.03 L758.73,263.53 L760.65,265.03 L762.58,266.52 L764.51,268.01" fill="none" stroke="#75818d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><text x="754.55" y="251.28" font-size="16" fill="#75818d" text-anchor="start" font-weight="normal">FR</text><line x1="525.00" y1="161.00" x2="830.00" y2="161.00" stroke="#2563a6" stroke-width="2.4"/><text x="835.00" y="166.00" font-size="16" fill="#2563a6" text-anchor="start" font-weight="normal">DR₀</text><line x1="633.78" y1="161.00" x2="633.78" y2="275.00" stroke="#2563a6" stroke-width="1.1" stroke-dasharray="4 4"/><circle cx="633.78" cy="161.00" r="5" fill="#2563a6"/><text x="633.78" y="300.00" font-size="16" fill="#2563a6" text-anchor="middle" font-weight="normal">E₀</text><text x="514.00" y="166.00" font-size="16" fill="#2563a6" text-anchor="end" font-weight="normal">i₀</text><line x1="525.00" y1="218.00" x2="830.00" y2="218.00" stroke="#c75b25" stroke-width="2.4" stroke-dasharray="7 4"/><text x="835.00" y="223.00" font-size="16" fill="#c75b25" text-anchor="start" font-weight="normal">DR₁</text><line x1="701.58" y1="218.00" x2="701.58" y2="275.00" stroke="#c75b25" stroke-width="1.1" stroke-dasharray="4 4"/><circle cx="701.58" cy="218.00" r="5" fill="#c75b25"/><text x="701.58" y="300.00" font-size="16" fill="#c75b25" text-anchor="middle" font-weight="normal">E₁</text><text x="514.00" y="223.00" font-size="16" fill="#c75b25" text-anchor="end" font-weight="normal">i₁</text><text x="215.00" y="358.00" font-size="15" fill="#2563a6" text-anchor="middle" font-weight="normal">Blue: original equilibrium</text><text x="665.00" y="358.00" font-size="15" fill="#c75b25" text-anchor="middle" font-weight="normal">Orange: temporary expansion</text></svg></div>
+```
+
+::: {.figure-caption}
+Prices, real GDP, the foreign interest rate, and the expected future exchange rate are fixed. Only real money supply and the domestic return shift.
+:::
+
+A temporary monetary expansion lowers the dollar return. At the old exchange rate, euro deposits become more attractive. The dollar depreciates today until their expected dollar return falls enough to restore equality.
+
+| Change, holding the other inputs fixed | Curve that shifts | Today's $E$ |
+|---|---|---|
+| Dollar interest rate rises | DR up | Falls: dollar appreciation |
+| Euro interest rate rises | FR up | Rises: dollar depreciation |
+| Expected future $E^e$ rises | FR up | Rises: dollar depreciation |
+| U.S. real GDP rises, with $M$ and sticky $P$ fixed | Higher money demand raises $i_H$; DR up | Falls |
+
+**A curve shifts when one of its inputs changes.** A change in today's $E$, with $i_F$ and $E^e$ fixed, is a movement along FR.
+
+## 2. Today's rate and the expected future rate
+
+The same approximate UIP condition can answer two different questions:
+
+$$
+E\approx\frac{E^e}{1+i_H-i_F},
+\qquad
+E^e\approx E(1+i_H-i_F).
+$$
+
+The first finds today's exchange rate from a given expectation. The second finds the expectation consistent with observed rates and today's exchange rate.
+
+If $i_H>i_F$, UIP implies expected dollar depreciation **from today's exchange rate**. Yet a rise in $i_H$, with $E^e$ fixed, causes immediate dollar appreciation. Both can happen: the dollar strengthens today, then is expected to weaken from that stronger starting point.
+
+Before using either equation, state what happens to expectations. An interest-rate change alone does not tell us how $E^e$ changes.
+
+## 3. Temporary and permanent monetary changes
+
+Assume an economy starts in long-run equilibrium. Real GDP and foreign conditions stay fixed.
+
+A **temporary expansion** raises the money supply for a short time. If investors expect reversal before prices substantially adjust, the distant future price level and exchange rate stay unchanged. The immediate depreciation comes from the lower current interest rate.
+
+A **one-time permanent expansion** raises the money supply level permanently while leaving its subsequent growth rate unchanged. It has two immediate effects:
+
+1. Sticky prices allow real money balances to rise, lowering the interest rate.
+2. Investors expect a higher long-run price level and a higher long-run $E$.
+
+In the long run, flexible prices restore money market equilibrium. With long-run money demand and foreign prices unchanged, purchasing power parity implies
+
+$$
+P^{LR}=\frac{M}{L(i_H^{LR})Q},
+\qquad E^{LR}=\frac{P^{LR}}{P_F}.
+$$
+
+Thus a permanent 8% rise in $M$ raises the long-run price level and $E$ by 8% in this model.
+
+### Why does the exchange rate overshoot?
+
+After permanent expansion, the dollar interest rate is temporarily low. To make dollar deposits attractive enough, the dollar must be expected to appreciate during adjustment. It therefore depreciates past its new long-run level on impact:
+
+$$
+E^{SR}>E^{LR}_{new}>E_{initial}.
+$$
+
+As prices rise, $M/P$ falls, interest rates recover, and $E$ declines toward its new long-run level.
+
+Permanent contraction reverses the directions. The interest rate initially rises, prices gradually fall, and the dollar initially appreciates past its new long-run level:
+
+$$
+E^{SR}<E^{LR}_{new}<E_{initial}.
+$$
+
+```{=html}
+<div class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 660" role="img" aria-label="Six schematic panels show sticky prices adjusting gradually, interest rates jumping then returning, and exchange rates jumping past their new long-run levels in opposite directions for expansion and contraction." style="font-family:system-ui,sans-serif;background:#fff"><title>Adjustment after permanent monetary expansion and contraction</title><desc>Six schematic panels show sticky prices adjusting gradually, interest rates jumping then returning, and exchange rates jumping past their new long-run levels in opposite directions for expansion and contraction.</desc><text x="272.50" y="30.00" font-size="20" fill="#c75b25" text-anchor="middle" font-weight="600">Permanent expansion</text><text x="105.00" y="73.00" font-size="17" fill="#213447" text-anchor="start" font-weight="600">Price level</text><line x1="105.00" y1="210.00" x2="440.00" y2="210.00" stroke="#213447" stroke-width="1.4"/><line x1="105.00" y1="90.00" x2="105.00" y2="210.00" stroke="#213447" stroke-width="1.4"/><line x1="105.00" y1="143.00" x2="440.00" y2="143.00" stroke="#75818d" stroke-width="1" stroke-dasharray="4 5"/><line x1="170.00" y1="90.00" x2="170.00" y2="210.00" stroke="#75818d" stroke-width="1" stroke-dasharray="3 5"/><line x1="105.00" y1="143.00" x2="170.00" y2="143.00" stroke="#2563a6" stroke-width="2.6"/><path d="M170.00,143.00 L172.70,141.59 L175.40,140.25 L178.10,138.98 L180.80,137.76 L183.50,136.60 L186.20,135.49 L188.90,134.44 L191.60,133.43 L194.30,132.48 L197.00,131.56 L199.70,130.69 L202.40,129.86 L205.10,129.07 L207.80,128.32 L210.50,127.60 L213.20,126.92 L215.90,126.27 L218.60,125.64 L221.30,125.05 L224.00,124.49 L226.70,123.95 L229.40,123.44 L232.10,122.95 L234.80,122.48 L237.50,122.04 L240.20,121.61 L242.90,121.21 L245.60,120.82 L248.30,120.46 L251.00,120.11 L253.70,119.77 L256.40,119.46 L259.10,119.15 L261.80,118.87 L264.50,118.59 L267.20,118.33 L269.90,118.08 L272.60,117.84 L275.30,117.61 L278.00,117.40 L280.70,117.19 L283.40,117.00 L286.10,116.81 L288.80,116.63 L291.50,116.46 L294.20,116.30 L296.90,116.14 L299.60,116.00 L302.30,115.86 L305.00,115.72 L307.70,115.59 L310.40,115.47 L313.10,115.36 L315.80,115.25 L318.50,115.14 L321.20,115.04 L323.90,114.94 L326.60,114.85 L329.30,114.77 L332.00,114.68 L334.70,114.61 L337.40,114.53 L340.10,114.46 L342.80,114.39 L345.50,114.32 L348.20,114.26 L350.90,114.20 L353.60,114.15 L356.30,114.09 L359.00,114.04 L361.70,113.99 L364.40,113.95 L367.10,113.90 L369.80,113.86 L372.50,113.82 L375.20,113.78 L377.90,113.74 L380.60,113.71 L383.30,113.68 L386.00,113.64 L388.70,113.61 L391.40,113.59 L394.10,113.56 L396.80,113.53 L399.50,113.51 L402.20,113.48 L404.90,113.46 L407.60,113.44 L410.30,113.42 L413.00,113.40 L415.70,113.38 L418.40,113.36 L421.10,113.35 L423.80,113.33 L426.50,113.31 L429.20,113.30 L431.90,113.29 L434.60,113.27 L437.30,113.26 L440.00,113.25" fill="none" stroke="#c75b25" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><line x1="170.00" y1="113.00" x2="440.00" y2="113.00" stroke="#c75b25" stroke-width="1" stroke-dasharray="5 5"/><text x="437.00" y="105.00" font-size="13" fill="#c75b25" text-anchor="end" font-weight="normal">new long run</text><text x="105.00" y="263.00" font-size="17" fill="#213447" text-anchor="start" font-weight="600">Interest rate</text><line x1="105.00" y1="400.00" x2="440.00" y2="400.00" stroke="#213447" stroke-width="1.4"/><line x1="105.00" y1="280.00" x2="105.00" y2="400.00" stroke="#213447" stroke-width="1.4"/><line x1="105.00" y1="333.00" x2="440.00" y2="333.00" stroke="#75818d" stroke-width="1" stroke-dasharray="4 5"/><line x1="170.00" y1="280.00" x2="170.00" y2="400.00" stroke="#75818d" stroke-width="1" stroke-dasharray="3 5"/><line x1="105.00" y1="333.00" x2="170.00" y2="333.00" stroke="#2563a6" stroke-width="2.6"/><path d="M170.00,333.00 L170.00,363.00 L172.70,361.59 L175.40,360.25 L178.10,358.98 L180.80,357.76 L183.50,356.60 L186.20,355.49 L188.90,354.44 L191.60,353.43 L194.30,352.48 L197.00,351.56 L199.70,350.69 L202.40,349.86 L205.10,349.07 L207.80,348.32 L210.50,347.60 L213.20,346.92 L215.90,346.27 L218.60,345.64 L221.30,345.05 L224.00,344.49 L226.70,343.95 L229.40,343.44 L232.10,342.95 L234.80,342.48 L237.50,342.04 L240.20,341.61 L242.90,341.21 L245.60,340.82 L248.30,340.46 L251.00,340.11 L253.70,339.77 L256.40,339.46 L259.10,339.15 L261.80,338.87 L264.50,338.59 L267.20,338.33 L269.90,338.08 L272.60,337.84 L275.30,337.61 L278.00,337.40 L280.70,337.19 L283.40,337.00 L286.10,336.81 L288.80,336.63 L291.50,336.46 L294.20,336.30 L296.90,336.14 L299.60,336.00 L302.30,335.86 L305.00,335.72 L307.70,335.59 L310.40,335.47 L313.10,335.36 L315.80,335.25 L318.50,335.14 L321.20,335.04 L323.90,334.94 L326.60,334.85 L329.30,334.77 L332.00,334.68 L334.70,334.61 L337.40,334.53 L340.10,334.46 L342.80,334.39 L345.50,334.32 L348.20,334.26 L350.90,334.20 L353.60,334.15 L356.30,334.09 L359.00,334.04 L361.70,333.99 L364.40,333.95 L367.10,333.90 L369.80,333.86 L372.50,333.82 L375.20,333.78 L377.90,333.74 L380.60,333.71 L383.30,333.68 L386.00,333.64 L388.70,333.61 L391.40,333.59 L394.10,333.56 L396.80,333.53 L399.50,333.51 L402.20,333.48 L404.90,333.46 L407.60,333.44 L410.30,333.42 L413.00,333.40 L415.70,333.38 L418.40,333.36 L421.10,333.35 L423.80,333.33 L426.50,333.31 L429.20,333.30 L431.90,333.29 L434.60,333.27 L437.30,333.26 L440.00,333.25" fill="none" stroke="#c75b25" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><line x1="170.00" y1="333.00" x2="440.00" y2="333.00" stroke="#c75b25" stroke-width="1" stroke-dasharray="5 5"/><text x="437.00" y="325.00" font-size="13" fill="#c75b25" text-anchor="end" font-weight="normal">original level</text><text x="105.00" y="453.00" font-size="17" fill="#213447" text-anchor="start" font-weight="600">Exchange rate E</text><line x1="105.00" y1="590.00" x2="440.00" y2="590.00" stroke="#213447" stroke-width="1.4"/><line x1="105.00" y1="470.00" x2="105.00" y2="590.00" stroke="#213447" stroke-width="1.4"/><line x1="105.00" y1="523.00" x2="440.00" y2="523.00" stroke="#75818d" stroke-width="1" stroke-dasharray="4 5"/><line x1="170.00" y1="470.00" x2="170.00" y2="590.00" stroke="#75818d" stroke-width="1" stroke-dasharray="3 5"/><line x1="105.00" y1="523.00" x2="170.00" y2="523.00" stroke="#2563a6" stroke-width="2.6"/><path d="M170.00,523.00 L170.00,472.00 L172.70,472.98 L175.40,473.92 L178.10,474.82 L180.80,475.67 L183.50,476.48 L186.20,477.26 L188.90,477.99 L191.60,478.70 L194.30,479.37 L197.00,480.01 L199.70,480.61 L202.40,481.20 L205.10,481.75 L207.80,482.28 L210.50,482.78 L213.20,483.26 L215.90,483.71 L218.60,484.15 L221.30,484.56 L224.00,484.96 L226.70,485.34 L229.40,485.70 L232.10,486.04 L234.80,486.36 L237.50,486.67 L240.20,486.97 L242.90,487.25 L245.60,487.52 L248.30,487.78 L251.00,488.02 L253.70,488.26 L256.40,488.48 L259.10,488.69 L261.80,488.89 L264.50,489.09 L267.20,489.27 L269.90,489.44 L272.60,489.61 L275.30,489.77 L278.00,489.92 L280.70,490.07 L283.40,490.20 L286.10,490.33 L288.80,490.46 L291.50,490.58 L294.20,490.69 L296.90,490.80 L299.60,490.90 L302.30,491.00 L305.00,491.09 L307.70,491.18 L310.40,491.27 L313.10,491.35 L315.80,491.43 L318.50,491.50 L321.20,491.57 L323.90,491.64 L326.60,491.70 L329.30,491.76 L332.00,491.82 L334.70,491.88 L337.40,491.93 L340.10,491.98 L342.80,492.03 L345.50,492.07 L348.20,492.12 L350.90,492.16 L353.60,492.20 L356.30,492.23 L359.00,492.27 L361.70,492.30 L364.40,492.34 L367.10,492.37 L369.80,492.40 L372.50,492.43 L375.20,492.45 L377.90,492.48 L380.60,492.50 L383.30,492.53 L386.00,492.55 L388.70,492.57 L391.40,492.59 L394.10,492.61 L396.80,492.63 L399.50,492.64 L402.20,492.66 L404.90,492.68 L407.60,492.69 L410.30,492.71 L413.00,492.72 L415.70,492.73 L418.40,492.75 L421.10,492.76 L423.80,492.77 L426.50,492.78 L429.20,492.79 L431.90,492.80 L434.60,492.81 L437.30,492.82 L440.00,492.83" fill="none" stroke="#c75b25" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><line x1="170.00" y1="493.00" x2="440.00" y2="493.00" stroke="#c75b25" stroke-width="1" stroke-dasharray="5 5"/><text x="437.00" y="485.00" font-size="13" fill="#c75b25" text-anchor="end" font-weight="normal">new long run</text><text x="170.00" y="613.00" font-size="14" fill="#75818d" text-anchor="middle" font-weight="normal">Policy change</text><text x="440.00" y="613.00" font-size="14" fill="#213447" text-anchor="end" font-weight="normal">Time</text><text x="737.50" y="30.00" font-size="20" fill="#8055a2" text-anchor="middle" font-weight="600">Permanent contraction</text><text x="570.00" y="73.00" font-size="17" fill="#213447" text-anchor="start" font-weight="600">Price level</text><line x1="570.00" y1="210.00" x2="905.00" y2="210.00" stroke="#213447" stroke-width="1.4"/><line x1="570.00" y1="90.00" x2="570.00" y2="210.00" stroke="#213447" stroke-width="1.4"/><line x1="570.00" y1="143.00" x2="905.00" y2="143.00" stroke="#75818d" stroke-width="1" stroke-dasharray="4 5"/><line x1="635.00" y1="90.00" x2="635.00" y2="210.00" stroke="#75818d" stroke-width="1" stroke-dasharray="3 5"/><line x1="570.00" y1="143.00" x2="635.00" y2="143.00" stroke="#2563a6" stroke-width="2.6"/><path d="M635.00,143.00 L637.70,144.41 L640.40,145.75 L643.10,147.02 L645.80,148.24 L648.50,149.40 L651.20,150.51 L653.90,151.56 L656.60,152.57 L659.30,153.52 L662.00,154.44 L664.70,155.31 L667.40,156.14 L670.10,156.93 L672.80,157.68 L675.50,158.40 L678.20,159.08 L680.90,159.73 L683.60,160.36 L686.30,160.95 L689.00,161.51 L691.70,162.05 L694.40,162.56 L697.10,163.05 L699.80,163.52 L702.50,163.96 L705.20,164.39 L707.90,164.79 L710.60,165.18 L713.30,165.54 L716.00,165.89 L718.70,166.23 L721.40,166.54 L724.10,166.85 L726.80,167.13 L729.50,167.41 L732.20,167.67 L734.90,167.92 L737.60,168.16 L740.30,168.39 L743.00,168.60 L745.70,168.81 L748.40,169.00 L751.10,169.19 L753.80,169.37 L756.50,169.54 L759.20,169.70 L761.90,169.86 L764.60,170.00 L767.30,170.14 L770.00,170.28 L772.70,170.41 L775.40,170.53 L778.10,170.64 L780.80,170.75 L783.50,170.86 L786.20,170.96 L788.90,171.06 L791.60,171.15 L794.30,171.23 L797.00,171.32 L799.70,171.39 L802.40,171.47 L805.10,171.54 L807.80,171.61 L810.50,171.68 L813.20,171.74 L815.90,171.80 L818.60,171.85 L821.30,171.91 L824.00,171.96 L826.70,172.01 L829.40,172.05 L832.10,172.10 L834.80,172.14 L837.50,172.18 L840.20,172.22 L842.90,172.26 L845.60,172.29 L848.30,172.32 L851.00,172.36 L853.70,172.39 L856.40,172.41 L859.10,172.44 L861.80,172.47 L864.50,172.49 L867.20,172.52 L869.90,172.54 L872.60,172.56 L875.30,172.58 L878.00,172.60 L880.70,172.62 L883.40,172.64 L886.10,172.65 L888.80,172.67 L891.50,172.69 L894.20,172.70 L896.90,172.71 L899.60,172.73 L902.30,172.74 L905.00,172.75" fill="none" stroke="#8055a2" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><line x1="635.00" y1="173.00" x2="905.00" y2="173.00" stroke="#8055a2" stroke-width="1" stroke-dasharray="5 5"/><text x="902.00" y="165.00" font-size="13" fill="#8055a2" text-anchor="end" font-weight="normal">new long run</text><text x="570.00" y="263.00" font-size="17" fill="#213447" text-anchor="start" font-weight="600">Interest rate</text><line x1="570.00" y1="400.00" x2="905.00" y2="400.00" stroke="#213447" stroke-width="1.4"/><line x1="570.00" y1="280.00" x2="570.00" y2="400.00" stroke="#213447" stroke-width="1.4"/><line x1="570.00" y1="333.00" x2="905.00" y2="333.00" stroke="#75818d" stroke-width="1" stroke-dasharray="4 5"/><line x1="635.00" y1="280.00" x2="635.00" y2="400.00" stroke="#75818d" stroke-width="1" stroke-dasharray="3 5"/><line x1="570.00" y1="333.00" x2="635.00" y2="333.00" stroke="#2563a6" stroke-width="2.6"/><path d="M635.00,333.00 L635.00,303.00 L637.70,304.41 L640.40,305.75 L643.10,307.02 L645.80,308.24 L648.50,309.40 L651.20,310.51 L653.90,311.56 L656.60,312.57 L659.30,313.52 L662.00,314.44 L664.70,315.31 L667.40,316.14 L670.10,316.93 L672.80,317.68 L675.50,318.40 L678.20,319.08 L680.90,319.73 L683.60,320.36 L686.30,320.95 L689.00,321.51 L691.70,322.05 L694.40,322.56 L697.10,323.05 L699.80,323.52 L702.50,323.96 L705.20,324.39 L707.90,324.79 L710.60,325.18 L713.30,325.54 L716.00,325.89 L718.70,326.23 L721.40,326.54 L724.10,326.85 L726.80,327.13 L729.50,327.41 L732.20,327.67 L734.90,327.92 L737.60,328.16 L740.30,328.39 L743.00,328.60 L745.70,328.81 L748.40,329.00 L751.10,329.19 L753.80,329.37 L756.50,329.54 L759.20,329.70 L761.90,329.86 L764.60,330.00 L767.30,330.14 L770.00,330.28 L772.70,330.41 L775.40,330.53 L778.10,330.64 L780.80,330.75 L783.50,330.86 L786.20,330.96 L788.90,331.06 L791.60,331.15 L794.30,331.23 L797.00,331.32 L799.70,331.39 L802.40,331.47 L805.10,331.54 L807.80,331.61 L810.50,331.68 L813.20,331.74 L815.90,331.80 L818.60,331.85 L821.30,331.91 L824.00,331.96 L826.70,332.01 L829.40,332.05 L832.10,332.10 L834.80,332.14 L837.50,332.18 L840.20,332.22 L842.90,332.26 L845.60,332.29 L848.30,332.32 L851.00,332.36 L853.70,332.39 L856.40,332.41 L859.10,332.44 L861.80,332.47 L864.50,332.49 L867.20,332.52 L869.90,332.54 L872.60,332.56 L875.30,332.58 L878.00,332.60 L880.70,332.62 L883.40,332.64 L886.10,332.65 L888.80,332.67 L891.50,332.69 L894.20,332.70 L896.90,332.71 L899.60,332.73 L902.30,332.74 L905.00,332.75" fill="none" stroke="#8055a2" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><line x1="635.00" y1="333.00" x2="905.00" y2="333.00" stroke="#8055a2" stroke-width="1" stroke-dasharray="5 5"/><text x="902.00" y="325.00" font-size="13" fill="#8055a2" text-anchor="end" font-weight="normal">original level</text><text x="570.00" y="453.00" font-size="17" fill="#213447" text-anchor="start" font-weight="600">Exchange rate E</text><line x1="570.00" y1="590.00" x2="905.00" y2="590.00" stroke="#213447" stroke-width="1.4"/><line x1="570.00" y1="470.00" x2="570.00" y2="590.00" stroke="#213447" stroke-width="1.4"/><line x1="570.00" y1="523.00" x2="905.00" y2="523.00" stroke="#75818d" stroke-width="1" stroke-dasharray="4 5"/><line x1="635.00" y1="470.00" x2="635.00" y2="590.00" stroke="#75818d" stroke-width="1" stroke-dasharray="3 5"/><line x1="570.00" y1="523.00" x2="635.00" y2="523.00" stroke="#2563a6" stroke-width="2.6"/><path d="M635.00,523.00 L635.00,574.00 L637.70,573.02 L640.40,572.08 L643.10,571.18 L645.80,570.33 L648.50,569.52 L651.20,568.74 L653.90,568.01 L656.60,567.30 L659.30,566.63 L662.00,565.99 L664.70,565.39 L667.40,564.80 L670.10,564.25 L672.80,563.72 L675.50,563.22 L678.20,562.74 L680.90,562.29 L683.60,561.85 L686.30,561.44 L689.00,561.04 L691.70,560.66 L694.40,560.30 L697.10,559.96 L699.80,559.64 L702.50,559.33 L705.20,559.03 L707.90,558.75 L710.60,558.48 L713.30,558.22 L716.00,557.98 L718.70,557.74 L721.40,557.52 L724.10,557.31 L726.80,557.11 L729.50,556.91 L732.20,556.73 L734.90,556.56 L737.60,556.39 L740.30,556.23 L743.00,556.08 L745.70,555.93 L748.40,555.80 L751.10,555.67 L753.80,555.54 L756.50,555.42 L759.20,555.31 L761.90,555.20 L764.60,555.10 L767.30,555.00 L770.00,554.91 L772.70,554.82 L775.40,554.73 L778.10,554.65 L780.80,554.57 L783.50,554.50 L786.20,554.43 L788.90,554.36 L791.60,554.30 L794.30,554.24 L797.00,554.18 L799.70,554.12 L802.40,554.07 L805.10,554.02 L807.80,553.97 L810.50,553.93 L813.20,553.88 L815.90,553.84 L818.60,553.80 L821.30,553.77 L824.00,553.73 L826.70,553.70 L829.40,553.66 L832.10,553.63 L834.80,553.60 L837.50,553.57 L840.20,553.55 L842.90,553.52 L845.60,553.50 L848.30,553.47 L851.00,553.45 L853.70,553.43 L856.40,553.41 L859.10,553.39 L861.80,553.37 L864.50,553.36 L867.20,553.34 L869.90,553.32 L872.60,553.31 L875.30,553.29 L878.00,553.28 L880.70,553.27 L883.40,553.25 L886.10,553.24 L888.80,553.23 L891.50,553.22 L894.20,553.21 L896.90,553.20 L899.60,553.19 L902.30,553.18 L905.00,553.17" fill="none" stroke="#8055a2" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><line x1="635.00" y1="553.00" x2="905.00" y2="553.00" stroke="#8055a2" stroke-width="1" stroke-dasharray="5 5"/><text x="902.00" y="545.00" font-size="13" fill="#8055a2" text-anchor="end" font-weight="normal">new long run</text><text x="635.00" y="613.00" font-size="14" fill="#75818d" text-anchor="middle" font-weight="normal">Policy change</text><text x="905.00" y="613.00" font-size="14" fill="#213447" text-anchor="end" font-weight="normal">Time</text></svg></div>
+```
+
+::: {.figure-caption}
+Expansion and contraction have opposite directions. Prices adjust gradually; the interest rate and exchange rate jump. Vertical movements are schematic, with separate units in each row.
+:::
+
+These paths illustrate an unexpected permanent policy change with sticky prices and flexible exchange rates. The speed of adjustment is schematic. The expected rate in UIP always refers to its stated investment horizon; it equals the eventual long-run rate only if that horizon reaches the end of adjustment.
+
+## 4. A higher money level or faster money growth?
+
+| Policy | Long-run price level | Long-run inflation and nominal interest rate |
+|---|---|---|
+| One-time permanent increase in $M$ | Higher | Return to their original rates |
+| Permanent increase in money growth | Rises faster over time | Higher, other things equal |
+
+With stable money demand per unit of real GDP,
+
+$$
+\pi\approx g_M-g_Q,
+\qquad i\approx r+\pi^e.
+$$
+
+Here $g_M$ is money growth, $g_Q$ is real GDP growth, and $r$ is the real interest rate. A short-run liquidity effect and a long-run inflation effect concern different mechanisms and time horizons.
+
+## Practice
+
+Try each question before opening its answer. Use approximate UIP throughout.
+
+### 1. Read the expectation
+
+Today's exchange rate is $E=1.25$, the expected future rate is $E^e=1.30$, and the euro interest rate is 2%.
+
+a. What is the expected percentage change in $E$? Is the dollar expected to appreciate or depreciate?
+b. What dollar interest rate is consistent with approximate UIP?
+c. Does this guarantee that the future exchange rate will be 1.30?
+
+::: {.callout-tip collapse="true" title="Check your reasoning"}
+a. $(1.30-1.25)/1.25=4\%$: expected dollar depreciation.
+b. $i_H\approx2\%+4\%=6\%$.
+c. No. $E^e$ is an expectation, not a guaranteed outcome.
+:::
+
+### 2. Shift or movement?
+
+Consider each change separately, holding other inputs fixed.
+
+a. The euro interest rate rises. Which curve shifts, and what happens to $E$?
+b. The expected future euro price falls. Which curve shifts?
+c. Today's $E$ rises with $i_F$ and $E^e$ fixed. Is this a shift of FR?
+
+::: {.callout-tip collapse="true" title="Check your reasoning"}
+a. FR shifts up; $E$ rises and the dollar depreciates.
+b. FR shifts down; $E$ falls and the dollar appreciates.
+c. It is a movement down along FR. Buying euros at a higher price today reduces their expected return.
+:::
+
+### 3. Connect the markets
+
+Prices are sticky. The central bank temporarily increases the money supply, with real GDP and $E^e$ fixed.
+
+a. Sketch the money market and FX market side by side. Mark the original and new equilibria.
+b. Explain the chain from $M/P$ to $i_H$ to $E$.
+c. How would a rise in real GDP instead affect the interest rate and $E$, with $M$, $P$, and $E^e$ fixed?
+
+::: {.callout-tip collapse="true" title="Check your reasoning"}
+a. Shift real money supply right in the money market. Shift DR down in the FX market; keep FR fixed. The new interest rate is lower and the new $E$ is higher.
+b. $M/P\uparrow\Rightarrow i_H\downarrow\Rightarrow E\uparrow$. The dollar depreciates.
+c. Money demand rises, raising $i_H$. DR shifts up and $E$ falls: dollar appreciation.
+:::
+
+### 4. Track a permanent change
+
+Starting from long-run equilibrium, the central bank unexpectedly raises the money supply level permanently by 8%. Its subsequent growth rate does not change.
+
+a. What happens immediately to the price level, interest rate, and exchange rate?
+b. What happens to the long-run price level and exchange rate? Why is the immediate exchange-rate change larger?
+c. Reverse the directions for a permanent contraction. Which variables jump, and which adjust gradually?
+
+::: {.callout-tip collapse="true" title="Check your reasoning"}
+a. The price level is initially fixed. The interest rate falls and $E$ jumps up.
+b. Both long-run levels rise 8%. The initial low interest rate requires expected dollar appreciation during adjustment, so $E$ initially lies above its new long-run level.
+c. With contraction, the interest rate jumps up and $E$ jumps below its new, lower long-run level. Prices fall gradually; the interest rate returns to its original level and $E$ rises toward its new long-run level.
+:::
+
+### 5. Separate the time horizons
+
+a. Which policy raises long-run inflation: a one-time increase in the money supply level, or a permanent increase in money growth?
+b. If money grows at 5% and real GDP at 2%, what inflation rate does the simple long-run model predict?
+c. With $E^e$ fixed, why can a higher dollar interest rate cause appreciation today and still be consistent with expected depreciation afterward?
+
+::: {.callout-tip collapse="true" title="Check your reasoning"}
+a. Permanently faster money growth. A one-time level increase changes the long-run price level without permanently raising inflation.
+b. Approximately $5\%-2\%=3\%$.
+c. Today's appreciation lowers $E$ relative to unchanged $E^e$. The expected subsequent rise in $E$ offsets the higher dollar interest rate in UIP.
+:::
