@@ -273,102 +273,102 @@
     "text": "6. Practice Problems\nUse first-order percentage-change approximations where requested. Unless stated otherwise, native employment and productivity are fixed. For Practices 3–4, \\(s\\) denotes college-educated labor and \\(u\\) denotes labor without a college degree; these are the two groups in the simplified production model.\nPractice 1: Local Comparisons and Worker Mobility\nTwo areas, A and B, each have labor demand \\(w=40-0.1L\\) and initially 100 employed workers. Twenty additional workers immigrate into A. Labor supply in each area is inelastic before relocation. Keep both demand curves and both capital stocks fixed.\n\nCalculate the initial wage and each area’s wage immediately after immigration, before anyone relocates.\nWorkers can now move freely between the areas. Find how many move, final employment in each area, and the common wage.\nAt each stage, calculate the wage change in A minus the wage change in B. Explain why the final difference does not measure the full effect on wages.\nReturn to the stage before relocation. Suppose an unrelated demand boom also shifts A’s demand to \\(w=43-0.1L\\). Calculate A’s observed wage change. Compare its wage with the wage under the same boom but without immigration. What would a comparison with unchanged B wrongly attribute to immigration?\n\nPractice 2: Substitution and Relative Wages\nWithin one skill group, immigrant employment rises by \\(12\\%\\). Native employment and the CES weight \\(\\theta\\) remain fixed. Compare two economies, one with \\(\\sigma=4\\) and one with \\(\\sigma=12\\).\n\nStarting from the CES marginal products, derive the wage ratio and the relationship between changes in relative employment and relative wages.\nUse a first-order approximation to calculate the change in native wages relative to immigrant wages in each economy.\nWhich economy has closer substitutes? Explain why its wage ratio responds less.\nIn the economy with \\(\\sigma=4\\), suppose immigrant wages fall by \\(1\\%\\). Approximate the change in native wages. Could you have calculated this change without the additional information about immigrant wages?\nFor \\(\\sigma=4\\), calculate the exact change in the wage ratio and then the exact change in native wages if immigrant wages fall by exactly \\(1\\%\\). Compare with your approximations.\n\nPractice 3: Labor Growth and Capital Adjustment\nAn economy produces\n\\[\nY=AK^{1/3}L_s^{1/3}L_u^{1/3}.\n\\]\nInitially, immigrants account for \\(20\\%\\) of college-educated employment and \\(10\\%\\) of non-college employment. Over the period, immigrant employment grows by \\(10\\%\\) in the college group and \\(20\\%\\) in the non-college group. Native employment and \\(A\\) do not change. Within each group, immigrant and native workers are perfect substitutes of equal productivity. Use first-order approximations.\n\nCalculate the growth rate of total employment in each skill group. Why is neither growth rate equal to that group’s immigrant growth rate?\nWith capital fixed, calculate immigration’s direct contribution to output growth.\nAllow capital to adjust until its rental payment returns to the initial level. Calculate total output growth, capital growth, and the capital contribution to output growth. Verify that the direct and capital contributions add to the total.\nRepeat the calculation if immigrant employment grows by \\(5\\%\\) in the college group and \\(10\\%\\) in the non-college group. Keep all initial shares unchanged.\nSuppose the measured changes cover a 20-year period. Explain why your answer is neither the annual GDP growth rate nor, without additional information, the change in GDP per person.\n\nPractice 4: The Same Number of Immigrants, Different Skills\nUse the production function and within-group substitution assumption from Practice 3, with \\(A=1\\). Initially, \\(L_s=100\\) and \\(L_u=200\\). Twenty additional employed workers arrive. Compare two alternatives from the same initial equilibrium:\n\n\n\nScenario\nNew college-educated workers\nNew non-college workers\n\n\n\n\nA\n10\n10\n\n\nB\n20\n0\n\n\n\n\nCalculate the growth rate of each labor input in each scenario.\nUse first-order approximations to calculate the direct output contribution and the total after capital returns to its initial rental payment.\nExplain why the same number of arrivals produces different output contributions. Use the initial marginal products to explain your answer.\nRepeat the first-order comparison if initial employment is instead \\(L_s=L_u=100\\). What changes?\nFor the original employment levels, calculate the exact long-run output increase in each scenario using exponents of \\(0.5\\). Compare with your approximations.\n\nPractice 5: Interpreting Innovation and Firm Evidence\nAnswer briefly.\n\nWhy can immigrants’ contribution to innovation exceed their share of directly authored patents? Why does neither share directly measure the effect on GDP?\nWhy is random variation in visa access useful for studying firms, compared with simply comparing firms that hire immigrants with firms that do not?\nA firm loses access to a foreign worker. Give two possible responses other than hiring a native worker into the same job. Explain how these responses affect the claim that one fewer immigrant creates one more native job.\n\nReading: NAS, The Economic and Fiscal Consequences of Immigration (2017), Sections 5.3–5.4, 5.6, 6.2, and 6.5. The recent studies above are those discussed in Lectures 13–14."
   },
   {
-    "objectID": "macro/index.html",
-    "href": "macro/index.html",
-    "title": "International Macroeconomics",
+    "objectID": "macro/monetary-policy.html",
+    "href": "macro/monetary-policy.html",
+    "title": "Monetary Policy and Exchange Rates",
     "section": "",
-    "text": "Topics and learning materials for Part III of ECON 3200."
+    "text": "How can a change in the money supply move an exchange rate within minutes? Interest rates connect the money market to the foreign exchange market. Expectations connect today to the future."
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "ECON 3200 The Economics of Globalization",
+    "objectID": "macro/monetary-policy.html#the-interest-rate-connects-two-markets",
+    "href": "macro/monetary-policy.html#the-interest-rate-connects-two-markets",
+    "title": "Monetary Policy and Exchange Rates",
+    "section": "1. The interest rate connects two markets",
+    "text": "1. The interest rate connects two markets\nPeople need money for transactions. Holding more money also means giving up interest that could have been earned on other assets. Money demand therefore rises with real GDP, \\(Q\\), and falls with the interest rate:\n\\[\n\\frac{M}{P}=L(i_H)Q.\n\\]\nHere \\(M/P\\) is the purchasing power of the money supply. In the short run, prices are sticky. A rise in \\(M\\), with \\(P\\) and \\(Q\\) fixed, increases real money balances and lowers \\(i_H\\).\nIn the foreign exchange market, investors compare returns measured in the same currency. A euro deposit earns euro interest, but its dollar return also depends on the exchange rate.\nUncovered interest parity (UIP) says that comparable dollar and euro deposits have the same expected dollar return in this model:\n\\[\n\\underbrace{i_H}_{\\text{domestic return, DR}}\n\\approx\n\\underbrace{i_F+\\frac{E^e-E}{E}}_{\\text{foreign return in dollars, FR}}.\n\\]\nThe second term is the expected percentage rise in the dollar price of a euro. A higher euro price in the future raises the expected dollar return on a euro deposit.\nThroughout this note, numerical calculations use this approximate UIP equation, with interest rates written as decimals.\n\n\n\n\n\n\nNoteWhere does the approximation come from?\n\n\n\n\n\nStarting with one dollar, buying euros, earning euro interest, and converting back at the expected future rate gives an expected payoff of \\((1+i_F)E^e/E\\). Under the model’s equal-expected-return assumption,\n\\[\n1+i_H=(1+i_F)\\frac{E^e}{E}.\n\\]\nDropping the product of the interest rate and expected currency change gives the approximate equation above. UIP assumes away a currency risk premium; it does not guarantee the future exchange rate.\n\n\n\n\nRead and draw the FX diagram\nPut \\(E\\) on the horizontal axis and expected returns on the vertical axis.\n\nDR is horizontal: the dollar interest rate does not depend on today’s \\(E\\).\nFR slopes down: with \\(E^e\\) fixed, buying euros at a higher price today lowers their expected dollar return.\nThe intersection gives today’s equilibrium \\(E\\).\n\nMoney supply, interest rates, and the exchange rateA temporary monetary expansion shifts real money supply right, lowers the interest rate, shifts domestic return down, and raises the dollar price of a euro. The foreign-return curve is unchanged.Money marketForeign exchange marketInterest rateExpected returnReal money balances, M/PDollar price of a euro, EMDM₀/Pi₀M₁/Pi₁FRDR₀E₀i₀DR₁E₁i₁Blue: original equilibriumOrange: temporary expansion\n\nPrices, real GDP, the foreign interest rate, and the expected future exchange rate are fixed. Only real money supply and the domestic return shift.\n\nA temporary monetary expansion lowers the dollar return. At the old exchange rate, euro deposits become more attractive. The dollar depreciates today until their expected dollar return falls enough to restore equality.\n\n\n\n\n\n\n\n\nChange, holding the other inputs fixed\nCurve that shifts\nToday’s \\(E\\)\n\n\n\n\nDollar interest rate rises\nDR up\nFalls: dollar appreciation\n\n\nEuro interest rate rises\nFR up\nRises: dollar depreciation\n\n\nExpected future \\(E^e\\) rises\nFR up\nRises: dollar depreciation\n\n\nU.S. real GDP rises, with \\(M\\) and sticky \\(P\\) fixed\nHigher money demand raises \\(i_H\\); DR up\nFalls\n\n\n\nA curve shifts when one of its inputs changes. A change in today’s \\(E\\), with \\(i_F\\) and \\(E^e\\) fixed, is a movement along FR."
+  },
+  {
+    "objectID": "macro/monetary-policy.html#todays-rate-and-the-expected-future-rate",
+    "href": "macro/monetary-policy.html#todays-rate-and-the-expected-future-rate",
+    "title": "Monetary Policy and Exchange Rates",
+    "section": "2. Today’s rate and the expected future rate",
+    "text": "2. Today’s rate and the expected future rate\nThe same approximate UIP condition can answer two different questions:\n\\[\nE\\approx\\frac{E^e}{1+i_H-i_F},\n\\qquad\nE^e\\approx E(1+i_H-i_F).\n\\]\nThe first finds today’s exchange rate from a given expectation. The second finds the expectation consistent with observed rates and today’s exchange rate.\nIf \\(i_H&gt;i_F\\), UIP implies expected dollar depreciation from today’s exchange rate. Yet a rise in \\(i_H\\), with \\(E^e\\) fixed, causes immediate dollar appreciation. Both can happen: the dollar strengthens today, then is expected to weaken from that stronger starting point.\nBefore using either equation, state what happens to expectations. An interest-rate change alone does not tell us how \\(E^e\\) changes."
+  },
+  {
+    "objectID": "macro/monetary-policy.html#temporary-and-permanent-monetary-changes",
+    "href": "macro/monetary-policy.html#temporary-and-permanent-monetary-changes",
+    "title": "Monetary Policy and Exchange Rates",
+    "section": "3. Temporary and permanent monetary changes",
+    "text": "3. Temporary and permanent monetary changes\nAssume an economy starts in long-run equilibrium. Real GDP and foreign conditions stay fixed.\nA temporary expansion raises the money supply for a short time. If investors expect reversal before prices substantially adjust, the distant future price level and exchange rate stay unchanged. The immediate depreciation comes from the lower current interest rate.\nA one-time permanent expansion raises the money supply level permanently while leaving its subsequent growth rate unchanged. It has two immediate effects:\n\nSticky prices allow real money balances to rise, lowering the interest rate.\nInvestors expect a higher long-run price level and a higher long-run \\(E\\).\n\nIn the long run, flexible prices restore money market equilibrium. With long-run money demand and foreign prices unchanged, purchasing power parity implies\n\\[\nP^{LR}=\\frac{M}{L(i_H^{LR})Q},\n\\qquad E^{LR}=\\frac{P^{LR}}{P_F}.\n\\]\nThus a permanent 8% rise in \\(M\\) raises the long-run price level and \\(E\\) by 8% in this model.\n\nWhy does the exchange rate overshoot?\nAfter permanent expansion, the dollar interest rate is temporarily low. To make dollar deposits attractive enough, the dollar must be expected to appreciate during adjustment. It therefore depreciates past its new long-run level on impact:\n\\[\nE^{SR}&gt;E^{LR}_{new}&gt;E_{initial}.\n\\]\nAs prices rise, \\(M/P\\) falls, interest rates recover, and \\(E\\) declines toward its new long-run level.\nPermanent contraction reverses the directions. The interest rate initially rises, prices gradually fall, and the dollar initially appreciates past its new long-run level:\n\\[\nE^{SR}&lt;E^{LR}_{new}&lt;E_{initial}.\n\\]\nAdjustment after permanent monetary expansion and contractionSix schematic panels show sticky prices adjusting gradually, interest rates jumping then returning, and exchange rates jumping past their new long-run levels in opposite directions for expansion and contraction.Permanent expansionPrice levelnew long runInterest rateoriginal levelExchange rate Enew long runPolicy changeTimePermanent contractionPrice levelnew long runInterest rateoriginal levelExchange rate Enew long runPolicy changeTime\n\nExpansion and contraction have opposite directions. Prices adjust gradually; the interest rate and exchange rate jump. Vertical movements are schematic, with separate units in each row.\n\nThese paths illustrate an unexpected permanent policy change with sticky prices and flexible exchange rates. The speed of adjustment is schematic. The expected rate in UIP always refers to its stated investment horizon; it equals the eventual long-run rate only if that horizon reaches the end of adjustment."
+  },
+  {
+    "objectID": "macro/monetary-policy.html#a-higher-money-level-or-faster-money-growth",
+    "href": "macro/monetary-policy.html#a-higher-money-level-or-faster-money-growth",
+    "title": "Monetary Policy and Exchange Rates",
+    "section": "4. A higher money level or faster money growth?",
+    "text": "4. A higher money level or faster money growth?\n\n\n\n\n\n\n\n\nPolicy\nLong-run price level\nLong-run inflation and nominal interest rate\n\n\n\n\nOne-time permanent increase in \\(M\\)\nHigher\nReturn to their original rates\n\n\nPermanent increase in money growth\nRises faster over time\nHigher, other things equal\n\n\n\nWith stable money demand per unit of real GDP,\n\\[\n\\pi\\approx g_M-g_Q,\n\\qquad i\\approx r+\\pi^e.\n\\]\nHere \\(g_M\\) is money growth, \\(g_Q\\) is real GDP growth, and \\(r\\) is the real interest rate. A short-run liquidity effect and a long-run inflation effect concern different mechanisms and time horizons."
+  },
+  {
+    "objectID": "macro/monetary-policy.html#practice",
+    "href": "macro/monetary-policy.html#practice",
+    "title": "Monetary Policy and Exchange Rates",
+    "section": "Practice",
+    "text": "Practice\nTry each question before opening its answer. Use approximate UIP throughout.\n\n1. Read the expectation\nToday’s exchange rate is \\(E=1.25\\), the expected future rate is \\(E^e=1.30\\), and the euro interest rate is 2%.\n\nWhat is the expected percentage change in \\(E\\)? Is the dollar expected to appreciate or depreciate?\nWhat dollar interest rate is consistent with approximate UIP?\nDoes this guarantee that the future exchange rate will be 1.30?\n\n\n\n\n\n\n\nTipCheck your reasoning\n\n\n\n\n\n\n\\((1.30-1.25)/1.25=4\\%\\): expected dollar depreciation.\n\\(i_H\\approx2\\%+4\\%=6\\%\\).\nNo. \\(E^e\\) is an expectation, not a guaranteed outcome.\n\n\n\n\n\n\n2. Shift or movement?\nConsider each change separately, holding other inputs fixed.\n\nThe euro interest rate rises. Which curve shifts, and what happens to \\(E\\)?\nThe expected future euro price falls. Which curve shifts?\nToday’s \\(E\\) rises with \\(i_F\\) and \\(E^e\\) fixed. Is this a shift of FR?\n\n\n\n\n\n\n\nTipCheck your reasoning\n\n\n\n\n\n\nFR shifts up; \\(E\\) rises and the dollar depreciates.\nFR shifts down; \\(E\\) falls and the dollar appreciates.\nIt is a movement down along FR. Buying euros at a higher price today reduces their expected return.\n\n\n\n\n\n\n3. Connect the markets\nPrices are sticky. The central bank temporarily increases the money supply, with real GDP and \\(E^e\\) fixed.\n\nSketch the money market and FX market side by side. Mark the original and new equilibria.\nExplain the chain from \\(M/P\\) to \\(i_H\\) to \\(E\\).\nHow would a rise in real GDP instead affect the interest rate and \\(E\\), with \\(M\\), \\(P\\), and \\(E^e\\) fixed?\n\n\n\n\n\n\n\nTipCheck your reasoning\n\n\n\n\n\n\nShift real money supply right in the money market. Shift DR down in the FX market; keep FR fixed. The new interest rate is lower and the new \\(E\\) is higher.\n\\(M/P\\uparrow\\Rightarrow i_H\\downarrow\\Rightarrow E\\uparrow\\). The dollar depreciates.\nMoney demand rises, raising \\(i_H\\). DR shifts up and \\(E\\) falls: dollar appreciation.\n\n\n\n\n\n\n4. Track a permanent change\nStarting from long-run equilibrium, the central bank unexpectedly raises the money supply level permanently by 8%. Its subsequent growth rate does not change.\n\nWhat happens immediately to the price level, interest rate, and exchange rate?\nWhat happens to the long-run price level and exchange rate? Why is the immediate exchange-rate change larger?\nReverse the directions for a permanent contraction. Which variables jump, and which adjust gradually?\n\n\n\n\n\n\n\nTipCheck your reasoning\n\n\n\n\n\n\nThe price level is initially fixed. The interest rate falls and \\(E\\) jumps up.\nBoth long-run levels rise 8%. The initial low interest rate requires expected dollar appreciation during adjustment, so \\(E\\) initially lies above its new long-run level.\nWith contraction, the interest rate jumps up and \\(E\\) jumps below its new, lower long-run level. Prices fall gradually; the interest rate returns to its original level and \\(E\\) rises toward its new long-run level.\n\n\n\n\n\n\n5. Separate the time horizons\n\nWhich policy raises long-run inflation: a one-time increase in the money supply level, or a permanent increase in money growth?\nIf money grows at 5% and real GDP at 2%, what inflation rate does the simple long-run model predict?\nWith \\(E^e\\) fixed, why can a higher dollar interest rate cause appreciation today and still be consistent with expected depreciation afterward?\n\n\n\n\n\n\n\nTipCheck your reasoning\n\n\n\n\n\n\nPermanently faster money growth. A one-time level increase changes the long-run price level without permanently raising inflation.\nApproximately \\(5\\%-2\\%=3\\%\\).\nToday’s appreciation lowers \\(E\\) relative to unchanged \\(E^e\\). The expected subsequent rise in \\(E\\) offsets the higher dollar interest rate in UIP."
+  },
+  {
+    "objectID": "macro/international-accounts.html",
+    "href": "macro/international-accounts.html",
+    "title": "International Accounts, Saving, and External Wealth",
     "section": "",
-    "text": "Welcome to the TA website for ECON 3200: The Economics of Globalization.\nInstructor: Professor James Harrigan\nTeaching Assistant: Eric Guang-Xuan Zhou\nEmail: xus4ny@virginia.edu\nOffice Hours: We 1:30PM - 3:30PM in Monroe Basement\nDiscussion Sections\nDiscussion Notes: View Discussion Materials"
+    "text": "A country can spend more than its income by obtaining financing from abroad. To understand what changes, keep three questions separate: What was produced? What income was earned? What assets and liabilities are now owned?"
   },
   {
-    "objectID": "index.html#homework-answer-key",
-    "href": "index.html#homework-answer-key",
-    "title": "ECON 3200 The Economics of Globalization",
-    "section": "Homework Answer Key",
-    "text": "Homework Answer Key\n\n\n\nAssignment\nDeadline\nAnswer Key\n\n\n\n\nHomework 1\n9/3 3:30pm\nView Answer Key\n\n\nHomework 2\n9/10 3:30pm\nView Answer Key\n\n\nHomework 3\n9/17 3:30pm\nView Answer Key\n\n\nHomework 4\n10/1 3:30pm\nView Answer Key\n\n\nHomework 5\n10/8 3:30pm\nView Answer Key\n\n\nHomework 6\n10/15 3:30pm\nView Answer Key\n\n\nHomework 7\n10/22 3:30pm\nView Answer Key\n\n\nHomework 8\n11/19 3:30pm\nView Answer Key"
+    "objectID": "macro/international-accounts.html#spending-production-and-income",
+    "href": "macro/international-accounts.html#spending-production-and-income",
+    "title": "International Accounts, Saving, and External Wealth",
+    "section": "1. Spending, production, and income",
+    "text": "1. Spending, production, and income\nDomestic spending is gross national expenditure:\n\\[\nGNE=C+I+G.\n\\]\n\\(C\\) is consumption, \\(I\\) is investment in new physical capital and inventories, and \\(G\\) is government purchases. Buying an existing bond is a financial transaction, not \\(I\\). Government transfers are not themselves government purchases.\nExports add domestic production purchased by foreigners. Imports subtract foreign production included in domestic spending. Their difference is the trade balance, \\(TB=EX-IM\\).\n\n\n\n\n\n\n\n\nMeasure\nFormula\nPlain meaning\n\n\n\n\nGross national expenditure\n\\(GNE=C+I+G\\)\nDomestic spending\n\n\nGross domestic product\n\\(Q=GNE+TB\\)\nProduction within the country\n\n\nGross national income\n\\(GNI=Q+NFIA\\)\nIncome earned by residents\n\n\nGross national disposable income\n\\(Y=GNI+NUT\\)\nIncome available to residents for spending and saving\n\n\n\nNet factor income from abroad, \\(NFIA\\), is income received from abroad minus income paid to foreign residents, such as interest and dividends. Net unilateral transfers, \\(NUT\\), are current transfers received from abroad minus those sent abroad, such as gifts and remittances.\nWe use \\(Q\\) for GDP and \\(Y\\) for national disposable income throughout these notes.\nSpending, production, and national incomeAn illustrative economy starts with spending of 100. Adding a trade balance of minus 8 gives GDP 92; adding net factor income of 3 gives GNI 95; adding net current transfers of 1 gives disposable income 96.From domestic spending to disposable incomeGNESpending100TB = -8GDPProduction, Q92NFIA = +3GNIResidents' income95NUT = +1GNDIDisposable income, Y96Current account = income - spending = 96 - 100 = -4\n\nIllustrative amounts in the same units. The current account includes net income and transfers as well as trade.\n\nThe current account adds the trade balance, net factor income, and net current transfers:\n\\[\nCA=TB+NFIA+NUT=Y-(C+I+G).\n\\]\nIn the figure, income is 96 and spending is 100, so \\(CA=-4\\). The trade deficit is larger, at 8, because income and transfers from abroad offset part of it.\nA current account deficit means spending exceeds national disposable income. It does not necessarily mean consumption alone exceeds income."
   },
   {
-    "objectID": "index.html#exams",
-    "href": "index.html#exams",
-    "title": "ECON 3200 The Economics of Globalization",
-    "section": "Exams",
-    "text": "Exams\n\n\n\nExam\nDate\n\n\n\n\nExam 1\nSeptember 22, 2026\n\n\nExam 2\nOctober 29, 2026\n\n\nExam 3\nDecember 11, 2026"
+    "objectID": "macro/international-accounts.html#how-international-transactions-are-financed",
+    "href": "macro/international-accounts.html#how-international-transactions-are-financed",
+    "title": "International Accounts, Saving, and External Wealth",
+    "section": "2. How international transactions are financed",
+    "text": "2. How international transactions are financed\nThe financial account records transactions in financial assets and liabilities. We use the following sign convention:\n\\[\nFA=EX_A-IM_A.\n\\]\n\\(EX_A\\) records net increases in domestic liabilities to foreigners, and \\(IM_A\\) records net purchases of foreign assets by residents. Thus positive \\(FA\\) means net financial inflows. Other statistical sources may use the opposite sign, so always check the definition.\nIgnoring the capital account and measurement differences,\n\\[\nCA+FA=0.\n\\]\nA current account deficit can be financed by issuing liabilities to foreigners or by selling existing foreign assets. It need not consist entirely of new debt.\n\n\n\nMain transaction, from the home country’s perspective\nEntry\n\n\n\n\nA resident buys foreign goods or services\nNegative CA entry\n\n\nA resident receives interest on a foreign bond\nPositive CA entry\n\n\nA resident buys a foreign bond\nNegative FA entry\n\n\nA foreign resident buys a newly issued home bond\nPositive FA entry\n\n\n\nPurchasing an asset and receiving income from it belong in different accounts. A rise in its market price is a valuation change, not an asset purchase or an income receipt.\n\nEvery transaction has an offsetting entry\nSuppose a resident imports equipment worth 60 and gives the foreign seller a debt claim worth 60. The import contributes \\(-60\\) to CA; the new liability contributes \\(+60\\) to FA. The entries balance.\nThe entries describe two sides of the same transaction. They do not represent two separate gains or losses. Across the world, current account balances sum to zero apart from measurement differences."
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "About this site"
+    "objectID": "macro/international-accounts.html#saving-and-the-current-account",
+    "href": "macro/international-accounts.html#saving-and-the-current-account",
+    "title": "International Accounts, Saving, and External Wealth",
+    "section": "3. Saving and the current account",
+    "text": "3. Saving and the current account\nNational saving is income not used for private consumption or government purchases:\n\\[\nS=Y-C-G.\n\\]\nCombining this definition with the income identity gives\n\\[\n\\boxed{CA=S-I}.\n\\]\n\n\n\n\n\n\n\nRelationship\nMeaning\n\n\n\n\n\\(S&gt;I\\)\nSaving exceeds domestic investment; the difference finances net lending abroad\n\n\n\\(S&lt;I\\)\nDomestic investment exceeds saving; the gap requires net financing from abroad\n\n\n\nSplit saving into private and government saving:\n\\[\nS_p=Y-T-C,\\qquad S_g=T-G,\\qquad CA=S_p+S_g-I.\n\\]\nHere \\(T\\) is taxes net of domestic government transfers. Private saving includes households and firms. Government saving is negative when purchases exceed net tax revenue.\nTaxes move resources between sectors. With \\(Y\\), \\(C\\), and \\(G\\) unchanged, a tax change shifts the split between private and government saving without changing national saving. What households do with their changed disposable income matters.\n\nAn identity does not determine behavior\nThe change in the current account must satisfy\n\\[\n\\Delta CA=\\Delta S_p+\\Delta S_g-\\Delta I.\n\\]\nIf government saving falls, the effect on CA depends on private saving and investment too. A government deficit can coexist with a current account surplus when private saving is sufficiently high relative to investment.\nRicardian equivalence describes a benchmark in which households anticipate the future taxes needed to finance current government borrowing. With government purchases unchanged, they adjust saving to offset the government’s change in saving. This requires strong assumptions about foresight, borrowing access, and how taxes are paid. It is a behavioral assumption, not an accounting rule."
   },
   {
-    "objectID": "discussion-materials.html",
-    "href": "discussion-materials.html",
-    "title": "Discussion Materials",
-    "section": "",
-    "text": "PPP, CIP, and UIP\nLong-run Exchange rate"
+    "objectID": "macro/international-accounts.html#external-wealth-flows-change-a-stock",
+    "href": "macro/international-accounts.html#external-wealth-flows-change-a-stock",
+    "title": "International Accounts, Saving, and External Wealth",
+    "section": "4. External wealth: flows change a stock",
+    "text": "4. External wealth: flows change a stock\nExternal wealth, also called the net international investment position (NIIP), is\n\\[\nW=A-L.\n\\]\n\\(A\\) is residents’ holdings of foreign assets. \\(L\\) is foreigners’ holdings of domestic assets. Both include equity as well as debt. Negative \\(W\\) means liabilities exceed external assets; it does not mean every liability is a loan.\nCA is a flow over a period. \\(W\\) is a stock at a point in time. In our simplified accounts,\n\\[\nW_{end}=W_{start}+CA+V,\n\\]\nwhere \\(V\\) is the net valuation gain on existing assets and liabilities. Because \\(FA=-CA\\), the financial-flow contribution to wealth is \\(-FA\\). Actual statistics may also include other adjustments.\nA current account deficit with an improvement in wealthStarting external wealth is minus 30. A current account deficit of 6 lowers it to minus 36. A net valuation gain of 10 raises ending wealth to minus 26.Flows and valuation both change external wealth0-10-20-30-40-30-6+10-26StartingwealthCurrent accountdeficitNet valuationgainEndingwealthIllustrative amounts: -30 - 6 + 10 = -26\n\nA valuation gain can outweigh a current account deficit. These are hypothetical amounts, not a historical decomposition.\n\nRepeated current account deficits make a negative contribution to wealth over time. Annual wealth changes also depend on valuation gains and losses, so wealth need not move in the same direction every year."
   },
   {
-    "objectID": "discussion-materials.html#november-18-2026",
-    "href": "discussion-materials.html#november-18-2026",
-    "title": "Discussion Materials",
-    "section": "",
-    "text": "PPP, CIP, and UIP\nLong-run Exchange rate"
+    "objectID": "macro/international-accounts.html#exchange-rates-and-valuation",
+    "href": "macro/international-accounts.html#exchange-rates-and-valuation",
+    "title": "International Accounts, Saving, and External Wealth",
+    "section": "5. Exchange rates and valuation",
+    "text": "5. Exchange rates and valuation\nSuppose some assets and liabilities are denominated in euros. Expressing everything in dollars gives\n\\[\nW=A_{\\$}+EA_{\\text{€}}-L_{\\$}-EL_{\\text{€}}.\n\\]\nHolding asset quantities and local-currency prices fixed,\n\\[\n\\Delta W=(A_{\\text{€}}-L_{\\text{€}})\\Delta E.\n\\]\nA dollar depreciation raises the dollar value of both euro assets and euro liabilities. The net effect depends on which is larger.\n\n\n\n\n\n\n\nCurrency exposure\nEffect of dollar depreciation, other things equal\n\n\n\n\nMore euro assets than euro liabilities\nValuation gain\n\n\nMore euro liabilities than euro assets\nValuation loss\n\n\nEqual euro assets and liabilities\nThese currency effects offset\n\n\n\nAsset prices matter too. A rise in the value of domestic equity owned by foreigners raises measured external liabilities and can reduce \\(W\\).\n\nRead the units on a wealth chart\nA chart of \\(W/Q\\) measures NIIP relative to GDP. The ratio changes when either wealth or GDP changes. If negative wealth stays fixed while GDP grows, the ratio moves closer to zero. That is different from an increase in wealth measured in dollars.\nThe next note uses these accounting relationships to explain why a country may choose to borrow or lend."
   },
   {
-    "objectID": "discussion-materials.html#october-21-2026",
-    "href": "discussion-materials.html#october-21-2026",
-    "title": "Discussion Materials",
-    "section": "October 21, 2026",
-    "text": "October 21, 2026\nImmigration and economic growth"
-  },
-  {
-    "objectID": "discussion-materials.html#october-14-2026",
-    "href": "discussion-materials.html#october-14-2026",
-    "title": "Discussion Materials",
-    "section": "October 14, 2026",
-    "text": "October 14, 2026\nImmigration"
-  },
-  {
-    "objectID": "discussion-materials.html#september-30-2026",
-    "href": "discussion-materials.html#september-30-2026",
-    "title": "Discussion Materials",
-    "section": "September 30, 2026",
-    "text": "September 30, 2026\nIncomplete market"
-  },
-  {
-    "objectID": "discussion-materials.html#september-16-2026",
-    "href": "discussion-materials.html#september-16-2026",
-    "title": "Discussion Materials",
-    "section": "September 16, 2026",
-    "text": "September 16, 2026\nImport Tariff"
-  },
-  {
-    "objectID": "discussion-materials.html#september-9-2026",
-    "href": "discussion-materials.html#september-9-2026",
-    "title": "Discussion Materials",
-    "section": "September 9, 2026",
-    "text": "September 9, 2026\nGravity Model\nConstant Returns to Scale"
-  },
-  {
-    "objectID": "discussion-materials.html#september-2-2026",
-    "href": "discussion-materials.html#september-2-2026",
-    "title": "Discussion Materials",
-    "section": "September 2, 2026",
-    "text": "September 2, 2026\nLog Functions"
+    "objectID": "macro/international-accounts.html#practice",
+    "href": "macro/international-accounts.html#practice",
+    "title": "International Accounts, Saving, and External Wealth",
+    "section": "Practice",
+    "text": "Practice\n\n1. Build the income accounts\nSuppose \\(C=50\\), \\(I=15\\), \\(G=20\\), \\(EX=18\\), \\(IM=23\\), \\(NFIA=3\\), and \\(NUT=2\\).\n\nFind GNE, GDP, GNI, and national disposable income.\nFind TB and CA. Can the current account be balanced when the trade balance is negative?\nIs domestic spending greater than national disposable income?\n\n\n\n\n\n\n\nTipCheck your reasoning\n\n\n\n\n\n\n\\(GNE=85\\); \\(Q=85+18-23=80\\); \\(GNI=83\\); \\(Y=85\\).\n\\(TB=-5\\) and \\(CA=-5+3+2=0\\). Net income and transfers can offset a trade deficit.\nThey are equal at 85.\n\n\n\n\n\n\n2. Goods, income, assets, or valuation?\n\nClassify the main entry when a resident receives a foreign dividend, buys a foreign share, or pays for a hotel abroad. Give the account and sign.\nA foreign share already owned by a resident rises in price. Is that a CA receipt or an FA purchase?\nA resident imports a computer worth 40 by issuing a debt claim to its foreign seller. Give both entries.\n\n\n\n\n\n\n\nTipCheck your reasoning\n\n\n\n\n\n\nDividend: positive CA. Foreign share purchase: negative FA. Foreign hotel: negative CA. These are the main entries; each transaction also has an offsetting entry.\nNeither. It is a valuation gain on an existing asset.\nImport: \\(CA=-40\\). Increase in liabilities to the foreign seller: \\(FA=+40\\).\n\n\n\n\n\n\n3. Follow saving into the current account\nPrivate saving is 24, government saving is \\(-4\\), and domestic investment is 26.\n\nFind national saving and CA. Is the country a net lender or obtaining net financing from abroad?\nGovernment saving then rises by 4 while private saving falls by 1. Investment is unchanged. How much does CA change?\nDoes a government budget surplus guarantee a current account surplus?\n\n\n\n\n\n\n\nTipCheck your reasoning\n\n\n\n\n\n\n\\(S=20\\) and \\(CA=20-26=-6\\). The country obtains net financing from abroad.\n\\(\\Delta CA=-1+4=+3\\). CA rises to \\(-3\\); it remains in deficit.\nNo. Private saving and investment also matter.\n\n\n\n\n\n\n4. Separate an identity from an assumption\nGovernment purchases and investment are unchanged. Government saving rises, while private saving falls by exactly the same amount.\n\nWhat happens to national saving and CA?\nWhich part of this statement describes behavior rather than an accounting requirement?\nDoes simply announcing a change in taxes guarantee that households will make this offset?\n\n\n\n\n\n\n\nTipCheck your reasoning\n\n\n\n\n\n\nNational saving and CA are unchanged.\nThe exact private-saving offset is behavioral. The identity requires that the changes add up; it does not force that offset.\nNo. Household responses depend on expectations and constraints. Ricardian equivalence is one benchmark under specific assumptions.\n\n\n\n\n\n\n5. Track wealth and currency exposure\n\nA country has external assets of 90 and liabilities of 120. During the year, CA is \\(-4\\) and its net valuation gain is 9. Find initial and final wealth.\nIn a separate example, a country holds €50 of assets and owes €80 of liabilities. The dollar price of a euro rises from 1.00 to 1.20. Other values are fixed. Find the valuation effect on dollar wealth.\nWhy do the answers show that a current account deficit and a currency depreciation are insufficient by themselves to predict the change in wealth?\n\n\n\n\n\n\n\nTipCheck your reasoning\n\n\n\n\n\n\nInitial \\(W=90-120=-30\\); final \\(W=-30-4+9=-25\\).\n\\(\\Delta W=(50-80)(1.20-1.00)=-6\\). Euro liabilities rise in dollar value by more than euro assets.\nValuation changes can offset CA flows. Currency effects depend on the currency composition of both assets and liabilities.\n\n\n\n\n\n\n6. Read a stock and a ratio\n\nExternal wealth is \\(-24\\) in both years, while GDP rises from 120 to 160. Find NIIP/GDP in each year. Did dollar wealth increase?\nCan repeated CA deficits create a downward contribution to wealth while wealth still improves in an individual year?\nIs a foreign bond a stock or a flow? What about interest received during a year?\n\n\n\n\n\n\n\nTipCheck your reasoning\n\n\n\n\n\n\nThe ratio changes from \\(-20\\%\\) to \\(-15\\%\\). Dollar wealth is unchanged; the denominator grew.\nYes. A sufficiently large net valuation gain can outweigh that year’s CA deficit.\nThe bond holding is a stock. Interest received during a year is an income flow."
   },
   {
     "objectID": "macro/exchange-rates.html",
     "href": "macro/exchange-rates.html",
     "title": "Exchange Rates and Foreign Exchange Markets",
     "section": "",
-    "text": "How do exchange rates affect international transactions, and what links exchange rates to interest rates and prices?\nThis note accompanies Lectures 16–17 and the relevant material in Feenstra–Taylor Chapters 13–14. The goal is to understand the equations and their economic intuition, not simply memorize them."
+    "text": "How do exchange rates affect international transactions, and what links exchange rates to interest rates and prices?"
   },
   {
     "objectID": "macro/exchange-rates.html#exchange-rate-quotations-and-cross-rates",
@@ -418,6 +418,160 @@
     "title": "Exchange Rates and Foreign Exchange Markets",
     "section": "7. Practice Problems",
     "text": "7. Practice Problems\n\nPractice 1: Quotations, Cross Rates, and Effective Exchange Rates\nIn Year 1, suppose \\(E_{\\$/€}=1.10\\) and \\(E_{\\$/\\mathrm{C}\\$}=0.80\\). In Year 2, these rates are 1.155 and 0.784. Assume the Eurozone and Canada account for 60% and 40% of U.S. trade, respectively.\n\nIn Year 1, how many Canadian dollars does one euro buy? Show the currency units in your calculation.\nCalculate the percentage change in each dollar-per-foreign-currency exchange rate. Did the dollar appreciate or depreciate against each currency?\nCalculate the approximate change in the effective exchange rate, using the trade weights above. Interpret the sign.\n\n\n\nPractice 2: Hedging an Export Payment\nA U.S. exporter expects to receive C$100,000 in three months. The three-month forward rate is $0.75 per Canadian dollar. The spot rate in three months may be either $0.70 or $0.82 per Canadian dollar.\n\nHow many U.S. dollars will the exporter receive under each future spot rate without hedging?\nWhat forward transaction can the exporter use to eliminate this uncertainty?\nHow many dollars will the exporter receive with a forward hedge? What potential benefit does the exporter give up?\n\n\n\nPractice 3: Covered Interest Parity and Arbitrage\nSuppose the one-year rates are \\(i_\\$=4\\%\\) and \\(i_€=2\\%\\), and the spot exchange rate is \\(E_{\\$/€}=1.10\\).\n\nCalculate the forward rate implied by CIP.\nSuppose the market instead quotes \\(F_{\\$/€}=1.14\\). Calculate the covered dollar return on euro deposits and compare it with the dollar-deposit return. Describe a trading strategy that exploits the difference, including which currency to borrow and which currency to sell forward.\nRepeat the direction-of-trade reasoning if the market forward rate is instead \\(F_{\\$/€}=1.10\\).\nWhy is \\(F_{\\$/€}&gt;E_{\\$/€}\\) alone insufficient to establish an arbitrage opportunity?\n\n\n\nPractice 4: Uncovered Interest Parity\nSuppose \\(E_{\\$/€}=1.10\\), \\(i_\\$=5\\%\\), and \\(i_€=2\\%\\), with all rates referring to one year.\n\nUnder UIP, calculate the expected exchange rate one year from now.\nWhat is the exact implied expected percentage change in \\(E_{\\$/€}\\)? Compare it with the interest differential approximation.\nIf CIP also holds, what is the equilibrium one-year forward rate?\nDoes UIP guarantee that the actual exchange rate in one year will equal your answer to (1)? Explain.\n\n\n\nPractice 5: Goods Prices, the RER, and Relative PPP\nAn identical good sells for $150 in the United States and €110 in Europe. The exchange rate is $1.20 per euro. Separately, suppose the price of a comparable consumption basket is $125 in the United States and €100 in Europe, at that same exchange rate.\n\nCalculate the good-level relative price \\(q_{\\mathrm{US/EUR}}^g\\). Assuming costless trade, where would an arbitrageur buy the good and where would they sell it? What pressures would this create on the two local prices?\nCalculate the basket-level real exchange rate. Does absolute PPP hold? Is the dollar overvalued or undervalued relative to the PPP benchmark?\nNow suppose U.S. inflation is 4%, Eurozone inflation is 2%, and the nominal dollar-per-euro exchange rate increases by approximately 2% over the next year. What does the real-exchange-rate change formula predict?\nCan relative PPP hold even if absolute PPP does not? Use the preceding calculations to explain."
+  },
+  {
+    "objectID": "discussion-materials.html",
+    "href": "discussion-materials.html",
+    "title": "Discussion Materials",
+    "section": "",
+    "text": "International Finance"
+  },
+  {
+    "objectID": "discussion-materials.html#december-2-2026",
+    "href": "discussion-materials.html#december-2-2026",
+    "title": "Discussion Materials",
+    "section": "",
+    "text": "International Finance"
+  },
+  {
+    "objectID": "discussion-materials.html#november-18-2026",
+    "href": "discussion-materials.html#november-18-2026",
+    "title": "Discussion Materials",
+    "section": "November 18, 2026",
+    "text": "November 18, 2026\nPPP, CIP, and UIP\nLong-run Exchange rate"
+  },
+  {
+    "objectID": "discussion-materials.html#october-21-2026",
+    "href": "discussion-materials.html#october-21-2026",
+    "title": "Discussion Materials",
+    "section": "October 21, 2026",
+    "text": "October 21, 2026\nImmigration and economic growth"
+  },
+  {
+    "objectID": "discussion-materials.html#october-14-2026",
+    "href": "discussion-materials.html#october-14-2026",
+    "title": "Discussion Materials",
+    "section": "October 14, 2026",
+    "text": "October 14, 2026\nImmigration"
+  },
+  {
+    "objectID": "discussion-materials.html#september-30-2026",
+    "href": "discussion-materials.html#september-30-2026",
+    "title": "Discussion Materials",
+    "section": "September 30, 2026",
+    "text": "September 30, 2026\nIncomplete market"
+  },
+  {
+    "objectID": "discussion-materials.html#september-16-2026",
+    "href": "discussion-materials.html#september-16-2026",
+    "title": "Discussion Materials",
+    "section": "September 16, 2026",
+    "text": "September 16, 2026\nImport Tariff"
+  },
+  {
+    "objectID": "discussion-materials.html#september-9-2026",
+    "href": "discussion-materials.html#september-9-2026",
+    "title": "Discussion Materials",
+    "section": "September 9, 2026",
+    "text": "September 9, 2026\nGravity Model\nConstant Returns to Scale"
+  },
+  {
+    "objectID": "discussion-materials.html#september-2-2026",
+    "href": "discussion-materials.html#september-2-2026",
+    "title": "Discussion Materials",
+    "section": "September 2, 2026",
+    "text": "September 2, 2026\nLog Functions"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "ECON 3200 The Economics of Globalization",
+    "section": "",
+    "text": "Welcome to the TA website for ECON 3200: The Economics of Globalization.\nInstructor: Professor James Harrigan\nTeaching Assistant: Eric Guang-Xuan Zhou\nEmail: xus4ny@virginia.edu\nOffice Hours: We 1:30PM - 3:30PM in Monroe Basement\nDiscussion Sections\nDiscussion Notes: View Discussion Materials"
+  },
+  {
+    "objectID": "index.html#homework-answer-key",
+    "href": "index.html#homework-answer-key",
+    "title": "ECON 3200 The Economics of Globalization",
+    "section": "Homework Answer Key",
+    "text": "Homework Answer Key\n\n\n\nAssignment\nDeadline\nAnswer Key\n\n\n\n\nHomework 1\n9/3 3:30pm\nView Answer Key\n\n\nHomework 2\n9/10 3:30pm\nView Answer Key\n\n\nHomework 3\n9/17 3:30pm\nView Answer Key\n\n\nHomework 4\n10/1 3:30pm\nView Answer Key\n\n\nHomework 5\n10/8 3:30pm\nView Answer Key\n\n\nHomework 6\n10/15 3:30pm\nView Answer Key\n\n\nHomework 7\n10/22 3:30pm\nView Answer Key\n\n\nHomework 8\n11/19 3:30pm\nView Answer Key"
+  },
+  {
+    "objectID": "index.html#exams",
+    "href": "index.html#exams",
+    "title": "ECON 3200 The Economics of Globalization",
+    "section": "Exams",
+    "text": "Exams\n\n\n\nExam\nDate\n\n\n\n\nExam 1\nSeptember 22, 2026\n\n\nExam 2\nOctober 29, 2026\n\n\nExam 3\nDecember 11, 2026"
+  },
+  {
+    "objectID": "macro/index.html",
+    "href": "macro/index.html",
+    "title": "International Macroeconomics",
+    "section": "",
+    "text": "Topics and learning materials for Part III of ECON 3200.\n\nExchange Rates and Foreign Exchange Markets\nMonetary Policy and Exchange Rates\nInternational Accounts, Saving, and External Wealth\nIntertemporal Trade and Investment"
+  },
+  {
+    "objectID": "macro/intertemporal-trade.html",
+    "href": "macro/intertemporal-trade.html",
+    "title": "Intertemporal Trade and Investment",
+    "section": "",
+    "text": "International borrowing and lending let a country exchange spending power today for spending power in the future. This can help people handle uneven incomes and finance useful investment. The future costs still have to fit the country’s resources."
+  },
+  {
+    "objectID": "macro/intertemporal-trade.html#trade-across-time",
+    "href": "macro/intertemporal-trade.html#trade-across-time",
+    "title": "Intertemporal Trade and Investment",
+    "section": "1. Trade across time",
+    "text": "1. Trade across time\nStart with two periods: today, 0, and tomorrow, 1. GDP is \\(Q_0\\) today and \\(Q_1\\) tomorrow. For now, there is no investment, government spending, or initial external wealth. The country can borrow or lend at a real interest rate \\(r^*\\) and settles its debts by the end of period 1.\nWithout borrowing or lending, consumption must equal production in each period. With access to finance, spending can move between periods.\nFor example, suppose \\(Q_0=120\\), \\(Q_1=80\\), and \\(r^*=10\\%\\). Lending 20 today provides 22 tomorrow:\n\n\n\n\nToday\nTomorrow\n\n\n\n\nGDP\n120\n80\n\n\nConsumption\n100\n102\n\n\nTrade balance, \\(TB=Q-C\\)\n\\(+20\\)\n\\(-22\\)\n\n\n\nThe future 22 includes the original 20 plus 2 in interest. Lending shifts consumption toward the future; borrowing shifts it toward today."
+  },
+  {
+    "objectID": "macro/intertemporal-trade.html#the-intertemporal-budget-line",
+    "href": "macro/intertemporal-trade.html#the-intertemporal-budget-line",
+    "title": "Intertemporal Trade and Investment",
+    "section": "2. The intertemporal budget line",
+    "text": "2. The intertemporal budget line\nAn extra unit consumed today through borrowing requires giving up \\(1+r^*\\) units tomorrow. The two-period budget constraint is\n\\[\nC_0+\\frac{C_1}{1+r^*}=Q_0+\\frac{Q_1}{1+r^*}.\n\\]\nBoth sides measure resources in today’s units. The line has slope \\(-(1+r^*)\\), passes through the endowment point \\((Q_0,Q_1)\\), and shows consumption combinations that use all lifetime resources. With freely disposable goods, combinations below the line are affordable too.\nA two-period budget line and a preferred lending choiceA budget line of slope minus 1.1 passes through endowment consumption 120 today and 80 tomorrow. Lending 20 permits consumption 100 today and 102 tomorrow. Illustrative preference curves show this feasible choice can be preferred.Tomorrow's consumption, C1Today's consumption, C0Lending choice (100, 102)Endowment (120, 80)12080212192.7Budget-line slope = -1.10Interest rate = 10%Preference curve through endowmentA higher preference curve\n\nThe budget line shows what is affordable; preference curves show what is desirable. The marked lending choice is one preferred feasible point for the illustrated preferences.\n\n\n\n\n\n\n\n\n\nPosition relative to the endowment point\nToday’s trade balance\nMeaning\n\n\n\n\n\\(C_0&lt;Q_0\\)\nPositive\nLend today; receive more tomorrow\n\n\n\\(C_0&gt;Q_0\\)\nNegative\nBorrow today; repay tomorrow\n\n\n\n\nWhere do the gains come from?\nThe original consumption choice remains available. Finance adds more choices along the budget line. A country that prefers a new combination can choose it; a country that prefers the original point can stay there. With voluntary choice and no financing frictions, its best available choice is therefore at least as good as before.\nThe figure’s curved lines illustrate preferences for a more balanced consumption pattern. A higher curve means a preferred combination. The marked lending choice is preferred to the endowment for these illustrated preferences; it is not a claim that lending is always best.\nStrict gains require a new feasible choice that is preferred to the old one. Equal consumption in every period is a useful example of consumption smoothing, not a universal prediction. Borrowing cannot make both periods’ consumption exceed their endowment levels when output and lifetime resources are fixed."
+  },
+  {
+    "objectID": "macro/intertemporal-trade.html#repayment-interest-and-the-current-account",
+    "href": "macro/intertemporal-trade.html#repayment-interest-and-the-current-account",
+    "title": "Intertemporal Trade and Investment",
+    "section": "3. Repayment, interest, and the current account",
+    "text": "3. Repayment, interest, and the current account\nWith no initial external wealth, the first period’s trade balance becomes its end-of-period external wealth: \\(W_0=TB_0\\). In period 1, it earns or pays interest on that position:\n\\[\nNFIA_1=r^*W_0,\\qquad CA_1=TB_1+r^*W_0.\n\\]\nFor the lending example, the future trade deficit is 22, but interest income is 2. The future current account is therefore \\(-20\\), which reduces external wealth from \\(+20\\) to zero. Repayment of principal and payment of interest have different roles in the accounts.\nThe budget constraint can also be written\n\\[\nTB_0+\\frac{TB_1}{1+r^*}=0.\n\\]\nIn this two-period model, the present value of trade surpluses offsets the present value of trade deficits. The zero on the right relies on zero initial external wealth and full settlement at the end."
+  },
+  {
+    "objectID": "macro/intertemporal-trade.html#present-value-compare-amounts-at-the-same-date",
+    "href": "macro/intertemporal-trade.html#present-value-compare-amounts-at-the-same-date",
+    "title": "Intertemporal Trade and Investment",
+    "section": "4. Present value: compare amounts at the same date",
+    "text": "4. Present value: compare amounts at the same date\nAt a 10% interest rate, 10 today can become 11 next year. Thus 11 next year is worth 10 today. In general,\n\\[\nPV(x_t)=\\frac{x_t}{(1+r^*)^t}.\n\\]\nMore distant receipts have a smaller present value. A higher discount rate also reduces the value today of a given future receipt.\n\nA payment that continues every year\nSuppose a project pays a constant amount \\(x\\) each year, starting in year 1 and continuing forever. With a constant positive interest rate,\n\\[\nPV=\\frac{x}{1+r^*}+\\frac{x}{(1+r^*)^2}+\\cdots=\\frac{x}{r^*}.\n\\]\nThis is a perpetuity. If the first payment arrives today instead, add today’s payment: \\(PV=x+x/r^*\\).\nTiming also matters for consumption smoothing. If constant consumption \\(C\\) starts today and continues forever,\n\\[\nPV(C)=C+\\frac{C}{r^*},\n\\qquad C=\\frac{r^*}{1+r^*}PV(C).\n\\]\nMultiplying present value by \\(r^*\\) gives the annual payment only when payments start in year 1."
+  },
+  {
+    "objectID": "macro/intertemporal-trade.html#borrowing-to-invest",
+    "href": "macro/intertemporal-trade.html#borrowing-to-invest",
+    "title": "Intertemporal Trade and Investment",
+    "section": "5. Borrowing to invest",
+    "text": "5. Borrowing to invest\nBorrowing can finance machines, infrastructure, or other productive capital. That changes future production as well as the timing of consumption.\n\nKeep the project’s timing clear\nOne-period and permanent-flow investment modelsThe first project costs I in year zero and returns principal plus a one-period net return in year one. The second costs I today and yields extra output MPK times I every year starting in year one.One future payoff; project endsYear 0Year 1-I(1 + ρ) IPrincipal recovered plus net returnA continuing annual output flowYear 0-IYear 1MPK × IYear 2MPK × IYear 3MPK × I...The annual output flow and the debt repayment schedule are separate.\n\nMatch the payoff definition to the model. A continuing annual output flow is different from a single gross payoff that returns principal.\n\n\n\n\n\n\n\n\n\nProject model\nFuture output received\nFinancing cost to compare\n\n\n\n\nTwo-period project with full recovery of principal\nOne gross payoff, such as \\((1+\\rho)I_0\\), in period 1\nPrincipal plus interest in period 1\n\n\nCapital that yields a permanent annual output flow, with no depreciation\n\\(MPK\\times I_0\\) each year from year 1\nPresent value of the stream versus today’s investment cost\n\n\n\nHere \\(\\rho\\) is a one-period net return. \\(MPK\\), the marginal product of capital, is the extra annual output per unit of capital in the second model. An annual output flow does not automatically include repayment of the investment principal.\nIn the permanent-flow model,\n\\[\nNPV=\\frac{MPK\\times I_0}{r^*}-I_0.\n\\]\nThe project’s net present value (NPV) is positive when \\(MPK&gt;r^*\\). This comparison assumes certain output, a constant borrowing rate, and no depreciation or extra costs. A risky project’s expected return and financing conditions need closer attention.\nPositive NPV means the project expands lifetime consumption possibilities. The country can choose how to spread the gain over time. With zero initial external wealth, no transfers or valuation effects, and a borrowing plan that satisfies the long-run budget constraint,\n\\[\nPV(C)=PV(Q)-PV(I)-PV(G).\n\\]\n\n\nA useful project may still be hard to finance\nLenders care about repayment risk and enforceable claims. Borrowing limits or a risk premium can prevent a country from financing every productive project at the world interest rate. Investment profitability and access to funding are separate questions.\nBorrowing must also cover the whole spending plan. With no government purchases, no initial foreign assets, and no initial interest income,\n\\[\nB_0=C_0+I_0-Q_0.\n\\]\nHere \\(B_0\\) is net foreign borrowing in year 0. It equals investment only if current consumption equals current output. Raising consumption today as well as investing requires additional financing."
+  },
+  {
+    "objectID": "macro/intertemporal-trade.html#follow-the-accounts-over-time",
+    "href": "macro/intertemporal-trade.html#follow-the-accounts-over-time",
+    "title": "Intertemporal Trade and Investment",
+    "section": "6. Follow the accounts over time",
+    "text": "6. Follow the accounts over time\nWith no transfers, capital gains, or other adjustments, a simple accounting sequence is\n\\[\n\\begin{aligned}\nTB_t&=Q_t-C_t-I_t-G_t,\\\\\nNFIA_t&=r^*W_{t-1},\\\\\nCA_t&=TB_t+NFIA_t,\\\\\nFA_t&=-CA_t,\\\\\nW_t&=W_{t-1}+CA_t.\n\\end{aligned}\n\\]\nUse the position inherited from the previous period to calculate interest. Higher GDP raises national income only after allowing for income paid to foreign asset holders.\nIn a two-period model, debt is fully settled at the end. In an infinite-horizon model, debt can remain constant while the borrower pays interest each year. A trade surplus that just covers net interest payments leaves CA and the change in wealth at zero. The debt still exists.\nSuch a plan can satisfy the long-run budget constraint: discounted outstanding debt tends to zero while output finances the interest. A plan that continually borrows just to cover all interest, without future resources to service the debt, does not satisfy that condition in this model."
+  },
+  {
+    "objectID": "macro/intertemporal-trade.html#practice",
+    "href": "macro/intertemporal-trade.html#practice",
+    "title": "Intertemporal Trade and Investment",
+    "section": "Practice",
+    "text": "Practice\n\n1. Move consumption across time\nAn economy has \\(Q_0=60\\), \\(Q_1=84\\), and \\(r^*=20\\%\\). There is no investment, government spending, or initial external wealth. Debt is settled in period 1.\n\nIf it chooses \\(C_0=70\\), what is the borrowing amount and required repayment?\nFind \\(C_1\\). Is \\((70,84)\\) affordable?\nWhat does the budget line’s slope mean?\n\n\n\n\n\n\n\nTipCheck your reasoning\n\n\n\n\n\n\nIt borrows 10 and repays 12.\n\\(C_1=84-12=72\\). The combination \\((70,84)\\) exceeds lifetime resources.\nThe slope is \\(-1.2\\): one extra unit today costs 1.2 units tomorrow.\n\n\n\n\n\n\n2. Choices and well-being\n\nAfter borrowing and lending become available, can the country still choose its original endowment point?\nIs every new affordable consumption combination better than the original one?\nMust there be a strict gain if the country already prefers its endowment to all other affordable choices? Does consumption smoothing always require \\(C_0=C_1\\)?\n\n\n\n\n\n\n\nTipCheck your reasoning\n\n\n\n\n\n\nYes. It can choose zero borrowing and zero lending.\nNo. Preferences determine which combinations are better. The benefit is the ability to choose among more possibilities.\nThere need not be a strict gain in that case. Equal consumption is one possible smoothing rule; optimal timing also depends on preferences and the interest rate.\n\n\n\n\n\n\n3. Value a stream of output\nA project costs 30 today and adds 4 to annual output forever, starting next year. The constant interest rate is 10%. Assume no depreciation or risk.\n\nFind the present value of the extra output and the project’s NPV.\nIf the same stream also included a payment of 4 today, what would its present value be?\nIs the annual output flow the same as a one-time payoff that includes repayment of principal?\n\n\n\n\n\n\n\nTipCheck your reasoning\n\n\n\n\n\n\n\\(PV=4/0.10=40\\); \\(NPV=40-30=10\\).\n\\(4+40=44\\).\nNo. The 4 is an annual output flow. A one-time gross payoff uses a different timing and principal-recovery assumption.\n\n\n\n\n\n\n4. Spread resources over time\nA country has resources with a present value of 220 at a constant 10% interest rate. Assume it chooses constant consumption forever.\n\nWhat annual consumption is affordable if consumption starts today?\nWhat if the first consumption occurs next year instead?\nWhy must the first consumption date be stated?\n\n\n\n\n\n\n\nTipCheck your reasoning\n\n\n\n\n\n\n\\(C=220(0.10/1.10)=20\\).\n\\(C=220(0.10)=22\\).\nConsumption today also uses resources. The two streams contain different numbers of payments before discounting.\n\n\n\n\n\n\n5. Interest is not principal\nAt the start of a year, external wealth is \\(-40\\). The interest rate is 5%, TB is \\(+3\\), and transfers and valuation effects are zero.\n\nFind NFIA, CA, FA, and end-of-year external wealth.\nWhat TB would leave external wealth unchanged?\nIf CA is zero, does that mean the country has no foreign liabilities?\n\n\n\n\n\n\n\nTipCheck your reasoning\n\n\n\n\n\n\n\\(NFIA=0.05(-40)=-2\\); \\(CA=3-2=+1\\); \\(FA=-1\\); end-of-year \\(W=-39\\).\n\\(TB=+2\\) covers the net interest payment, giving \\(CA=0\\) and unchanged \\(W=-40\\).\nNo. CA is a flow; it can be zero while an existing negative wealth position remains.\n\n\n\n\n\n\n6. Finance the whole plan\nToday GDP is 80, planned investment is 12, and planned consumption is 83. There is no government spending or initial external wealth.\n\nHow much net foreign borrowing is needed? Why does it differ from investment?\nWould a positive-NPV project guarantee access to this funding?\nA project raises future GDP. What else must be considered before claiming that residents can consume all of that extra output?\n\n\n\n\n\n\n\nTipCheck your reasoning\n\n\n\n\n\n\n\\(B_0=83+12-80=15\\). Borrowing finances the 12 of investment and the 3 of consumption above current output.\nNo. Lenders may impose borrowing limits or charge for repayment risk.\nInterest and any principal repayment, other spending commitments, and the timing of the borrowing plan. Additional output expands possibilities, but financing costs use some of those resources."
   },
   {
     "objectID": "migration/immigration-capital-and-skills.html",

@@ -1,0 +1,1112 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="How borrowing and lending move spending across time and help finance productive investment.">
+
+<title>Intertemporal Trade and Investment – ECON 3200: The Economics of Globalization</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-172ba59bd5e0b52282274ba0c0cc16fc.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../styles.css">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">ECON 3200: The Economics of Globalization</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../discussion-materials.html"> 
+<span class="menu-text">Discussion Materials</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-trade" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Trade</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-trade">    
+        <li>
+    <a class="dropdown-item" href="../trade/gravity.html">
+ <span class="dropdown-text">Gravity Model</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../trade/ricardian.html">
+ <span class="dropdown-text">Ricardian Model</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../trade/specific.html">
+ <span class="dropdown-text">Specific Factors Model</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../trade/trade policy.html">
+ <span class="dropdown-text">Import Tariffs</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../trade/duopoly.html">
+ <span class="dropdown-text">Imperfect Competition</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-migration" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Migration</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-migration">    
+        <li>
+    <a class="dropdown-item" href="../migration/SF_immigration.html">
+ <span class="dropdown-text">Specific Factors Model of Immigration</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../migration/immigration-capital-and-skills.html">
+ <span class="dropdown-text">Immigration, Capital, and Skills</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../migration/immigration-labor-and-growth.html">
+ <span class="dropdown-text">Immigration and Labor Market</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-international-macroeconomics" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">International Macroeconomics</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-international-macroeconomics">    
+        <li>
+    <a class="dropdown-item" href="../macro/exchange-rates.html">
+ <span class="dropdown-text">Exchange Rates and CIP</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../macro/monetary-policy.html">
+ <span class="dropdown-text">Monetary Policy and Exchange Rates</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../macro/international-accounts.html">
+ <span class="dropdown-text">International Accounts, Saving, and External Wealth</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../macro/intertemporal-trade.html">
+ <span class="dropdown-text">Intertemporal Trade and Investment</span></a>
+  </li>  
+    </ul>
+  </li>
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#trade-across-time" id="toc-trade-across-time" class="nav-link active" data-scroll-target="#trade-across-time">1. Trade across time</a></li>
+  <li><a href="#the-intertemporal-budget-line" id="toc-the-intertemporal-budget-line" class="nav-link" data-scroll-target="#the-intertemporal-budget-line">2. The intertemporal budget line</a>
+  <ul class="collapse">
+  <li><a href="#where-do-the-gains-come-from" id="toc-where-do-the-gains-come-from" class="nav-link" data-scroll-target="#where-do-the-gains-come-from">Where do the gains come from?</a></li>
+  </ul></li>
+  <li><a href="#repayment-interest-and-the-current-account" id="toc-repayment-interest-and-the-current-account" class="nav-link" data-scroll-target="#repayment-interest-and-the-current-account">3. Repayment, interest, and the current account</a></li>
+  <li><a href="#present-value-compare-amounts-at-the-same-date" id="toc-present-value-compare-amounts-at-the-same-date" class="nav-link" data-scroll-target="#present-value-compare-amounts-at-the-same-date">4. Present value: compare amounts at the same date</a>
+  <ul class="collapse">
+  <li><a href="#a-payment-that-continues-every-year" id="toc-a-payment-that-continues-every-year" class="nav-link" data-scroll-target="#a-payment-that-continues-every-year">A payment that continues every year</a></li>
+  </ul></li>
+  <li><a href="#borrowing-to-invest" id="toc-borrowing-to-invest" class="nav-link" data-scroll-target="#borrowing-to-invest">5. Borrowing to invest</a>
+  <ul class="collapse">
+  <li><a href="#keep-the-projects-timing-clear" id="toc-keep-the-projects-timing-clear" class="nav-link" data-scroll-target="#keep-the-projects-timing-clear">Keep the project’s timing clear</a></li>
+  <li><a href="#a-useful-project-may-still-be-hard-to-finance" id="toc-a-useful-project-may-still-be-hard-to-finance" class="nav-link" data-scroll-target="#a-useful-project-may-still-be-hard-to-finance">A useful project may still be hard to finance</a></li>
+  </ul></li>
+  <li><a href="#follow-the-accounts-over-time" id="toc-follow-the-accounts-over-time" class="nav-link" data-scroll-target="#follow-the-accounts-over-time">6. Follow the accounts over time</a></li>
+  <li><a href="#practice" id="toc-practice" class="nav-link" data-scroll-target="#practice">Practice</a>
+  <ul class="collapse">
+  <li><a href="#move-consumption-across-time" id="toc-move-consumption-across-time" class="nav-link" data-scroll-target="#move-consumption-across-time">1. Move consumption across time</a></li>
+  <li><a href="#choices-and-well-being" id="toc-choices-and-well-being" class="nav-link" data-scroll-target="#choices-and-well-being">2. Choices and well-being</a></li>
+  <li><a href="#value-a-stream-of-output" id="toc-value-a-stream-of-output" class="nav-link" data-scroll-target="#value-a-stream-of-output">3. Value a stream of output</a></li>
+  <li><a href="#spread-resources-over-time" id="toc-spread-resources-over-time" class="nav-link" data-scroll-target="#spread-resources-over-time">4. Spread resources over time</a></li>
+  <li><a href="#interest-is-not-principal" id="toc-interest-is-not-principal" class="nav-link" data-scroll-target="#interest-is-not-principal">5. Interest is not principal</a></li>
+  <li><a href="#finance-the-whole-plan" id="toc-finance-the-whole-plan" class="nav-link" data-scroll-target="#finance-the-whole-plan">6. Finance the whole plan</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Intertemporal Trade and Investment</h1>
+</div>
+
+<div>
+  <div class="description">
+    How borrowing and lending move spending across time and help finance productive investment.
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>International borrowing and lending let a country exchange spending power today for spending power in the future. This can help people handle uneven incomes and finance useful investment. The future costs still have to fit the country’s resources.</p>
+<section id="trade-across-time" class="level2">
+<h2 class="anchored" data-anchor-id="trade-across-time">1. Trade across time</h2>
+<p>Start with two periods: today, 0, and tomorrow, 1. GDP is <span class="math inline">\(Q_0\)</span> today and <span class="math inline">\(Q_1\)</span> tomorrow. For now, there is no investment, government spending, or initial external wealth. The country can borrow or lend at a real interest rate <span class="math inline">\(r^*\)</span> and settles its debts by the end of period 1.</p>
+<p>Without borrowing or lending, consumption must equal production in each period. With access to finance, spending can move between periods.</p>
+<p>For example, suppose <span class="math inline">\(Q_0=120\)</span>, <span class="math inline">\(Q_1=80\)</span>, and <span class="math inline">\(r^*=10\%\)</span>. Lending 20 today provides 22 tomorrow:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th></th>
+<th style="text-align: right;">Today</th>
+<th style="text-align: right;">Tomorrow</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>GDP</td>
+<td style="text-align: right;">120</td>
+<td style="text-align: right;">80</td>
+</tr>
+<tr class="even">
+<td>Consumption</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">102</td>
+</tr>
+<tr class="odd">
+<td>Trade balance, <span class="math inline">\(TB=Q-C\)</span></td>
+<td style="text-align: right;"><span class="math inline">\(+20\)</span></td>
+<td style="text-align: right;"><span class="math inline">\(-22\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>The future 22 includes the original 20 plus 2 in interest. Lending shifts consumption toward the future; borrowing shifts it toward today.</p>
+</section>
+<section id="the-intertemporal-budget-line" class="level2">
+<h2 class="anchored" data-anchor-id="the-intertemporal-budget-line">2. The intertemporal budget line</h2>
+<p>An extra unit consumed today through borrowing requires giving up <span class="math inline">\(1+r^*\)</span> units tomorrow. The two-period budget constraint is</p>
+<p><span class="math display">\[
+C_0+\frac{C_1}{1+r^*}=Q_0+\frac{Q_1}{1+r^*}.
+\]</span></p>
+<p>Both sides measure resources in today’s units. The line has slope <span class="math inline">\(-(1+r^*)\)</span>, passes through the <strong>endowment point</strong> <span class="math inline">\((Q_0,Q_1)\)</span>, and shows consumption combinations that use all lifetime resources. With freely disposable goods, combinations below the line are affordable too.</p>
+<div class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 850 565" role="img" aria-label="A budget line of slope minus 1.1 passes through endowment consumption 120 today and 80 tomorrow. Lending 20 permits consumption 100 today and 102 tomorrow. Illustrative preference curves show this feasible choice can be preferred." style="font-family:system-ui,sans-serif;background:#fff"><title>A two-period budget line and a preferred lending choice</title><desc>A budget line of slope minus 1.1 passes through endowment consumption 120 today and 80 tomorrow. Lending 20 permits consumption 100 today and 102 tomorrow. Illustrative preference curves show this feasible choice can be preferred.</desc><text x="90.00" y="30.00" font-size="18" fill="#213447" text-anchor="start" font-weight="600">Tomorrow's consumption, C1</text><line x1="90.00" y1="64.00" x2="90.00" y2="450.00" stroke="#213447" stroke-width="1.6"></line><line x1="90.00" y1="450.00" x2="765.00" y2="450.00" stroke="#213447" stroke-width="1.6"></line><text x="755.00" y="498.00" font-size="18" fill="#213447" text-anchor="end" font-weight="normal">Today's consumption, C0</text><path d="M222.95,125.56 L226.50,133.98 L230.05,141.98 L233.59,149.59 L237.14,156.83 L240.68,163.73 L244.23,170.31 L247.77,176.59 L251.32,182.60 L254.86,188.35 L258.41,193.86 L261.95,199.14 L265.50,204.21 L269.05,209.08 L272.59,213.75 L276.14,218.25 L279.68,222.59 L283.23,226.76 L286.77,230.78 L290.32,234.66 L293.86,238.41 L297.41,242.02 L300.95,245.52 L304.50,248.90 L308.05,252.17 L311.59,255.33 L315.14,258.40 L318.68,261.37 L322.23,264.25 L325.77,267.04 L329.32,269.75 L332.86,272.38 L336.41,274.94 L339.95,277.42 L343.50,279.84 L347.05,282.18 L350.59,284.47 L354.14,286.69 L357.68,288.85 L361.23,290.96 L364.77,293.01 L368.32,295.01 L371.86,296.96 L375.41,298.86 L378.95,300.72 L382.50,302.53 L386.05,304.29 L389.59,306.02 L393.14,307.70 L396.68,309.34 L400.23,310.95 L403.77,312.52 L407.32,314.06 L410.86,315.56 L414.41,317.03 L417.95,318.47 L421.50,319.88 L425.05,321.25 L428.59,322.60 L432.14,323.92 L435.68,325.21 L439.23,326.48 L442.77,327.72 L446.32,328.94 L449.86,330.13 L453.41,331.30 L456.95,332.45 L460.50,333.57 L464.05,334.68 L467.59,335.76 L471.14,336.82 L474.68,337.86 L478.23,338.89 L481.77,339.89 L485.32,340.88 L488.86,341.85 L492.41,342.80 L495.95,343.74 L499.50,344.66 L503.05,345.57 L506.59,346.45 L510.14,347.33 L513.68,348.19 L517.23,349.03 L520.77,349.86 L524.32,350.68 L527.86,351.48 L531.41,352.28 L534.95,353.05 L538.50,353.82 L542.05,354.58 L545.59,355.32 L549.14,356.05 L552.68,356.77 L556.23,357.48 L559.77,358.18 L563.32,358.86 L566.86,359.54 L570.41,360.21 L573.95,360.87 L577.50,361.52 L581.05,362.15 L584.59,362.78 L588.14,363.40 L591.68,364.02 L595.23,364.62 L598.77,365.21 L602.32,365.80 L605.86,366.38 L609.41,366.95 L612.95,367.51 L616.50,368.07 L620.05,368.62 L623.59,369.16 L627.14,369.69 L630.68,370.22 L634.23,370.74 L637.77,371.25 L641.32,371.76 L644.86,372.26 L648.41,372.75 L651.95,373.24 L655.50,373.72 L659.05,374.20 L662.59,374.66 L666.14,375.13 L669.68,375.59 L673.23,376.04 L676.77,376.49 L680.32,376.93 L683.86,377.36 L687.41,377.79 L690.95,378.22 L694.50,378.64 L698.05,379.06" fill="none" stroke="#75818d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"></path><path d="M222.95,105.28 L226.50,114.23 L230.05,122.73 L233.59,130.81 L237.14,138.50 L240.68,145.83 L244.23,152.83 L247.77,159.50 L251.32,165.89 L254.86,172.00 L258.41,177.85 L261.95,183.46 L265.50,188.85 L269.05,194.02 L272.59,198.99 L276.14,203.77 L279.68,208.37 L283.23,212.81 L286.77,217.08 L290.32,221.20 L293.86,225.18 L297.41,229.02 L300.95,232.74 L304.50,236.33 L308.05,239.80 L311.59,243.17 L315.14,246.42 L318.68,249.58 L322.23,252.64 L325.77,255.61 L329.32,258.49 L332.86,261.28 L336.41,264.00 L339.95,266.64 L343.50,269.20 L347.05,271.70 L350.59,274.12 L354.14,276.48 L357.68,278.78 L361.23,281.02 L364.77,283.20 L368.32,285.32 L371.86,287.40 L375.41,289.42 L378.95,291.39 L382.50,293.31 L386.05,295.18 L389.59,297.02 L393.14,298.81 L396.68,300.55 L400.23,302.26 L403.77,303.93 L407.32,305.56 L410.86,307.16 L414.41,308.72 L417.95,310.25 L421.50,311.74 L425.05,313.21 L428.59,314.64 L432.14,316.04 L435.68,317.41 L439.23,318.76 L442.77,320.08 L446.32,321.37 L449.86,322.64 L453.41,323.88 L456.95,325.10 L460.50,326.30 L464.05,327.47 L467.59,328.62 L471.14,329.75 L474.68,330.86 L478.23,331.94 L481.77,333.01 L485.32,334.06 L488.86,335.09 L492.41,336.10 L495.95,337.10 L499.50,338.08 L503.05,339.04 L506.59,339.98 L510.14,340.91 L513.68,341.82 L517.23,342.72 L520.77,343.60 L524.32,344.47 L527.86,345.33 L531.41,346.17 L534.95,347.00 L538.50,347.81 L542.05,348.61 L545.59,349.40 L549.14,350.18 L552.68,350.94 L556.23,351.70 L559.77,352.44 L563.32,353.17 L566.86,353.89 L570.41,354.60 L573.95,355.30 L577.50,355.98 L581.05,356.66 L584.59,357.33 L588.14,357.99 L591.68,358.64 L595.23,359.28 L598.77,359.92 L602.32,360.54 L605.86,361.15 L609.41,361.76 L612.95,362.36 L616.50,362.95 L620.05,363.53 L623.59,364.11 L627.14,364.67 L630.68,365.23 L634.23,365.78 L637.77,366.33 L641.32,366.87 L644.86,367.40 L648.41,367.92 L651.95,368.44 L655.50,368.95 L659.05,369.46 L662.59,369.96 L666.14,370.45 L669.68,370.94 L673.23,371.42 L676.77,371.89 L680.32,372.36 L683.86,372.82 L687.41,373.28 L690.95,373.73 L694.50,374.18 L698.05,374.62" fill="none" stroke="#187b60" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M90.00,127.58 L659.42,450.00" fill="none" stroke="#213447" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path><line x1="444.55" y1="328.33" x2="444.55" y2="450.00" stroke="#2563a6" stroke-width="1" stroke-dasharray="4 4"></line><line x1="90.00" y1="328.33" x2="444.55" y2="328.33" stroke="#2563a6" stroke-width="1" stroke-dasharray="4 4"></line><circle cx="444.55" cy="328.33" r="6" fill="#2563a6"></circle><circle cx="385.45" cy="294.88" r="6" fill="#187b60"></circle><line x1="393.45" y1="287.88" x2="445.00" y2="244.00" stroke="#187b60" stroke-width="1.2"></line><text x="450.00" y="240.00" font-size="16" fill="#187b60" text-anchor="start" font-weight="normal">Lending choice (100, 102)</text><line x1="451.55" y1="335.33" x2="527.00" y2="407.00" stroke="#2563a6" stroke-width="1.2"></line><text x="535.00" y="425.00" font-size="16" fill="#2563a6" text-anchor="start" font-weight="normal">Endowment (120, 80)</text><text x="444.55" y="475.00" font-size="15" fill="#2563a6" text-anchor="middle" font-weight="normal">120</text><text x="77.00" y="333.33" font-size="15" fill="#2563a6" text-anchor="end" font-weight="normal">80</text><text x="78.00" y="132.58" font-size="15" fill="#213447" text-anchor="end" font-weight="normal">212</text><text x="659.42" y="475.00" font-size="15" fill="#213447" text-anchor="middle" font-weight="normal">192.7</text><text x="540.00" y="78.00" font-size="16" fill="#213447" text-anchor="start" font-weight="normal">Budget-line slope = -1.10</text><text x="540.00" y="103.00" font-size="15" fill="#75818d" text-anchor="start" font-weight="normal">Interest rate = 10%</text><line x1="95.00" y1="536.00" x2="129.00" y2="536.00" stroke="#75818d" stroke-width="2" stroke-dasharray="5 5"></line><text x="138.00" y="541.00" font-size="14" fill="#75818d" text-anchor="start" font-weight="normal">Preference curve through endowment</text><line x1="465.00" y1="536.00" x2="499.00" y2="536.00" stroke="#187b60" stroke-width="2"></line><text x="508.00" y="541.00" font-size="14" fill="#187b60" text-anchor="start" font-weight="normal">A higher preference curve</text></svg></div>
+<div class="figure-caption">
+<p>The budget line shows what is affordable; preference curves show what is desirable. The marked lending choice is one preferred feasible point for the illustrated preferences.</p>
+</div>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Position relative to the endowment point</th>
+<th>Today’s trade balance</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="math inline">\(C_0&lt;Q_0\)</span></td>
+<td>Positive</td>
+<td>Lend today; receive more tomorrow</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(C_0&gt;Q_0\)</span></td>
+<td>Negative</td>
+<td>Borrow today; repay tomorrow</td>
+</tr>
+</tbody>
+</table>
+<section id="where-do-the-gains-come-from" class="level3">
+<h3 class="anchored" data-anchor-id="where-do-the-gains-come-from">Where do the gains come from?</h3>
+<p>The original consumption choice remains available. Finance adds more choices along the budget line. A country that prefers a new combination can choose it; a country that prefers the original point can stay there. With voluntary choice and no financing frictions, its best available choice is therefore at least as good as before.</p>
+<p>The figure’s curved lines illustrate preferences for a more balanced consumption pattern. A higher curve means a preferred combination. The marked lending choice is preferred to the endowment for these illustrated preferences; it is not a claim that lending is always best.</p>
+<p>Strict gains require a new feasible choice that is preferred to the old one. Equal consumption in every period is a useful example of <strong>consumption smoothing</strong>, not a universal prediction. Borrowing cannot make both periods’ consumption exceed their endowment levels when output and lifetime resources are fixed.</p>
+</section>
+</section>
+<section id="repayment-interest-and-the-current-account" class="level2">
+<h2 class="anchored" data-anchor-id="repayment-interest-and-the-current-account">3. Repayment, interest, and the current account</h2>
+<p>With no initial external wealth, the first period’s trade balance becomes its end-of-period external wealth: <span class="math inline">\(W_0=TB_0\)</span>. In period 1, it earns or pays interest on that position:</p>
+<p><span class="math display">\[
+NFIA_1=r^*W_0,\qquad CA_1=TB_1+r^*W_0.
+\]</span></p>
+<p>For the lending example, the future trade deficit is 22, but interest income is 2. The future current account is therefore <span class="math inline">\(-20\)</span>, which reduces external wealth from <span class="math inline">\(+20\)</span> to zero. <strong>Repayment of principal and payment of interest have different roles in the accounts.</strong></p>
+<p>The budget constraint can also be written</p>
+<p><span class="math display">\[
+TB_0+\frac{TB_1}{1+r^*}=0.
+\]</span></p>
+<p>In this two-period model, the present value of trade surpluses offsets the present value of trade deficits. The zero on the right relies on zero initial external wealth and full settlement at the end.</p>
+</section>
+<section id="present-value-compare-amounts-at-the-same-date" class="level2">
+<h2 class="anchored" data-anchor-id="present-value-compare-amounts-at-the-same-date">4. Present value: compare amounts at the same date</h2>
+<p>At a 10% interest rate, 10 today can become 11 next year. Thus 11 next year is worth 10 today. In general,</p>
+<p><span class="math display">\[
+PV(x_t)=\frac{x_t}{(1+r^*)^t}.
+\]</span></p>
+<p>More distant receipts have a smaller present value. A higher discount rate also reduces the value today of a given future receipt.</p>
+<section id="a-payment-that-continues-every-year" class="level3">
+<h3 class="anchored" data-anchor-id="a-payment-that-continues-every-year">A payment that continues every year</h3>
+<p>Suppose a project pays a constant amount <span class="math inline">\(x\)</span> each year, starting in year 1 and continuing forever. With a constant positive interest rate,</p>
+<p><span class="math display">\[
+PV=\frac{x}{1+r^*}+\frac{x}{(1+r^*)^2}+\cdots=\frac{x}{r^*}.
+\]</span></p>
+<p>This is a <strong>perpetuity</strong>. If the first payment arrives today instead, add today’s payment: <span class="math inline">\(PV=x+x/r^*\)</span>.</p>
+<p>Timing also matters for consumption smoothing. If constant consumption <span class="math inline">\(C\)</span> starts <strong>today</strong> and continues forever,</p>
+<p><span class="math display">\[
+PV(C)=C+\frac{C}{r^*},
+\qquad C=\frac{r^*}{1+r^*}PV(C).
+\]</span></p>
+<p>Multiplying present value by <span class="math inline">\(r^*\)</span> gives the annual payment only when payments start in year 1.</p>
+</section>
+</section>
+<section id="borrowing-to-invest" class="level2">
+<h2 class="anchored" data-anchor-id="borrowing-to-invest">5. Borrowing to invest</h2>
+<p>Borrowing can finance machines, infrastructure, or other productive capital. That changes future production as well as the timing of consumption.</p>
+<section id="keep-the-projects-timing-clear" class="level3">
+<h3 class="anchored" data-anchor-id="keep-the-projects-timing-clear">Keep the project’s timing clear</h3>
+<div class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 900 375" role="img" aria-label="The first project costs I in year zero and returns principal plus a one-period net return in year one. The second costs I today and yields extra output MPK times I every year starting in year one." style="font-family:system-ui,sans-serif;background:#fff"><title>One-period and permanent-flow investment models</title><desc>The first project costs I in year zero and returns principal plus a one-period net return in year one. The second costs I today and yields extra output MPK times I every year starting in year one.</desc><text x="30.00" y="29.00" font-size="20" fill="#213447" text-anchor="start" font-weight="600">One future payoff; project ends</text><line x1="80.00" y1="85.00" x2="805.00" y2="85.00" stroke="#75818d" stroke-width="2"></line><circle cx="120.00" cy="85.00" r="5" fill="#2563a6"></circle><text x="120.00" y="66.00" font-size="16" fill="#213447" text-anchor="middle" font-weight="normal">Year 0</text><circle cx="510.00" cy="85.00" r="5" fill="#2563a6"></circle><text x="510.00" y="66.00" font-size="16" fill="#213447" text-anchor="middle" font-weight="normal">Year 1</text><text x="120.00" y="124.00" font-size="23" fill="#c75b25" text-anchor="middle" font-weight="600">-I</text><text x="510.00" y="124.00" font-size="23" fill="#187b60" text-anchor="middle" font-weight="600">(1 + ρ) I</text><text x="510.00" y="150.00" font-size="15" fill="#213447" text-anchor="middle" font-weight="normal">Principal recovered plus net return</text><text x="30.00" y="209.00" font-size="20" fill="#213447" text-anchor="start" font-weight="600">A continuing annual output flow</text><line x1="80.00" y1="263.00" x2="840.00" y2="263.00" stroke="#75818d" stroke-width="2"></line><circle cx="120.00" cy="263.00" r="5" fill="#2563a6"></circle><text x="120.00" y="244.00" font-size="16" fill="#213447" text-anchor="middle" font-weight="normal">Year 0</text><text x="120.00" y="305.00" font-size="22" fill="#c75b25" text-anchor="middle" font-weight="600">-I</text><circle cx="330.00" cy="263.00" r="5" fill="#2563a6"></circle><text x="330.00" y="244.00" font-size="16" fill="#213447" text-anchor="middle" font-weight="normal">Year 1</text><text x="330.00" y="305.00" font-size="22" fill="#187b60" text-anchor="middle" font-weight="600">MPK × I</text><circle cx="540.00" cy="263.00" r="5" fill="#2563a6"></circle><text x="540.00" y="244.00" font-size="16" fill="#213447" text-anchor="middle" font-weight="normal">Year 2</text><text x="540.00" y="305.00" font-size="22" fill="#187b60" text-anchor="middle" font-weight="600">MPK × I</text><circle cx="750.00" cy="263.00" r="5" fill="#2563a6"></circle><text x="750.00" y="244.00" font-size="16" fill="#213447" text-anchor="middle" font-weight="normal">Year 3</text><text x="750.00" y="305.00" font-size="22" fill="#187b60" text-anchor="middle" font-weight="600">MPK × I</text><text x="855.00" y="269.00" font-size="24" fill="#213447" text-anchor="start" font-weight="normal">...</text><text x="450.00" y="350.00" font-size="16" fill="#213447" text-anchor="middle" font-weight="normal">The annual output flow and the debt repayment schedule are separate.</text></svg></div>
+<div class="figure-caption">
+<p>Match the payoff definition to the model. A continuing annual output flow is different from a single gross payoff that returns principal.</p>
+</div>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Project model</th>
+<th>Future output received</th>
+<th>Financing cost to compare</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Two-period project with full recovery of principal</td>
+<td>One gross payoff, such as <span class="math inline">\((1+\rho)I_0\)</span>, in period 1</td>
+<td>Principal plus interest in period 1</td>
+</tr>
+<tr class="even">
+<td>Capital that yields a permanent annual output flow, with no depreciation</td>
+<td><span class="math inline">\(MPK\times I_0\)</span> each year from year 1</td>
+<td>Present value of the stream versus today’s investment cost</td>
+</tr>
+</tbody>
+</table>
+<p>Here <span class="math inline">\(\rho\)</span> is a one-period net return. <span class="math inline">\(MPK\)</span>, the <strong>marginal product of capital</strong>, is the extra annual output per unit of capital in the second model. An annual output flow does not automatically include repayment of the investment principal.</p>
+<p>In the permanent-flow model,</p>
+<p><span class="math display">\[
+NPV=\frac{MPK\times I_0}{r^*}-I_0.
+\]</span></p>
+<p>The project’s <strong>net present value (NPV)</strong> is positive when <span class="math inline">\(MPK&gt;r^*\)</span>. This comparison assumes certain output, a constant borrowing rate, and no depreciation or extra costs. A risky project’s expected return and financing conditions need closer attention.</p>
+<p>Positive NPV means the project expands lifetime consumption possibilities. The country can choose how to spread the gain over time. With zero initial external wealth, no transfers or valuation effects, and a borrowing plan that satisfies the long-run budget constraint,</p>
+<p><span class="math display">\[
+PV(C)=PV(Q)-PV(I)-PV(G).
+\]</span></p>
+</section>
+<section id="a-useful-project-may-still-be-hard-to-finance" class="level3">
+<h3 class="anchored" data-anchor-id="a-useful-project-may-still-be-hard-to-finance">A useful project may still be hard to finance</h3>
+<p>Lenders care about repayment risk and enforceable claims. Borrowing limits or a risk premium can prevent a country from financing every productive project at the world interest rate. Investment profitability and access to funding are separate questions.</p>
+<p>Borrowing must also cover the whole spending plan. With no government purchases, no initial foreign assets, and no initial interest income,</p>
+<p><span class="math display">\[
+B_0=C_0+I_0-Q_0.
+\]</span></p>
+<p>Here <span class="math inline">\(B_0\)</span> is net foreign borrowing in year 0. It equals investment only if current consumption equals current output. Raising consumption today as well as investing requires additional financing.</p>
+</section>
+</section>
+<section id="follow-the-accounts-over-time" class="level2">
+<h2 class="anchored" data-anchor-id="follow-the-accounts-over-time">6. Follow the accounts over time</h2>
+<p>With no transfers, capital gains, or other adjustments, a simple accounting sequence is</p>
+<p><span class="math display">\[
+\begin{aligned}
+TB_t&amp;=Q_t-C_t-I_t-G_t,\\
+NFIA_t&amp;=r^*W_{t-1},\\
+CA_t&amp;=TB_t+NFIA_t,\\
+FA_t&amp;=-CA_t,\\
+W_t&amp;=W_{t-1}+CA_t.
+\end{aligned}
+\]</span></p>
+<p>Use the <strong>position inherited from the previous period</strong> to calculate interest. Higher GDP raises national income only after allowing for income paid to foreign asset holders.</p>
+<p>In a two-period model, debt is fully settled at the end. In an infinite-horizon model, debt can remain constant while the borrower pays interest each year. A trade surplus that just covers net interest payments leaves CA and the change in wealth at zero. The debt still exists.</p>
+<p>Such a plan can satisfy the long-run budget constraint: discounted outstanding debt tends to zero while output finances the interest. A plan that continually borrows just to cover all interest, without future resources to service the debt, does not satisfy that condition in this model.</p>
+</section>
+<section id="practice" class="level2">
+<h2 class="anchored" data-anchor-id="practice">Practice</h2>
+<section id="move-consumption-across-time" class="level3">
+<h3 class="anchored" data-anchor-id="move-consumption-across-time">1. Move consumption across time</h3>
+<p>An economy has <span class="math inline">\(Q_0=60\)</span>, <span class="math inline">\(Q_1=84\)</span>, and <span class="math inline">\(r^*=20\%\)</span>. There is no investment, government spending, or initial external wealth. Debt is settled in period 1.</p>
+<ol type="a">
+<li>If it chooses <span class="math inline">\(C_0=70\)</span>, what is the borrowing amount and required repayment?</li>
+<li>Find <span class="math inline">\(C_1\)</span>. Is <span class="math inline">\((70,84)\)</span> affordable?</li>
+<li>What does the budget line’s slope mean?</li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled" title="Check your reasoning">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Check your reasoning
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ol type="a">
+<li>It borrows 10 and repays 12.</li>
+<li><span class="math inline">\(C_1=84-12=72\)</span>. The combination <span class="math inline">\((70,84)\)</span> exceeds lifetime resources.</li>
+<li>The slope is <span class="math inline">\(-1.2\)</span>: one extra unit today costs 1.2 units tomorrow.</li>
+</ol>
+</div>
+</div>
+</div>
+</section>
+<section id="choices-and-well-being" class="level3">
+<h3 class="anchored" data-anchor-id="choices-and-well-being">2. Choices and well-being</h3>
+<ol type="a">
+<li>After borrowing and lending become available, can the country still choose its original endowment point?</li>
+<li>Is every new affordable consumption combination better than the original one?</li>
+<li>Must there be a strict gain if the country already prefers its endowment to all other affordable choices? Does consumption smoothing always require <span class="math inline">\(C_0=C_1\)</span>?</li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled" title="Check your reasoning">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Check your reasoning
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ol type="a">
+<li>Yes. It can choose zero borrowing and zero lending.</li>
+<li>No.&nbsp;Preferences determine which combinations are better. The benefit is the ability to choose among more possibilities.</li>
+<li>There need not be a strict gain in that case. Equal consumption is one possible smoothing rule; optimal timing also depends on preferences and the interest rate.</li>
+</ol>
+</div>
+</div>
+</div>
+</section>
+<section id="value-a-stream-of-output" class="level3">
+<h3 class="anchored" data-anchor-id="value-a-stream-of-output">3. Value a stream of output</h3>
+<p>A project costs 30 today and adds 4 to annual output forever, starting next year. The constant interest rate is 10%. Assume no depreciation or risk.</p>
+<ol type="a">
+<li>Find the present value of the extra output and the project’s NPV.</li>
+<li>If the same stream also included a payment of 4 today, what would its present value be?</li>
+<li>Is the annual output flow the same as a one-time payoff that includes repayment of principal?</li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled" title="Check your reasoning">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Check your reasoning
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-3" class="callout-3-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ol type="a">
+<li><span class="math inline">\(PV=4/0.10=40\)</span>; <span class="math inline">\(NPV=40-30=10\)</span>.</li>
+<li><span class="math inline">\(4+40=44\)</span>.</li>
+<li>No.&nbsp;The 4 is an annual output flow. A one-time gross payoff uses a different timing and principal-recovery assumption.</li>
+</ol>
+</div>
+</div>
+</div>
+</section>
+<section id="spread-resources-over-time" class="level3">
+<h3 class="anchored" data-anchor-id="spread-resources-over-time">4. Spread resources over time</h3>
+<p>A country has resources with a present value of 220 at a constant 10% interest rate. Assume it chooses constant consumption forever.</p>
+<ol type="a">
+<li>What annual consumption is affordable if consumption starts today?</li>
+<li>What if the first consumption occurs next year instead?</li>
+<li>Why must the first consumption date be stated?</li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled" title="Check your reasoning">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Check your reasoning
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-4" class="callout-4-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ol type="a">
+<li><span class="math inline">\(C=220(0.10/1.10)=20\)</span>.</li>
+<li><span class="math inline">\(C=220(0.10)=22\)</span>.</li>
+<li>Consumption today also uses resources. The two streams contain different numbers of payments before discounting.</li>
+</ol>
+</div>
+</div>
+</div>
+</section>
+<section id="interest-is-not-principal" class="level3">
+<h3 class="anchored" data-anchor-id="interest-is-not-principal">5. Interest is not principal</h3>
+<p>At the start of a year, external wealth is <span class="math inline">\(-40\)</span>. The interest rate is 5%, TB is <span class="math inline">\(+3\)</span>, and transfers and valuation effects are zero.</p>
+<ol type="a">
+<li>Find NFIA, CA, FA, and end-of-year external wealth.</li>
+<li>What TB would leave external wealth unchanged?</li>
+<li>If CA is zero, does that mean the country has no foreign liabilities?</li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled" title="Check your reasoning">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Check your reasoning
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-5" class="callout-5-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ol type="a">
+<li><span class="math inline">\(NFIA=0.05(-40)=-2\)</span>; <span class="math inline">\(CA=3-2=+1\)</span>; <span class="math inline">\(FA=-1\)</span>; end-of-year <span class="math inline">\(W=-39\)</span>.</li>
+<li><span class="math inline">\(TB=+2\)</span> covers the net interest payment, giving <span class="math inline">\(CA=0\)</span> and unchanged <span class="math inline">\(W=-40\)</span>.</li>
+<li>No.&nbsp;CA is a flow; it can be zero while an existing negative wealth position remains.</li>
+</ol>
+</div>
+</div>
+</div>
+</section>
+<section id="finance-the-whole-plan" class="level3">
+<h3 class="anchored" data-anchor-id="finance-the-whole-plan">6. Finance the whole plan</h3>
+<p>Today GDP is 80, planned investment is 12, and planned consumption is 83. There is no government spending or initial external wealth.</p>
+<ol type="a">
+<li>How much net foreign borrowing is needed? Why does it differ from investment?</li>
+<li>Would a positive-NPV project guarantee access to this funding?</li>
+<li>A project raises future GDP. What else must be considered before claiming that residents can consume all of that extra output?</li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled" title="Check your reasoning">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Check your reasoning
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-6" class="callout-6-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ol type="a">
+<li><span class="math inline">\(B_0=83+12-80=15\)</span>. Borrowing finances the 12 of investment and the 3 of consumption above current output.</li>
+<li>No.&nbsp;Lenders may impose borrowing limits or charge for repayment risk.</li>
+<li>Interest and any principal repayment, other spending commitments, and the timing of the borrowing plan. Additional output expands possibilities, but financing costs use some of those resources.</li>
+</ol>
+</div>
+</div>
+</div>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script>
+
+document.addEventListener("DOMContentLoaded", () => {
+
+
+
+  // Keep the homepage fully expanded
+
+  const path = window.location.pathname;
+
+  if (path.endsWith("/") || path.endsWith("/index.html") || path.endsWith("/discussion-materials.html")) {
+
+    return;
+
+  }
+
+
+
+  const main = document.querySelector("main");
+
+  if (!main) return;
+
+
+
+  const headings = Array.from(main.querySelectorAll("h2"));
+
+
+
+  headings.forEach((heading) => {
+
+    const section = document.createElement("details");
+
+    const summary = document.createElement("summary");
+
+
+
+    summary.innerHTML = heading.innerHTML;
+
+    section.appendChild(summary);
+
+
+
+    let next = heading.nextSibling;
+
+
+
+    while (next && !(next.nodeType === 1 && next.tagName === "H2")) {
+
+      const current = next;
+
+      next = next.nextSibling;
+
+      section.appendChild(current);
+
+    }
+
+
+
+    heading.replaceWith(section);
+
+  });
+
+});
+
+</script>
+<!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon="{&quot;token&quot;: &quot;8b3d0ce1599c47fa80534c85f9280c12&quot;}"></script><!-- End Cloudflare Web Analytics -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/EricGXZhou\.github\.io\/econ3200-ta\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

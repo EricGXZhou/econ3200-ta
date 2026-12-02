@@ -1,0 +1,1136 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="Connect national income, international transactions, saving, and the value of foreign assets.">
+
+<title>International Accounts, Saving, and External Wealth – ECON 3200: The Economics of Globalization</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-172ba59bd5e0b52282274ba0c0cc16fc.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../styles.css">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">ECON 3200: The Economics of Globalization</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../discussion-materials.html"> 
+<span class="menu-text">Discussion Materials</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-trade" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Trade</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-trade">    
+        <li>
+    <a class="dropdown-item" href="../trade/gravity.html">
+ <span class="dropdown-text">Gravity Model</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../trade/ricardian.html">
+ <span class="dropdown-text">Ricardian Model</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../trade/specific.html">
+ <span class="dropdown-text">Specific Factors Model</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../trade/trade policy.html">
+ <span class="dropdown-text">Import Tariffs</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../trade/duopoly.html">
+ <span class="dropdown-text">Imperfect Competition</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-migration" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Migration</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-migration">    
+        <li>
+    <a class="dropdown-item" href="../migration/SF_immigration.html">
+ <span class="dropdown-text">Specific Factors Model of Immigration</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../migration/immigration-capital-and-skills.html">
+ <span class="dropdown-text">Immigration, Capital, and Skills</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../migration/immigration-labor-and-growth.html">
+ <span class="dropdown-text">Immigration and Labor Market</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-international-macroeconomics" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">International Macroeconomics</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-international-macroeconomics">    
+        <li>
+    <a class="dropdown-item" href="../macro/exchange-rates.html">
+ <span class="dropdown-text">Exchange Rates and CIP</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../macro/monetary-policy.html">
+ <span class="dropdown-text">Monetary Policy and Exchange Rates</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../macro/international-accounts.html">
+ <span class="dropdown-text">International Accounts, Saving, and External Wealth</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../macro/intertemporal-trade.html">
+ <span class="dropdown-text">Intertemporal Trade and Investment</span></a>
+  </li>  
+    </ul>
+  </li>
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#spending-production-and-income" id="toc-spending-production-and-income" class="nav-link active" data-scroll-target="#spending-production-and-income">1. Spending, production, and income</a></li>
+  <li><a href="#how-international-transactions-are-financed" id="toc-how-international-transactions-are-financed" class="nav-link" data-scroll-target="#how-international-transactions-are-financed">2. How international transactions are financed</a>
+  <ul class="collapse">
+  <li><a href="#every-transaction-has-an-offsetting-entry" id="toc-every-transaction-has-an-offsetting-entry" class="nav-link" data-scroll-target="#every-transaction-has-an-offsetting-entry">Every transaction has an offsetting entry</a></li>
+  </ul></li>
+  <li><a href="#saving-and-the-current-account" id="toc-saving-and-the-current-account" class="nav-link" data-scroll-target="#saving-and-the-current-account">3. Saving and the current account</a>
+  <ul class="collapse">
+  <li><a href="#an-identity-does-not-determine-behavior" id="toc-an-identity-does-not-determine-behavior" class="nav-link" data-scroll-target="#an-identity-does-not-determine-behavior">An identity does not determine behavior</a></li>
+  </ul></li>
+  <li><a href="#external-wealth-flows-change-a-stock" id="toc-external-wealth-flows-change-a-stock" class="nav-link" data-scroll-target="#external-wealth-flows-change-a-stock">4. External wealth: flows change a stock</a></li>
+  <li><a href="#exchange-rates-and-valuation" id="toc-exchange-rates-and-valuation" class="nav-link" data-scroll-target="#exchange-rates-and-valuation">5. Exchange rates and valuation</a>
+  <ul class="collapse">
+  <li><a href="#read-the-units-on-a-wealth-chart" id="toc-read-the-units-on-a-wealth-chart" class="nav-link" data-scroll-target="#read-the-units-on-a-wealth-chart">Read the units on a wealth chart</a></li>
+  </ul></li>
+  <li><a href="#practice" id="toc-practice" class="nav-link" data-scroll-target="#practice">Practice</a>
+  <ul class="collapse">
+  <li><a href="#build-the-income-accounts" id="toc-build-the-income-accounts" class="nav-link" data-scroll-target="#build-the-income-accounts">1. Build the income accounts</a></li>
+  <li><a href="#goods-income-assets-or-valuation" id="toc-goods-income-assets-or-valuation" class="nav-link" data-scroll-target="#goods-income-assets-or-valuation">2. Goods, income, assets, or valuation?</a></li>
+  <li><a href="#follow-saving-into-the-current-account" id="toc-follow-saving-into-the-current-account" class="nav-link" data-scroll-target="#follow-saving-into-the-current-account">3. Follow saving into the current account</a></li>
+  <li><a href="#separate-an-identity-from-an-assumption" id="toc-separate-an-identity-from-an-assumption" class="nav-link" data-scroll-target="#separate-an-identity-from-an-assumption">4. Separate an identity from an assumption</a></li>
+  <li><a href="#track-wealth-and-currency-exposure" id="toc-track-wealth-and-currency-exposure" class="nav-link" data-scroll-target="#track-wealth-and-currency-exposure">5. Track wealth and currency exposure</a></li>
+  <li><a href="#read-a-stock-and-a-ratio" id="toc-read-a-stock-and-a-ratio" class="nav-link" data-scroll-target="#read-a-stock-and-a-ratio">6. Read a stock and a ratio</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">International Accounts, Saving, and External Wealth</h1>
+</div>
+
+<div>
+  <div class="description">
+    Connect national income, international transactions, saving, and the value of foreign assets.
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>A country can spend more than its income by obtaining financing from abroad. To understand what changes, keep three questions separate: What was produced? What income was earned? What assets and liabilities are now owned?</p>
+<section id="spending-production-and-income" class="level2">
+<h2 class="anchored" data-anchor-id="spending-production-and-income">1. Spending, production, and income</h2>
+<p>Domestic spending is <strong>gross national expenditure</strong>:</p>
+<p><span class="math display">\[
+GNE=C+I+G.
+\]</span></p>
+<p><span class="math inline">\(C\)</span> is consumption, <span class="math inline">\(I\)</span> is investment in new physical capital and inventories, and <span class="math inline">\(G\)</span> is government purchases. Buying an existing bond is a financial transaction, not <span class="math inline">\(I\)</span>. Government transfers are not themselves government purchases.</p>
+<p>Exports add domestic production purchased by foreigners. Imports subtract foreign production included in domestic spending. Their difference is the <strong>trade balance</strong>, <span class="math inline">\(TB=EX-IM\)</span>.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Measure</th>
+<th>Formula</th>
+<th>Plain meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Gross national expenditure</td>
+<td><span class="math inline">\(GNE=C+I+G\)</span></td>
+<td>Domestic spending</td>
+</tr>
+<tr class="even">
+<td>Gross domestic product</td>
+<td><span class="math inline">\(Q=GNE+TB\)</span></td>
+<td>Production within the country</td>
+</tr>
+<tr class="odd">
+<td>Gross national income</td>
+<td><span class="math inline">\(GNI=Q+NFIA\)</span></td>
+<td>Income earned by residents</td>
+</tr>
+<tr class="even">
+<td>Gross national disposable income</td>
+<td><span class="math inline">\(Y=GNI+NUT\)</span></td>
+<td>Income available to residents for spending and saving</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Net factor income from abroad</strong>, <span class="math inline">\(NFIA\)</span>, is income received from abroad minus income paid to foreign residents, such as interest and dividends. <strong>Net unilateral transfers</strong>, <span class="math inline">\(NUT\)</span>, are current transfers received from abroad minus those sent abroad, such as gifts and remittances.</p>
+<p>We use <strong><span class="math inline">\(Q\)</span> for GDP</strong> and <strong><span class="math inline">\(Y\)</span> for national disposable income</strong> throughout these notes.</p>
+<div class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 875 270" role="img" aria-label="An illustrative economy starts with spending of 100. Adding a trade balance of minus 8 gives GDP 92; adding net factor income of 3 gives GNI 95; adding net current transfers of 1 gives disposable income 96." style="font-family:system-ui,sans-serif;background:#fff"><title>Spending, production, and national income</title><desc>An illustrative economy starts with spending of 100. Adding a trade balance of minus 8 gives GDP 92; adding net factor income of 3 gives GNI 95; adding net current transfers of 1 gives disposable income 96.</desc><text x="430.00" y="29.00" font-size="20" fill="#213447" text-anchor="middle" font-weight="600">From domestic spending to disposable income</text><rect x="15.00" y="83.00" width="180.00" height="116.00" rx="3" fill="#edf3f9" opacity="1"></rect><text x="105.00" y="112.00" font-size="19" fill="#2563a6" text-anchor="middle" font-weight="600">GNE</text><text x="105.00" y="139.00" font-size="14" fill="#213447" text-anchor="middle" font-weight="normal">Spending</text><text x="105.00" y="179.00" font-size="27" fill="#2563a6" text-anchor="middle" font-weight="600">100</text><line x1="199.00" y1="143.00" x2="230.00" y2="143.00" stroke="#75818d" stroke-width="2"></line><path d="M222.00,137.00 L230.00,143.00 L222.00,149.00" fill="none" stroke="#75818d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><text x="215.00" y="67.00" font-size="14" fill="#213447" text-anchor="middle" font-weight="normal">TB = -8</text><rect x="235.00" y="83.00" width="180.00" height="116.00" rx="3" fill="#edf3f9" opacity="1"></rect><text x="325.00" y="112.00" font-size="19" fill="#2563a6" text-anchor="middle" font-weight="600">GDP</text><text x="325.00" y="139.00" font-size="14" fill="#213447" text-anchor="middle" font-weight="normal">Production, Q</text><text x="325.00" y="179.00" font-size="27" fill="#2563a6" text-anchor="middle" font-weight="600">92</text><line x1="419.00" y1="143.00" x2="450.00" y2="143.00" stroke="#75818d" stroke-width="2"></line><path d="M442.00,137.00 L450.00,143.00 L442.00,149.00" fill="none" stroke="#75818d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><text x="435.00" y="67.00" font-size="14" fill="#213447" text-anchor="middle" font-weight="normal">NFIA = +3</text><rect x="455.00" y="83.00" width="180.00" height="116.00" rx="3" fill="#edf3f9" opacity="1"></rect><text x="545.00" y="112.00" font-size="19" fill="#2563a6" text-anchor="middle" font-weight="600">GNI</text><text x="545.00" y="139.00" font-size="14" fill="#213447" text-anchor="middle" font-weight="normal">Residents' income</text><text x="545.00" y="179.00" font-size="27" fill="#2563a6" text-anchor="middle" font-weight="600">95</text><line x1="639.00" y1="143.00" x2="670.00" y2="143.00" stroke="#75818d" stroke-width="2"></line><path d="M662.00,137.00 L670.00,143.00 L662.00,149.00" fill="none" stroke="#75818d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><text x="655.00" y="67.00" font-size="14" fill="#213447" text-anchor="middle" font-weight="normal">NUT = +1</text><rect x="675.00" y="83.00" width="180.00" height="116.00" rx="3" fill="#edf3f9" opacity="1"></rect><text x="765.00" y="112.00" font-size="19" fill="#2563a6" text-anchor="middle" font-weight="600">GNDI</text><text x="765.00" y="139.00" font-size="14" fill="#213447" text-anchor="middle" font-weight="normal">Disposable income, Y</text><text x="765.00" y="179.00" font-size="27" fill="#2563a6" text-anchor="middle" font-weight="600">96</text><text x="435.00" y="239.00" font-size="17" fill="#213447" text-anchor="middle" font-weight="normal">Current account = income - spending = 96 - 100 = -4</text></svg></div>
+<div class="figure-caption">
+<p>Illustrative amounts in the same units. The current account includes net income and transfers as well as trade.</p>
+</div>
+<p>The <strong>current account</strong> adds the trade balance, net factor income, and net current transfers:</p>
+<p><span class="math display">\[
+CA=TB+NFIA+NUT=Y-(C+I+G).
+\]</span></p>
+<p>In the figure, income is 96 and spending is 100, so <span class="math inline">\(CA=-4\)</span>. The trade deficit is larger, at 8, because income and transfers from abroad offset part of it.</p>
+<p><strong>A current account deficit means spending exceeds national disposable income.</strong> It does not necessarily mean consumption alone exceeds income.</p>
+</section>
+<section id="how-international-transactions-are-financed" class="level2">
+<h2 class="anchored" data-anchor-id="how-international-transactions-are-financed">2. How international transactions are financed</h2>
+<p>The <strong>financial account</strong> records transactions in financial assets and liabilities. We use the following sign convention:</p>
+<p><span class="math display">\[
+FA=EX_A-IM_A.
+\]</span></p>
+<p><span class="math inline">\(EX_A\)</span> records net increases in domestic liabilities to foreigners, and <span class="math inline">\(IM_A\)</span> records net purchases of foreign assets by residents. Thus <strong>positive <span class="math inline">\(FA\)</span> means net financial inflows</strong>. Other statistical sources may use the opposite sign, so always check the definition.</p>
+<p>Ignoring the capital account and measurement differences,</p>
+<p><span class="math display">\[
+CA+FA=0.
+\]</span></p>
+<p>A current account deficit can be financed by issuing liabilities to foreigners or by selling existing foreign assets. It need not consist entirely of new debt.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Main transaction, from the home country’s perspective</th>
+<th>Entry</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A resident buys foreign goods or services</td>
+<td>Negative CA entry</td>
+</tr>
+<tr class="even">
+<td>A resident receives interest on a foreign bond</td>
+<td>Positive CA entry</td>
+</tr>
+<tr class="odd">
+<td>A resident buys a foreign bond</td>
+<td>Negative FA entry</td>
+</tr>
+<tr class="even">
+<td>A foreign resident buys a newly issued home bond</td>
+<td>Positive FA entry</td>
+</tr>
+</tbody>
+</table>
+<p>Purchasing an asset and receiving income from it belong in different accounts. A rise in its market price is a valuation change, not an asset purchase or an income receipt.</p>
+<section id="every-transaction-has-an-offsetting-entry" class="level3">
+<h3 class="anchored" data-anchor-id="every-transaction-has-an-offsetting-entry">Every transaction has an offsetting entry</h3>
+<p>Suppose a resident imports equipment worth 60 and gives the foreign seller a debt claim worth 60. The import contributes <span class="math inline">\(-60\)</span> to CA; the new liability contributes <span class="math inline">\(+60\)</span> to FA. The entries balance.</p>
+<p>The entries describe two sides of the same transaction. They do not represent two separate gains or losses. Across the world, current account balances sum to zero apart from measurement differences.</p>
+</section>
+</section>
+<section id="saving-and-the-current-account" class="level2">
+<h2 class="anchored" data-anchor-id="saving-and-the-current-account">3. Saving and the current account</h2>
+<p>National saving is income not used for private consumption or government purchases:</p>
+<p><span class="math display">\[
+S=Y-C-G.
+\]</span></p>
+<p>Combining this definition with the income identity gives</p>
+<p><span class="math display">\[
+\boxed{CA=S-I}.
+\]</span></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Relationship</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="math inline">\(S&gt;I\)</span></td>
+<td>Saving exceeds domestic investment; the difference finances net lending abroad</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(S&lt;I\)</span></td>
+<td>Domestic investment exceeds saving; the gap requires net financing from abroad</td>
+</tr>
+</tbody>
+</table>
+<p>Split saving into private and government saving:</p>
+<p><span class="math display">\[
+S_p=Y-T-C,\qquad S_g=T-G,\qquad CA=S_p+S_g-I.
+\]</span></p>
+<p>Here <span class="math inline">\(T\)</span> is taxes net of domestic government transfers. Private saving includes households and firms. Government saving is negative when purchases exceed net tax revenue.</p>
+<p><strong>Taxes move resources between sectors.</strong> With <span class="math inline">\(Y\)</span>, <span class="math inline">\(C\)</span>, and <span class="math inline">\(G\)</span> unchanged, a tax change shifts the split between private and government saving without changing national saving. What households do with their changed disposable income matters.</p>
+<section id="an-identity-does-not-determine-behavior" class="level3">
+<h3 class="anchored" data-anchor-id="an-identity-does-not-determine-behavior">An identity does not determine behavior</h3>
+<p>The change in the current account must satisfy</p>
+<p><span class="math display">\[
+\Delta CA=\Delta S_p+\Delta S_g-\Delta I.
+\]</span></p>
+<p>If government saving falls, the effect on CA depends on private saving and investment too. A government deficit can coexist with a current account surplus when private saving is sufficiently high relative to investment.</p>
+<p><strong>Ricardian equivalence</strong> describes a benchmark in which households anticipate the future taxes needed to finance current government borrowing. With government purchases unchanged, they adjust saving to offset the government’s change in saving. This requires strong assumptions about foresight, borrowing access, and how taxes are paid. It is a behavioral assumption, not an accounting rule.</p>
+</section>
+</section>
+<section id="external-wealth-flows-change-a-stock" class="level2">
+<h2 class="anchored" data-anchor-id="external-wealth-flows-change-a-stock">4. External wealth: flows change a stock</h2>
+<p>External wealth, also called the <strong>net international investment position (NIIP)</strong>, is</p>
+<p><span class="math display">\[
+W=A-L.
+\]</span></p>
+<p><span class="math inline">\(A\)</span> is residents’ holdings of foreign assets. <span class="math inline">\(L\)</span> is foreigners’ holdings of domestic assets. Both include equity as well as debt. Negative <span class="math inline">\(W\)</span> means liabilities exceed external assets; it does not mean every liability is a loan.</p>
+<p>CA is a <strong>flow over a period</strong>. <span class="math inline">\(W\)</span> is a <strong>stock at a point in time</strong>. In our simplified accounts,</p>
+<p><span class="math display">\[
+W_{end}=W_{start}+CA+V,
+\]</span></p>
+<p>where <span class="math inline">\(V\)</span> is the net valuation gain on existing assets and liabilities. Because <span class="math inline">\(FA=-CA\)</span>, the financial-flow contribution to wealth is <span class="math inline">\(-FA\)</span>. Actual statistics may also include other adjustments.</p>
+<div class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 870 350" role="img" aria-label="Starting external wealth is minus 30. A current account deficit of 6 lowers it to minus 36. A net valuation gain of 10 raises ending wealth to minus 26." style="font-family:system-ui,sans-serif;background:#fff"><title>A current account deficit with an improvement in wealth</title><desc>Starting external wealth is minus 30. A current account deficit of 6 lowers it to minus 36. A net valuation gain of 10 raises ending wealth to minus 26.</desc><text x="435.00" y="29.00" font-size="20" fill="#213447" text-anchor="middle" font-weight="600">Flows and valuation both change external wealth</text><line x1="65.00" y1="70.00" x2="820.00" y2="70.00" stroke="#e0e6eb" stroke-width="1"></line><text x="54.00" y="75.00" font-size="14" fill="#75818d" text-anchor="end" font-weight="normal">0</text><line x1="65.00" y1="110.00" x2="820.00" y2="110.00" stroke="#e0e6eb" stroke-width="1"></line><text x="54.00" y="115.00" font-size="14" fill="#75818d" text-anchor="end" font-weight="normal">-10</text><line x1="65.00" y1="150.00" x2="820.00" y2="150.00" stroke="#e0e6eb" stroke-width="1"></line><text x="54.00" y="155.00" font-size="14" fill="#75818d" text-anchor="end" font-weight="normal">-20</text><line x1="65.00" y1="190.00" x2="820.00" y2="190.00" stroke="#e0e6eb" stroke-width="1"></line><text x="54.00" y="195.00" font-size="14" fill="#75818d" text-anchor="end" font-weight="normal">-30</text><line x1="65.00" y1="230.00" x2="820.00" y2="230.00" stroke="#e0e6eb" stroke-width="1"></line><text x="54.00" y="235.00" font-size="14" fill="#75818d" text-anchor="end" font-weight="normal">-40</text><rect x="115.00" y="70.00" width="110.00" height="120.00" rx="3" fill="#2563a6" opacity="1"></rect><text x="170.00" y="136.00" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="600">-30</text><rect x="295.00" y="190.00" width="110.00" height="24.00" rx="3" fill="#c75b25" opacity="1"></rect><text x="350.00" y="208.00" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="600">-6</text><rect x="475.00" y="174.00" width="110.00" height="40.00" rx="3" fill="#187b60" opacity="1"></rect><text x="530.00" y="200.00" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="600">+10</text><rect x="655.00" y="70.00" width="110.00" height="104.00" rx="3" fill="#2563a6" opacity="1"></rect><text x="710.00" y="128.00" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="600">-26</text><line x1="225.00" y1="190.00" x2="295.00" y2="190.00" stroke="#75818d" stroke-width="1" stroke-dasharray="4 4"></line><line x1="405.00" y1="214.00" x2="475.00" y2="214.00" stroke="#75818d" stroke-width="1" stroke-dasharray="4 4"></line><line x1="585.00" y1="174.00" x2="655.00" y2="174.00" stroke="#75818d" stroke-width="1" stroke-dasharray="4 4"></line><text x="170.00" y="277.00" font-size="15" fill="#213447" text-anchor="middle" font-weight="normal">Starting</text><text x="170.00" y="298.00" font-size="15" fill="#213447" text-anchor="middle" font-weight="normal">wealth</text><text x="350.00" y="277.00" font-size="15" fill="#213447" text-anchor="middle" font-weight="normal">Current account</text><text x="350.00" y="298.00" font-size="15" fill="#213447" text-anchor="middle" font-weight="normal">deficit</text><text x="530.00" y="277.00" font-size="15" fill="#213447" text-anchor="middle" font-weight="normal">Net valuation</text><text x="530.00" y="298.00" font-size="15" fill="#213447" text-anchor="middle" font-weight="normal">gain</text><text x="710.00" y="277.00" font-size="15" fill="#213447" text-anchor="middle" font-weight="normal">Ending</text><text x="710.00" y="298.00" font-size="15" fill="#213447" text-anchor="middle" font-weight="normal">wealth</text><text x="435.00" y="332.00" font-size="16" fill="#213447" text-anchor="middle" font-weight="normal">Illustrative amounts: -30 - 6 + 10 = -26</text></svg></div>
+<div class="figure-caption">
+<p>A valuation gain can outweigh a current account deficit. These are hypothetical amounts, not a historical decomposition.</p>
+</div>
+<p>Repeated current account deficits make a negative contribution to wealth over time. Annual wealth changes also depend on valuation gains and losses, so wealth need not move in the same direction every year.</p>
+</section>
+<section id="exchange-rates-and-valuation" class="level2">
+<h2 class="anchored" data-anchor-id="exchange-rates-and-valuation">5. Exchange rates and valuation</h2>
+<p>Suppose some assets and liabilities are denominated in euros. Expressing everything in dollars gives</p>
+<p><span class="math display">\[
+W=A_{\$}+EA_{\text{€}}-L_{\$}-EL_{\text{€}}.
+\]</span></p>
+<p>Holding asset quantities and local-currency prices fixed,</p>
+<p><span class="math display">\[
+\Delta W=(A_{\text{€}}-L_{\text{€}})\Delta E.
+\]</span></p>
+<p>A dollar depreciation raises the dollar value of both euro assets and euro liabilities. The net effect depends on which is larger.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Currency exposure</th>
+<th>Effect of dollar depreciation, other things equal</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>More euro assets than euro liabilities</td>
+<td>Valuation gain</td>
+</tr>
+<tr class="even">
+<td>More euro liabilities than euro assets</td>
+<td>Valuation loss</td>
+</tr>
+<tr class="odd">
+<td>Equal euro assets and liabilities</td>
+<td>These currency effects offset</td>
+</tr>
+</tbody>
+</table>
+<p>Asset prices matter too. A rise in the value of domestic equity owned by foreigners raises measured external liabilities and can reduce <span class="math inline">\(W\)</span>.</p>
+<section id="read-the-units-on-a-wealth-chart" class="level3">
+<h3 class="anchored" data-anchor-id="read-the-units-on-a-wealth-chart">Read the units on a wealth chart</h3>
+<p>A chart of <span class="math inline">\(W/Q\)</span> measures NIIP relative to GDP. The ratio changes when either wealth or GDP changes. If negative wealth stays fixed while GDP grows, the ratio moves closer to zero. That is different from an increase in wealth measured in dollars.</p>
+<p>The next note uses these accounting relationships to explain why a country may choose to borrow or lend.</p>
+</section>
+</section>
+<section id="practice" class="level2">
+<h2 class="anchored" data-anchor-id="practice">Practice</h2>
+<section id="build-the-income-accounts" class="level3">
+<h3 class="anchored" data-anchor-id="build-the-income-accounts">1. Build the income accounts</h3>
+<p>Suppose <span class="math inline">\(C=50\)</span>, <span class="math inline">\(I=15\)</span>, <span class="math inline">\(G=20\)</span>, <span class="math inline">\(EX=18\)</span>, <span class="math inline">\(IM=23\)</span>, <span class="math inline">\(NFIA=3\)</span>, and <span class="math inline">\(NUT=2\)</span>.</p>
+<ol type="a">
+<li>Find GNE, GDP, GNI, and national disposable income.</li>
+<li>Find TB and CA. Can the current account be balanced when the trade balance is negative?</li>
+<li>Is domestic spending greater than national disposable income?</li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled" title="Check your reasoning">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Check your reasoning
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ol type="a">
+<li><span class="math inline">\(GNE=85\)</span>; <span class="math inline">\(Q=85+18-23=80\)</span>; <span class="math inline">\(GNI=83\)</span>; <span class="math inline">\(Y=85\)</span>.</li>
+<li><span class="math inline">\(TB=-5\)</span> and <span class="math inline">\(CA=-5+3+2=0\)</span>. Net income and transfers can offset a trade deficit.</li>
+<li>They are equal at 85.</li>
+</ol>
+</div>
+</div>
+</div>
+</section>
+<section id="goods-income-assets-or-valuation" class="level3">
+<h3 class="anchored" data-anchor-id="goods-income-assets-or-valuation">2. Goods, income, assets, or valuation?</h3>
+<ol type="a">
+<li>Classify the main entry when a resident receives a foreign dividend, buys a foreign share, or pays for a hotel abroad. Give the account and sign.</li>
+<li>A foreign share already owned by a resident rises in price. Is that a CA receipt or an FA purchase?</li>
+<li>A resident imports a computer worth 40 by issuing a debt claim to its foreign seller. Give both entries.</li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled" title="Check your reasoning">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Check your reasoning
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ol type="a">
+<li>Dividend: positive CA. Foreign share purchase: negative FA. Foreign hotel: negative CA. These are the main entries; each transaction also has an offsetting entry.</li>
+<li>Neither. It is a valuation gain on an existing asset.</li>
+<li>Import: <span class="math inline">\(CA=-40\)</span>. Increase in liabilities to the foreign seller: <span class="math inline">\(FA=+40\)</span>.</li>
+</ol>
+</div>
+</div>
+</div>
+</section>
+<section id="follow-saving-into-the-current-account" class="level3">
+<h3 class="anchored" data-anchor-id="follow-saving-into-the-current-account">3. Follow saving into the current account</h3>
+<p>Private saving is 24, government saving is <span class="math inline">\(-4\)</span>, and domestic investment is 26.</p>
+<ol type="a">
+<li>Find national saving and CA. Is the country a net lender or obtaining net financing from abroad?</li>
+<li>Government saving then rises by 4 while private saving falls by 1. Investment is unchanged. How much does CA change?</li>
+<li>Does a government budget surplus guarantee a current account surplus?</li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled" title="Check your reasoning">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Check your reasoning
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-3" class="callout-3-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ol type="a">
+<li><span class="math inline">\(S=20\)</span> and <span class="math inline">\(CA=20-26=-6\)</span>. The country obtains net financing from abroad.</li>
+<li><span class="math inline">\(\Delta CA=-1+4=+3\)</span>. CA rises to <span class="math inline">\(-3\)</span>; it remains in deficit.</li>
+<li>No.&nbsp;Private saving and investment also matter.</li>
+</ol>
+</div>
+</div>
+</div>
+</section>
+<section id="separate-an-identity-from-an-assumption" class="level3">
+<h3 class="anchored" data-anchor-id="separate-an-identity-from-an-assumption">4. Separate an identity from an assumption</h3>
+<p>Government purchases and investment are unchanged. Government saving rises, while private saving falls by exactly the same amount.</p>
+<ol type="a">
+<li>What happens to national saving and CA?</li>
+<li>Which part of this statement describes behavior rather than an accounting requirement?</li>
+<li>Does simply announcing a change in taxes guarantee that households will make this offset?</li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled" title="Check your reasoning">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Check your reasoning
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-4" class="callout-4-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ol type="a">
+<li>National saving and CA are unchanged.</li>
+<li>The exact private-saving offset is behavioral. The identity requires that the changes add up; it does not force that offset.</li>
+<li>No.&nbsp;Household responses depend on expectations and constraints. Ricardian equivalence is one benchmark under specific assumptions.</li>
+</ol>
+</div>
+</div>
+</div>
+</section>
+<section id="track-wealth-and-currency-exposure" class="level3">
+<h3 class="anchored" data-anchor-id="track-wealth-and-currency-exposure">5. Track wealth and currency exposure</h3>
+<ol type="a">
+<li>A country has external assets of 90 and liabilities of 120. During the year, CA is <span class="math inline">\(-4\)</span> and its net valuation gain is 9. Find initial and final wealth.</li>
+<li>In a separate example, a country holds €50 of assets and owes €80 of liabilities. The dollar price of a euro rises from 1.00 to 1.20. Other values are fixed. Find the valuation effect on dollar wealth.</li>
+<li>Why do the answers show that a current account deficit and a currency depreciation are insufficient by themselves to predict the change in wealth?</li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled" title="Check your reasoning">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Check your reasoning
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-5" class="callout-5-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ol type="a">
+<li>Initial <span class="math inline">\(W=90-120=-30\)</span>; final <span class="math inline">\(W=-30-4+9=-25\)</span>.</li>
+<li><span class="math inline">\(\Delta W=(50-80)(1.20-1.00)=-6\)</span>. Euro liabilities rise in dollar value by more than euro assets.</li>
+<li>Valuation changes can offset CA flows. Currency effects depend on the currency composition of both assets and liabilities.</li>
+</ol>
+</div>
+</div>
+</div>
+</section>
+<section id="read-a-stock-and-a-ratio" class="level3">
+<h3 class="anchored" data-anchor-id="read-a-stock-and-a-ratio">6. Read a stock and a ratio</h3>
+<ol type="a">
+<li>External wealth is <span class="math inline">\(-24\)</span> in both years, while GDP rises from 120 to 160. Find NIIP/GDP in each year. Did dollar wealth increase?</li>
+<li>Can repeated CA deficits create a downward contribution to wealth while wealth still improves in an individual year?</li>
+<li>Is a foreign bond a stock or a flow? What about interest received during a year?</li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled" title="Check your reasoning">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Check your reasoning
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-6" class="callout-6-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ol type="a">
+<li>The ratio changes from <span class="math inline">\(-20\%\)</span> to <span class="math inline">\(-15\%\)</span>. Dollar wealth is unchanged; the denominator grew.</li>
+<li>Yes. A sufficiently large net valuation gain can outweigh that year’s CA deficit.</li>
+<li>The bond holding is a stock. Interest received during a year is an income flow.</li>
+</ol>
+</div>
+</div>
+</div>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script>
+
+document.addEventListener("DOMContentLoaded", () => {
+
+
+
+  // Keep the homepage fully expanded
+
+  const path = window.location.pathname;
+
+  if (path.endsWith("/") || path.endsWith("/index.html") || path.endsWith("/discussion-materials.html")) {
+
+    return;
+
+  }
+
+
+
+  const main = document.querySelector("main");
+
+  if (!main) return;
+
+
+
+  const headings = Array.from(main.querySelectorAll("h2"));
+
+
+
+  headings.forEach((heading) => {
+
+    const section = document.createElement("details");
+
+    const summary = document.createElement("summary");
+
+
+
+    summary.innerHTML = heading.innerHTML;
+
+    section.appendChild(summary);
+
+
+
+    let next = heading.nextSibling;
+
+
+
+    while (next && !(next.nodeType === 1 && next.tagName === "H2")) {
+
+      const current = next;
+
+      next = next.nextSibling;
+
+      section.appendChild(current);
+
+    }
+
+
+
+    heading.replaceWith(section);
+
+  });
+
+});
+
+</script>
+<!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon="{&quot;token&quot;: &quot;8b3d0ce1599c47fa80534c85f9280c12&quot;}"></script><!-- End Cloudflare Web Analytics -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/EricGXZhou\.github\.io\/econ3200-ta\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
