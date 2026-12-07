@@ -277,6 +277,11 @@ ul.task-list li input[type="checkbox"] {
 <td>11/19 3:30pm</td>
 <td><a href="materials/ECON_3200_F2026_HW8_Answer_Key.pdf" target="_blank">View Answer Key</a></td>
 </tr>
+<tr class="odd">
+<td><a href="materials/Econ_3200_F2026_Homework_9.pdf" target="_blank">Homework 9</a></td>
+<td>12/3 3:30pm</td>
+<td><a href="materials/Econ_3200_F2026_HW9_Answer_Key.pdf" target="_blank">View Answer Key</a></td>
+</tr>
 </tbody>
 </table>
 </section>
@@ -448,7 +453,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/EricGXZhou\.github\.io\/econ3200-ta\/");
+        var filterRegex = new RegExp('/' + window.location.host + '/');
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
